@@ -1,0 +1,8 @@
+$ node skills/takesheet/scripts/qc-media.mjs docs/showcase/media/fogolume-9x16.pt-BR.mp4 --preset instagram-reels --expect-duration 15 --expect-audio
+docs/showcase/media/fogolume-9x16.pt-BR.mp4: 1080x1920, 30 fps, 15.019 s, mp4 / h264 / aac, 4.9 MB
+Tools: ffprobe found (TAKESHEET_FFPROBE), ffmpeg found (TAKESHEET_FFMPEG).
+Loudness: -14.18 LUFS integrated, true peak -4.12 dB
+Not measured: black (ffmpeg stopped with an error: Error opening output files: Encoder not found).
+Not measured: freeze (ffmpeg stopped with an error: Error opening output files: Encoder not found).
+0 error(s), 0 warning(s).
+exit code: 0

@@ -1,0 +1,42 @@
+$ node skills/takesheet/scripts/cost.mjs estimate docs/showcase/ultra-realistic/cost-request.form.json
+ERROR rates: "rates_source" is required: the page or the person the prices came from
+  Fix: Read the provider's price page or ask the user, then record where the figures came from.
+ERROR rates: "rates_checked_at" is required: the date the prices were read
+  Fix: Read the prices again and record today's date.
+ERROR schema [Stills for s01 to s04]: "provider" is required
+  Fix: Name the exact provider and model you will call.
+ERROR schema [Stills for s01 to s04]: "model" is required
+  Fix: Name the exact provider and model you will call.
+ERROR price [Stills for s01 to s04]: "unit_price" must be a number above zero; null and 0 are the empty form, not a price
+  Fix: Copy the price from the provider's page. Only work that runs on this machine may be marked "free": true with a "free_reason".
+ERROR schema [Video take for s01]: "provider" is required
+  Fix: Name the exact provider and model you will call.
+ERROR schema [Video take for s01]: "model" is required
+  Fix: Name the exact provider and model you will call.
+ERROR price [Video take for s01]: "unit_price" must be a number above zero; null and 0 are the empty form, not a price
+  Fix: Copy the price from the provider's page. Only work that runs on this machine may be marked "free": true with a "free_reason".
+ERROR schema [Video take for s02]: "provider" is required
+  Fix: Name the exact provider and model you will call.
+ERROR schema [Video take for s02]: "model" is required
+  Fix: Name the exact provider and model you will call.
+ERROR price [Video take for s02]: "unit_price" must be a number above zero; null and 0 are the empty form, not a price
+  Fix: Copy the price from the provider's page. Only work that runs on this machine may be marked "free": true with a "free_reason".
+ERROR schema [Video take for s03]: "provider" is required
+  Fix: Name the exact provider and model you will call.
+ERROR schema [Video take for s03]: "model" is required
+  Fix: Name the exact provider and model you will call.
+ERROR price [Video take for s03]: "unit_price" must be a number above zero; null and 0 are the empty form, not a price
+  Fix: Copy the price from the provider's page. Only work that runs on this machine may be marked "free": true with a "free_reason".
+ERROR schema [Video take for s04]: "provider" is required
+  Fix: Name the exact provider and model you will call.
+ERROR schema [Video take for s04]: "model" is required
+  Fix: Name the exact provider and model you will call.
+ERROR price [Video take for s04]: "unit_price" must be a number above zero; null and 0 are the empty form, not a price
+  Fix: Copy the price from the provider's page. Only work that runs on this machine may be marked "free": true with a "free_reason".
+ERROR schema [Narration, 132 characters]: "provider" is required
+  Fix: Name the exact provider and model you will call.
+ERROR schema [Narration, 132 characters]: "model" is required
+  Fix: Name the exact provider and model you will call.
+ERROR price [Narration, 132 characters]: "unit_price" must be a number above zero; null and 0 are the empty form, not a price
+  Fix: Copy the price from the provider's page. Only work that runs on this machine may be marked "free": true with a "free_reason".
+exit code: 1

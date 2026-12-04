@@ -1,0 +1,30 @@
+{
+  "name": "takesheet-showcase-reel",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Source of the Tessaluz showcase reel. Tessaluz is an invented brand.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "render:9x16": "remotion render src/index.ts Reel-9x16 out/vesper-9x16.en.mp4 --crf 23 --image-format png --audio-codec aac --audio-bitrate 192k",
+    "render:1x1": "remotion render src/index.ts Reel-1x1 out/vesper-1x1.en.mp4 --crf 23 --image-format png --audio-codec aac --audio-bitrate 192k",
+    "render:16x9": "remotion render src/index.ts Reel-16x9 out/vesper-16x9.en.mp4 --crf 23 --image-format png --audio-codec aac --audio-bitrate 192k",
+    "render:preview": "remotion render src/index.ts Preview out/preview.mp4 --crf 18 --image-format png --muted",
+    "film:takes": "mkdir -p public/film && for s in s01 s02 s03 s04; do cp ../ultra-realistic/takes/$s-take1.mp4 public/film/$s.mp4; done",
+    "render:film:one": "remotion render src/index.ts --image-format png --audio-codec aac --audio-bitrate 192k",
+    "render:film": "remotion render src/index.ts Film-9x16 out/vesper-film-9x16.mp4 --crf 20 --image-format png --audio-codec aac --audio-bitrate 192k",
+    "plans": "node scripts/export-plans.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "5.3.0",
+    "@fontsource/jost": "5.3.0",
+    "@remotion/cli": "4.0.548",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "5.9.3"
+  }
+}

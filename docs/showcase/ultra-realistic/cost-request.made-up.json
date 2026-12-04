@@ -1,0 +1,67 @@
+{
+  "currency": "USD",
+  "rates_checked_at": "2026-12-04",
+  "rates_source": "made-up figures that show the layout of the approval text",
+  "items": [
+    {
+      "label": "Stills for s01 to s04",
+      "provider": "example-host",
+      "model": "example-model",
+      "unit": "image",
+      "unit_price": 0.05,
+      "quantity_per_job": 1,
+      "jobs": 4,
+      "max_retries": 1
+    },
+    {
+      "label": "Video take for s01",
+      "provider": "example-host",
+      "model": "example-model",
+      "unit": "second",
+      "unit_price": 0.5,
+      "quantity_per_job": 3,
+      "jobs": 1,
+      "max_retries": 1
+    },
+    {
+      "label": "Video take for s02",
+      "provider": "example-host",
+      "model": "example-model",
+      "unit": "second",
+      "unit_price": 0.5,
+      "quantity_per_job": 3.5,
+      "jobs": 1,
+      "max_retries": 1
+    },
+    {
+      "label": "Video take for s03",
+      "provider": "example-host",
+      "model": "example-model",
+      "unit": "second",
+      "unit_price": 0.5,
+      "quantity_per_job": 3,
+      "jobs": 1,
+      "max_retries": 1
+    },
+    {
+      "label": "Video take for s04",
+      "provider": "example-host",
+      "model": "example-model",
+      "unit": "second",
+      "unit_price": 0.5,
+      "quantity_per_job": 2.5,
+      "jobs": 1,
+      "max_retries": 1
+    },
+    {
+      "label": "Narration, 132 characters",
+      "provider": "example-host",
+      "model": "example-model",
+      "unit": "character",
+      "unit_price": 0.0002,
+      "quantity_per_job": 132,
+      "jobs": 1,
+      "max_retries": 1
+    }
+  ]
+}

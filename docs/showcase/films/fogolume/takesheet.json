@@ -1,0 +1,333 @@
+{
+  "takesheet": 1,
+  "project": "fogolume-film",
+  "brief": {
+    "goal": "A 15 second photoreal film for a restaurant that cooks over fire, for Instagram Reels and YouTube Shorts.",
+    "modes": [
+      "generate",
+      "voice",
+      "export"
+    ],
+    "language": "pt-BR",
+    "commercial": true,
+    "targets": [
+      "instagram-reels",
+      "youtube-shorts"
+    ],
+    "duration_s": 15,
+    "claims": [
+      "aberto de quinta a domingo"
+    ],
+    "defaults_used": [
+      "Vertical 9:16 at 1080 x 1920 and 30 fps, because both targets are vertical placements.",
+      "Generated audio is not used, because the piece has its own narration.",
+      "Fogolume is an invented brand. Nothing in this film shows a real place, product or company.",
+      "The person in this film does not exist. She was generated from a text description, with no photograph of anyone as a reference."
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The fire: embers and sparks.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s01.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "Glowing charcoal embers in an iron grill, small flames between the coals, sparks rising into the dark",
+        "light": "The only light is the fire itself, orange from below, the background black",
+        "camera": "100 mm macro lens level with the coals, shallow depth of field",
+        "composition": "The sparks rise through the upper half of a vertical frame, the bed of embers fills the lower half",
+        "style": "Food documentary photograph, natural colour, fine film grain",
+        "motion": "Sparks rise in slow motion, the embers pulse brighter and the small flames flicker",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24186-71f8-72f0-ada1-f71e07656887",
+          "output": "takes/s01-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s02",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The cook: a pan over a tall flame.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s02.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "A cook in a dark apron with rolled sleeves, seen from the chest down, tosses vegetables in a steel pan over a gas flame, a tall flame bursting up from the pan in a dark restaurant kitchen",
+        "light": "The flame lights the forearms and the apron from below, warm orange, the rest of the kitchen in shadow",
+        "camera": "50 mm lens at counter height, the flame sharp and the kitchen behind soft",
+        "composition": "The pan and the flame are in the upper half of a vertical frame, the lower third is the dark steel counter",
+        "style": "Food documentary photograph, natural colour, fine film grain",
+        "motion": "The cook tosses the pan, the flame leaps up and falls back, the vegetables turn in the air",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24186-71f5-7890-8538-559302619be5",
+          "output": "takes/s02-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s03",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The grill: a thick cut over the fire.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s03.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "A thick cut of beef with a seared crust on an iron grill over glowing embers, fat dripping, a flame flaring under it, smoke rising",
+        "light": "Fire from below, a soft warm light from the right on the crust, dark background",
+        "camera": "100 mm macro lens level with the grill bars, focus on the crust",
+        "composition": "The meat is in the upper half of a vertical frame, the embers glow in the lower half",
+        "style": "Food documentary photograph, natural colour, crisp detail",
+        "motion": "Flames flare under the grill as fat drips, smoke curls up, the crust glistens",
+        "camera_move": "The camera pushes in very slowly",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24186-71f6-7b32-b45c-c5a7cc35e1d5",
+          "output": "takes/s03-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s04",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The plate: sliced, salted, steaming.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s04.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "Slices of grilled beef, pink inside, on a dark ceramic plate on a wooden table, steam rising, a hand above sprinkling flakes of salt that fall through the light, a candle and a glass of red wine behind",
+        "light": "Warm candlelight from the left, the falling salt and the steam backlit",
+        "camera": "85 mm lens slightly above the table, shallow depth of field",
+        "composition": "The plate is in the upper half of a vertical frame, the lower third is the wooden table in shadow",
+        "style": "Editorial food photograph, natural colour, fine film grain",
+        "motion": "Flakes of salt fall in slow motion onto the meat, steam rises, the candle flame flickers",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24186-71f5-7091-9404-abee10815a1b",
+          "output": "takes/s04-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s05",
+      "kind": "motion",
+      "duration_s": 3,
+      "purpose": "End card drawn in code: the name, a hairline and the address. No generated image.",
+      "shows_product": false,
+      "on_screen_text": [
+        {
+          "text": "FOGOLUME",
+          "kind": "logo",
+          "layer": "edit"
+        },
+        {
+          "text": "Fogolume",
+          "kind": "text",
+          "layer": "edit"
+        },
+        {
+          "text": "fogolume.example",
+          "kind": "cta",
+          "layer": "edit"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "pf_dora (pt-BR)",
+    "hosted": false,
+    "generated": true,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "narration.pt-BR.json"
+  },
+  "exports": [
+    {
+      "id": "film-instagram",
+      "preset": "instagram-reels",
+      "file": "../../media/fogolume-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/fogolume.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "film-shorts",
+      "preset": "youtube-shorts",
+      "file": "../../media/fogolume-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/fogolume.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    }
+  ],
+  "spend": {
+    "currency": "USD",
+    "approvals": [
+      {
+        "id": "a-image",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "blackforestlabs/flux-3.1/text-to-image",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a-video",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "kling/v4/image-to-video",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      }
+    ]
+  }
+}

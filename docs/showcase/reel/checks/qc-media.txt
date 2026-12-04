@@ -1,0 +1,55 @@
+# ffprobe and ffmpeg here are the reduced builds that ship inside Remotion's compositor package.
+# After "npm ci" in docs/showcase/reel they sit in node_modules/@remotion/compositor-<platform>/
+# (compositor-darwin-arm64 on the machine these runs were made on). They load libraries from their
+# own folder, so on macOS that folder goes in DYLD_LIBRARY_PATH (LD_LIBRARY_PATH on Linux).
+# That build has the loudnorm filter, so loudness and true peak are measured. It has neither
+# blackdetect nor freezedetect and cannot write video to ffmpeg's null output, so black and
+# frozen stretches are 'Not measured'.
+
+$ R=docs/showcase/reel/node_modules/@remotion/compositor-darwin-arm64
+$ export DYLD_LIBRARY_PATH=$R TAKESHEET_FFPROBE=$R/ffprobe TAKESHEET_FFMPEG=$R/ffmpeg
+
+$ node skills/takesheet/scripts/qc-media.mjs docs/showcase/media/vesper-9x16.en.mp4 --preset instagram-reels --expect-duration 12 --expect-audio
+docs/showcase/media/vesper-9x16.en.mp4: 1080x1920, 30 fps, 12.011 s, mp4 / h264 / aac, 0.85 MB
+Tools: ffprobe found (TAKESHEET_FFPROBE), ffmpeg found (TAKESHEET_FFMPEG).
+Loudness: -14.17 LUFS integrated, true peak -4.43 dB
+Not measured: black (ffmpeg stopped with an error: Error opening output files: Encoder not found).
+Not measured: freeze (ffmpeg stopped with an error: Error opening output files: Encoder not found).
+0 error(s), 0 warning(s).
+exit code: 0
+
+$ node skills/takesheet/scripts/qc-media.mjs docs/showcase/media/vesper-9x16.pt-BR.mp4 --preset instagram-reels --expect-duration 12 --expect-audio
+docs/showcase/media/vesper-9x16.pt-BR.mp4: 1080x1920, 30 fps, 12.011 s, mp4 / h264 / aac, 0.86 MB
+Tools: ffprobe found (TAKESHEET_FFPROBE), ffmpeg found (TAKESHEET_FFMPEG).
+Loudness: -14.15 LUFS integrated, true peak -4.28 dB
+Not measured: black (ffmpeg stopped with an error: Error opening output files: Encoder not found).
+Not measured: freeze (ffmpeg stopped with an error: Error opening output files: Encoder not found).
+0 error(s), 0 warning(s).
+exit code: 0
+
+$ node skills/takesheet/scripts/qc-media.mjs docs/showcase/media/vesper-9x16.es.mp4 --preset instagram-reels --expect-duration 12 --expect-audio
+docs/showcase/media/vesper-9x16.es.mp4: 1080x1920, 30 fps, 12.011 s, mp4 / h264 / aac, 0.85 MB
+Tools: ffprobe found (TAKESHEET_FFPROBE), ffmpeg found (TAKESHEET_FFMPEG).
+Loudness: -14.09 LUFS integrated, true peak -4.49 dB
+Not measured: black (ffmpeg stopped with an error: Error opening output files: Encoder not found).
+Not measured: freeze (ffmpeg stopped with an error: Error opening output files: Encoder not found).
+0 error(s), 0 warning(s).
+exit code: 0
+
+$ node skills/takesheet/scripts/qc-media.mjs docs/showcase/media/vesper-1x1.en.mp4 --preset linkedin-video --expect-duration 12 --expect-audio
+docs/showcase/media/vesper-1x1.en.mp4: 1080x1080, 30 fps, 12.011 s, mp4 / h264 / aac, 0.68 MB
+Tools: ffprobe found (TAKESHEET_FFPROBE), ffmpeg found (TAKESHEET_FFMPEG).
+Loudness: -14.17 LUFS integrated, true peak -4.43 dB
+Not measured: black (ffmpeg stopped with an error: Error opening output files: Encoder not found).
+Not measured: freeze (ffmpeg stopped with an error: Error opening output files: Encoder not found).
+0 error(s), 0 warning(s).
+exit code: 0
+
+$ node skills/takesheet/scripts/qc-media.mjs docs/showcase/media/vesper-16x9.en.mp4 --preset linkedin-video --expect-duration 12 --expect-audio
+docs/showcase/media/vesper-16x9.en.mp4: 1920x1080, 30 fps, 12.011 s, mp4 / h264 / aac, 0.78 MB
+Tools: ffprobe found (TAKESHEET_FFPROBE), ffmpeg found (TAKESHEET_FFMPEG).
+Loudness: -14.17 LUFS integrated, true peak -4.43 dB
+Not measured: black (ffmpeg stopped with an error: Error opening output files: Encoder not found).
+Not measured: freeze (ffmpeg stopped with an error: Error opening output files: Encoder not found).
+0 error(s), 0 warning(s).
+exit code: 0

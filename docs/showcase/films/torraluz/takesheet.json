@@ -1,0 +1,333 @@
+{
+  "takesheet": 1,
+  "project": "torraluz-film",
+  "brief": {
+    "goal": "A 15 second photoreal film for a small coffee roaster, for Instagram Reels and YouTube Shorts.",
+    "modes": [
+      "generate",
+      "voice",
+      "export"
+    ],
+    "language": "en",
+    "commercial": true,
+    "targets": [
+      "instagram-reels",
+      "youtube-shorts"
+    ],
+    "duration_s": 15,
+    "claims": [
+      "small-batch coffee",
+      "delivered every Friday"
+    ],
+    "defaults_used": [
+      "Vertical 9:16 at 1080 x 1920 and 30 fps, because both targets are vertical placements.",
+      "Generated audio is not used, because the piece has its own narration.",
+      "Torraluz is an invented brand. Nothing in this film shows a real place, product or company."
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The roast: beans fall into the cooling tray.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s01.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "Roasted coffee beans tumble out of a steel roaster drum into a cooling tray, a few beans in the air, thin smoke rising",
+        "light": "One warm light from the upper right, a dark workshop behind, the smoke lit from behind",
+        "camera": "100 mm macro lens at tray height, shallow depth of field",
+        "composition": "The falling beans are in the upper half of a vertical frame, the tray of beans fills the lower half",
+        "style": "Food documentary photograph, natural colour, fine film grain",
+        "motion": "Beans pour and tumble in slow motion into the tray, smoke curls upward",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24180-33f8-72c2-b834-da5975015c73",
+          "output": "takes/s01-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s02",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The pull: espresso flows into a glass.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s02.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "Espresso flows in two thin streams from a chrome portafilter into a small clear glass, golden crema building on the surface",
+        "light": "Warm side light from the left, dark background, highlights on the chrome",
+        "camera": "100 mm macro lens, focus on the streams",
+        "composition": "The portafilter is at the top of a vertical frame, the glass in the middle, the lower third is the dark steel drip tray",
+        "style": "Food documentary photograph, natural colour, fine film grain",
+        "motion": "The espresso streams flow steadily, the crema swirls and rises in the glass",
+        "camera_move": "The camera pushes in very slowly",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24180-33f8-72c2-b834-da61201f368a",
+          "output": "takes/s02-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s03",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The pause: a cup lifted by a window, steam rising.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s03.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "A hand lifts a ceramic cup of black coffee from a wooden table beside a window, steam rising from the cup, a linen napkin and a small spoon beside it",
+        "light": "Low morning sun through the window from the left, the steam backlit",
+        "camera": "50 mm lens at table height, shallow depth of field",
+        "composition": "The cup is in the upper half of a vertical frame, the lower third is the wooden table in soft shadow",
+        "style": "Editorial food photograph, natural colour, fine film grain",
+        "motion": "Steam curls up from the cup, the hand lifts the cup a little and holds it",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24180-3403-7913-a11c-6149530d328d",
+          "output": "takes/s03-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s04",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The pour: milk blooms through iced coffee.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s04.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "Side view of a tall clear glass of iced black coffee on a marble counter as a thin stream of milk pours in, white clouds blooming through the dark coffee around the ice cubes",
+        "light": "Soft daylight from the upper left, bright reflections on the ice and the glass",
+        "camera": "85 mm lens at counter height",
+        "composition": "The glass is in the upper two thirds of a vertical frame, the lower third is the marble counter",
+        "style": "Editorial food photograph, natural colour, crisp detail",
+        "motion": "Milk pours in slow motion and blooms into clouds that swirl down through the coffee",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24180-3403-7a22-a6c4-31abba8ec4c7",
+          "output": "takes/s04-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s05",
+      "kind": "motion",
+      "duration_s": 3,
+      "purpose": "End card drawn in code: the name, a hairline and the address. No generated image.",
+      "shows_product": false,
+      "on_screen_text": [
+        {
+          "text": "TORRALUZ",
+          "kind": "logo",
+          "layer": "edit"
+        },
+        {
+          "text": "Torraluz",
+          "kind": "text",
+          "layer": "edit"
+        },
+        {
+          "text": "torraluz.example",
+          "kind": "cta",
+          "layer": "edit"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "bf_emma (en)",
+    "hosted": false,
+    "generated": true,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "narration.en.json"
+  },
+  "exports": [
+    {
+      "id": "film-instagram",
+      "preset": "instagram-reels",
+      "file": "../../media/torraluz-9x16.en.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/torraluz.en.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "film-shorts",
+      "preset": "youtube-shorts",
+      "file": "../../media/torraluz-9x16.en.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/torraluz.en.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    }
+  ],
+  "spend": {
+    "currency": "USD",
+    "approvals": [
+      {
+        "id": "a-image",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "blackforestlabs/flux-3.1/text-to-image",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a-video",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "kling/v4/image-to-video",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      }
+    ]
+  }
+}

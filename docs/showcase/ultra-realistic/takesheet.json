@@ -1,0 +1,425 @@
+{
+  "takesheet": 1,
+  "project": "tessaluz-vesper-film",
+  "brief": {
+    "goal": "A 15 second photoreal film that introduces the Vésper ring on Instagram Reels and YouTube Shorts.",
+    "modes": [
+      "generate",
+      "voice",
+      "export"
+    ],
+    "language": "en",
+    "commercial": true,
+    "targets": [
+      "instagram-reels",
+      "youtube-shorts"
+    ],
+    "duration_s": 15,
+    "product": {
+      "name": "Vésper ring",
+      "reference_images": [
+        "ref/vesper-three-quarter.jpg"
+      ],
+      "must_not_change": [
+        "one oval stone, champagne colour",
+        "four claws holding the stone",
+        "a plain round band in yellow gold with a polished finish",
+        "the proportion between stone and band",
+        "the inside of the band is blank"
+      ]
+    },
+    "claims": [
+      "made to order in 21 days"
+    ],
+    "defaults_used": [
+      "Vertical 9:16 at 1080 x 1920 and 30 fps, because both targets are vertical placements.",
+      "Generated audio is turned off on every take, because the piece has its own narration.",
+      "No person appears in any shot, because no footage or release was supplied.",
+      "The ring is invented, so no photograph of it exists. Its reference image was generated from text and stands in for the product photo; in a real job that file is the client's own photograph."
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Reveal: the band comes out of the dark as a light travels along it.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s01.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/vesper-three-quarter.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A yellow gold ring with a plain round polished band and one oval champagne-coloured stone held by four claws",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The ring stands upright on a slab of dark honed basalt, the background falls to black",
+        "light": "A single narrow strip light high on the left, a black card on the right that draws a dark edge on the metal",
+        "camera": "100 mm macro lens at table height, three-quarter view, the ring fills half the frame height, the stone is sharp and the far side of the band is soft",
+        "composition": "The ring sits in the upper half of a vertical frame, the lower third is empty dark stone",
+        "style": "Studio product photograph, natural colour, fine film grain",
+        "motion": "The light travels slowly from left to right along the band and its reflection slides across the metal. The ring stays still",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent",
+        "locks": [
+          "the oval outline of the stone",
+          "four claws",
+          "the plain round band",
+          "the champagne colour of the stone",
+          "the polished yellow gold"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24149-6b42-7862-abc2-3dd78de1a399",
+          "output": "takes/s01-take1.mp4",
+          "approval": "a5"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s02",
+      "kind": "generated",
+      "duration_s": 3.5,
+      "purpose": "Detail: the stone and its claws, close enough to count them.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s02.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/vesper-three-quarter.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "The head of a yellow gold ring: one oval champagne-coloured stone held by four claws above a plain round polished band",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The ring stands on dark honed basalt, the background is black",
+        "light": "One large soft source directly above, a small hard point of light from the upper right that puts a single spark on the stone",
+        "camera": "100 mm macro lens, front view, the stone fills a third of the frame width, focus on the table of the stone",
+        "composition": "The stone is centred in the upper half of a vertical frame, the band runs out of focus below it",
+        "style": "Studio product photograph, natural colour, fine film grain",
+        "motion": "The spark on the stone brightens and fades once. Nothing else moves",
+        "camera_move": "The camera moves slowly toward the stone and stops",
+        "audio": "Silent",
+        "locks": [
+          "the oval outline of the stone",
+          "four claws, two above and two below",
+          "the champagne colour of the stone",
+          "the number of facets visible in the reference"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a2414d-78c0-70c3-b0dd-c6b60bb3de7e",
+          "output": "takes/s02-take1.mp4",
+          "approval": "a5"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s03",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Shape: the profile of the band, so the viewer reads it as a plain round ring.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s03.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/vesper-three-quarter.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A yellow gold ring seen in profile: a plain round polished band with one oval champagne-coloured stone held by four claws at the top",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The ring stands upright on dark honed basalt with a faint reflection under it, the background is a deep warm brown",
+        "light": "One soft source behind the ring and to the left that draws a bright line along the outer edge of the band",
+        "camera": "100 mm macro lens at table height, side view, the whole ring in frame with space around it",
+        "composition": "The ring is centred in the upper half of a vertical frame, the lower third is empty",
+        "style": "Studio product photograph, natural colour, fine film grain",
+        "motion": "The ring turns a few degrees to the right, slowly, and the bright line slides along the band",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent",
+        "locks": [
+          "the round outline of the band",
+          "the even thickness of the band",
+          "the oval stone",
+          "four claws",
+          "the polished yellow gold"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a2414d-78be-7253-9dde-e5d4d87e1581",
+          "output": "takes/s03-take1.mp4",
+          "approval": "a5"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s04",
+      "kind": "generated",
+      "duration_s": 2.5,
+      "purpose": "Mood: the evening colour the ring is named after.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s04.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/vesper-three-quarter.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A yellow gold ring with a plain round polished band and one oval champagne-coloured stone held by four claws",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The ring rests on folded undyed linen beside the edge of a wooden table",
+        "light": "Low evening sun through a window on the right, warm and directional, long soft shadows across the linen",
+        "camera": "100 mm macro lens, three-quarter view from slightly above, the ring sharp and the linen soft",
+        "composition": "The ring sits in the upper half of a vertical frame, the lower third is linen in shadow",
+        "style": "Editorial still-life photograph, natural colour, fine film grain",
+        "motion": "The sunlight dims slightly, as the sun goes down. The ring stays still",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent",
+        "locks": [
+          "the oval outline of the stone",
+          "four claws",
+          "the plain round band",
+          "the champagne colour of the stone",
+          "the polished yellow gold"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a2414d-78be-72d3-b9ca-a3bc5710ca8f",
+          "output": "takes/s04-take1.mp4",
+          "approval": "a5"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s05",
+      "kind": "motion",
+      "duration_s": 3,
+      "purpose": "End card drawn in code: the name, a hairline and the address. No generated image.",
+      "shows_product": false,
+      "on_screen_text": [
+        {
+          "text": "TESSALUZ",
+          "kind": "logo",
+          "layer": "edit"
+        },
+        {
+          "text": "Vésper",
+          "kind": "text",
+          "layer": "edit"
+        },
+        {
+          "text": "tessaluz.example",
+          "kind": "cta",
+          "layer": "edit"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "bf_emma (en)",
+    "hosted": false,
+    "generated": true,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "narration.en.json"
+  },
+  "exports": [
+    {
+      "id": "film-instagram",
+      "preset": "instagram-reels",
+      "file": "../media/vesper-film-9x16.en.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/vesper-film.en.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "film-shorts",
+      "preset": "youtube-shorts",
+      "file": "../media/vesper-film-9x16.en.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/vesper-film.en.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    }
+  ],
+  "spend": {
+    "currency": "USD",
+    "approvals": [
+      {
+        "id": "a1",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "blackforestlabs/flux-3.1/text-to-image",
+        "max_jobs": 1,
+        "max_retries": 0,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid loaded credit and said to use it for the best possible film before this estimate existed. The estimate was built before the first job and shown to them together with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a2",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "bytedance/seedream/v5.5/text-to-image",
+        "max_jobs": 1,
+        "max_retries": 0,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid loaded credit and said to use it for the best possible film before this estimate existed. The estimate was built before the first job and shown to them together with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a3",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "fal-ai/nano-banana-pro",
+        "max_jobs": 1,
+        "max_retries": 0,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid loaded credit and said to use it for the best possible film before this estimate existed. The estimate was built before the first job and shown to them together with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a4",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "fal-ai/nano-banana-pro/edit",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid loaded credit and said to use it for the best possible film before this estimate existed. The estimate was built before the first job and shown to them together with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a5",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "kling/v4/image-to-video",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid loaded credit and said to use it for the best possible film before this estimate existed. The estimate was built before the first job and shown to them together with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "generated_by": "takesheet/captions.mjs",
+  "language": "pt-BR",
+  "max_words": 6,
+  "cues": [
+    {
+      "n": 1,
+      "start_s": 0.5,
+      "end_s": 2.8,
+      "text": "O dia começa devagar.",
+      "lines": [
+        "O dia começa devagar."
+      ],
+      "segment": "n1"
+    },
+    {
+      "n": 2,
+      "start_s": 3.4,
+      "end_s": 5.8,
+      "text": "Pé na areia, sem pressa.",
+      "lines": [
+        "Pé na areia, sem pressa."
+      ],
+      "segment": "n2"
+    },
+    {
+      "n": 3,
+      "start_s": 6.4,
+      "end_s": 8.8,
+      "text": "O mar faz o resto.",
+      "lines": [
+        "O mar faz o resto."
+      ],
+      "segment": "n3"
+    },
+    {
+      "n": 4,
+      "start_s": 9.4,
+      "end_s": 11.8,
+      "text": "Areialume, pousada à beira-mar.",
+      "lines": [
+        "Areialume, pousada à beira-mar."
+      ],
+      "segment": "n4"
+    },
+    {
+      "n": 5,
+      "start_s": 12.3,
+      "end_s": 14.7,
+      "text": "Reservas abertas para o verão.",
+      "lines": [
+        "Reservas abertas para o verão."
+      ],
+      "segment": "n5"
+    }
+  ]
+}

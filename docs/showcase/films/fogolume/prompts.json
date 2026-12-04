@@ -1,0 +1,31 @@
+{
+  "generated_by": "takesheet/shot-prompt.mjs",
+  "errors": 0,
+  "warnings": 0,
+  "shots": [
+    {
+      "id": "s01",
+      "still_prompt": "Glowing charcoal embers in an iron grill, small flames between the coals, sparks rising into the dark. The only light is the fire itself, orange from below, the background black. 100 mm macro lens level with the coals, shallow depth of field. The sparks rise through the upper half of a vertical frame, the bed of embers fills the lower half. Food documentary photograph, natural colour, fine film grain.",
+      "motion_prompt": "Sparks rise in slow motion, the embers pulse brighter and the small flames flicker. The camera holds its position. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s02",
+      "still_prompt": "A cook in a dark apron with rolled sleeves, seen from the chest down, tosses vegetables in a steel pan over a gas flame, a tall flame bursting up from the pan in a dark restaurant kitchen. The flame lights the forearms and the apron from below, warm orange, the rest of the kitchen in shadow. 50 mm lens at counter height, the flame sharp and the kitchen behind soft. The pan and the flame are in the upper half of a vertical frame, the lower third is the dark steel counter. Food documentary photograph, natural colour, fine film grain.",
+      "motion_prompt": "The cook tosses the pan, the flame leaps up and falls back, the vegetables turn in the air. The camera holds its position. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s03",
+      "still_prompt": "A thick cut of beef with a seared crust on an iron grill over glowing embers, fat dripping, a flame flaring under it, smoke rising. Fire from below, a soft warm light from the right on the crust, dark background. 100 mm macro lens level with the grill bars, focus on the crust. The meat is in the upper half of a vertical frame, the embers glow in the lower half. Food documentary photograph, natural colour, crisp detail.",
+      "motion_prompt": "Flames flare under the grill as fat drips, smoke curls up, the crust glistens. The camera pushes in very slowly. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s04",
+      "still_prompt": "Slices of grilled beef, pink inside, on a dark ceramic plate on a wooden table, steam rising, a hand above sprinkling flakes of salt that fall through the light, a candle and a glass of red wine behind. Warm candlelight from the left, the falling salt and the steam backlit. 85 mm lens slightly above the table, shallow depth of field. The plate is in the upper half of a vertical frame, the lower third is the wooden table in shadow. Editorial food photograph, natural colour, fine film grain.",
+      "motion_prompt": "Flakes of salt fall in slow motion onto the meat, steam rises, the candle flame flickers. The camera holds its position. Silent.",
+      "findings": []
+    }
+  ]
+}

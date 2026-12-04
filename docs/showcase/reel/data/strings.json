@@ -1,0 +1,36 @@
+{
+  "brand": "TESSALUZ",
+  "name": "Vésper",
+  "locales": {
+    "en": {
+      "sub": "the evening ring",
+      "facts": [
+        "18k recycled gold",
+        "One oval champagne stone",
+        "Made to order"
+      ],
+      "end": "Made to order in 21 days",
+      "url": "tessaluz.example"
+    },
+    "pt-BR": {
+      "sub": "o anel do entardecer",
+      "facts": [
+        "Ouro 18k reciclado",
+        "Uma pedra oval champanhe",
+        "Feito sob encomenda"
+      ],
+      "end": "Sob encomenda em 21 dias",
+      "url": "tessaluz.example"
+    },
+    "es": {
+      "sub": "el anillo del atardecer",
+      "facts": [
+        "Oro reciclado de 18k",
+        "Una piedra oval champán",
+        "Hecho por encargo"
+      ],
+      "end": "Por encargo en 21 días",
+      "url": "tessaluz.example"
+    }
+  }
+}

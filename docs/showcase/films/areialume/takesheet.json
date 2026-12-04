@@ -1,0 +1,333 @@
+{
+  "takesheet": 1,
+  "project": "areialume-film",
+  "brief": {
+    "goal": "A 15 second photoreal film that invites people to a small beach guesthouse, for Instagram Reels and YouTube Shorts.",
+    "modes": [
+      "generate",
+      "voice",
+      "export"
+    ],
+    "language": "pt-BR",
+    "commercial": true,
+    "targets": [
+      "instagram-reels",
+      "youtube-shorts"
+    ],
+    "duration_s": 15,
+    "claims": [
+      "reservas abertas para o verão"
+    ],
+    "defaults_used": [
+      "Vertical 9:16 at 1080 x 1920 and 30 fps, because both targets are vertical placements.",
+      "Generated audio is not used, because the piece has its own narration.",
+      "Areialume is an invented brand. Nothing in this film shows a real place, product or company.",
+      "The person in this film does not exist. She was generated from a text description, with no photograph of anyone as a reference."
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Arrival: the beach from the air at sunrise.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s01.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "An empty tropical beach seen from the air at sunrise: a curve of pale sand, turquoise water turning deep blue, a line of coconut palms, long waves breaking in white lines",
+        "light": "Low warm sun from the left, long shadows of the palms on the sand",
+        "camera": "Aerial view from a drone about forty metres up, looking down at forty-five degrees, wide lens",
+        "composition": "The shoreline runs diagonally from the lower left to the upper right of a vertical frame",
+        "style": "Travel documentary photograph, natural colour, fine detail in the water",
+        "motion": "The waves roll in and foam spreads over the sand, palm leaves move in the wind",
+        "camera_move": "The drone flies slowly forward along the shoreline",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a2417c-040d-7752-abb6-3b7e00735f5c",
+          "output": "takes/s01-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s02",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "A guest walks the waterline at golden hour.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s02.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "A woman in her thirties in a loose white linen dress walks barefoot along the waterline of an empty beach, seen from behind, her dark hair moving in the wind, a thin wave washing over her feet",
+        "light": "Golden hour sun low in front of her, a warm rim of light on her hair and shoulders, glitter on the wet sand",
+        "camera": "50 mm lens at hip height, a few steps behind her, shallow depth of field",
+        "composition": "She is in the upper two thirds of a vertical frame, the lower third is wet sand reflecting the sky",
+        "style": "Editorial travel photograph, natural skin and fabric texture, natural colour, fine film grain",
+        "motion": "She walks forward at an easy pace, the dress and her hair move in the wind, a wave slides in and pulls back around her feet",
+        "camera_move": "The camera follows her at the same pace",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a2417c-040a-7c32-b47c-9351f475f854",
+          "output": "takes/s02-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s03",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Detail: a wave over shells, in slow motion.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s03.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "A small clear wave washes over wet sand and a few seashells, foam bubbles and sun glitter on the water",
+        "light": "Low sun from behind, backlit spray, bright sparkles on the water",
+        "camera": "100 mm macro lens ten centimetres above the sand, very shallow depth of field, only water, sand and shells in the frame",
+        "composition": "The shells sit in the upper half of a vertical frame, the foam fills the lower half",
+        "style": "Nature macro photograph, natural colour, fine detail",
+        "motion": "The wave slides in slow motion over the shells, bubbles burst, and the water draws back leaving the sand shining",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a2417c-040e-73f0-a9dd-9aaac72f4963",
+          "output": "takes/s03-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s04",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The place: a deck with a hammock at sunset.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s04.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "A wooden deck of a small beach guesthouse at sunset: a woven hammock, a low table with two glasses of juice, white linen curtains, palm leaves, the sea behind",
+        "light": "Orange sunset from behind the palms, long warm shadows on the boards",
+        "camera": "35 mm lens at eye level",
+        "composition": "The hammock and the table are in the upper half of a vertical frame, the lower third is the wooden floor in warm light",
+        "style": "Editorial travel photograph, natural colour, fine film grain",
+        "motion": "The curtains and the hammock sway gently in the breeze, palm shadows move across the boards, the sea shimmers behind",
+        "camera_move": "The camera pushes in very slowly",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a2417c-040d-7331-ba74-5bf2b8c5e194",
+          "output": "takes/s04-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s05",
+      "kind": "motion",
+      "duration_s": 3,
+      "purpose": "End card drawn in code: the name, a hairline and the address. No generated image.",
+      "shows_product": false,
+      "on_screen_text": [
+        {
+          "text": "AREIALUME",
+          "kind": "logo",
+          "layer": "edit"
+        },
+        {
+          "text": "Areialume",
+          "kind": "text",
+          "layer": "edit"
+        },
+        {
+          "text": "areialume.example",
+          "kind": "cta",
+          "layer": "edit"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "pf_dora (pt-BR)",
+    "hosted": false,
+    "generated": true,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "narration.pt-BR.json"
+  },
+  "exports": [
+    {
+      "id": "film-instagram",
+      "preset": "instagram-reels",
+      "file": "../../media/areialume-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/areialume.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "film-shorts",
+      "preset": "youtube-shorts",
+      "file": "../../media/areialume-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/areialume.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    }
+  ],
+  "spend": {
+    "currency": "USD",
+    "approvals": [
+      {
+        "id": "a-image",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "blackforestlabs/flux-3.1/text-to-image",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a-video",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "kling/v4/image-to-video",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "voice_note": "Narration for the Tessaluz showcase reel. Tessaluz is a brand invented for this showcase. Spoken by a synthetic voice, Kokoro 82M with the stock voice bf_emma, run on the maintainer's machine. No person's voice was cloned. Each end time is where the line ends in the audio, rounded up to a tenth of a second.",
+  "segments": [
+    {
+      "id": "n1",
+      "start_s": 0.4,
+      "end_s": 1.7,
+      "text": "Evening has a colour."
+    },
+    {
+      "id": "n2",
+      "start_s": 2.8,
+      "end_s": 4.2,
+      "text": "We set it in gold."
+    },
+    {
+      "id": "n3",
+      "start_s": 5.4,
+      "end_s": 8.7,
+      "text": "One oval stone. Recycled gold, eighteen karat."
+    },
+    {
+      "id": "n4",
+      "start_s": 9.0,
+      "end_s": 11.0,
+      "text": "Made to order, in twenty-one days."
+    }
+  ]
+}

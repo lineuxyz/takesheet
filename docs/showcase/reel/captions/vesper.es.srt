@@ -1,0 +1,23 @@
+1
+00:00:00,400 --> 00:00:02,000
+El atardecer tiene color.
+
+2
+00:00:02,800 --> 00:00:04,200
+Lo guardamos en oro.
+
+3
+00:00:05,400 --> 00:00:06,360
+Una piedra oval.
+
+4
+00:00:06,360 --> 00:00:08,400
+Oro reciclado, dieciocho quilates.
+
+5
+00:00:09,000 --> 00:00:09,786
+Por encargo,
+
+6
+00:00:09,786 --> 00:00:10,900
+en veintiún días.

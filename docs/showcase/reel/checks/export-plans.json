@@ -1,0 +1,167 @@
+[
+  {
+    "id": "Reel-9x16",
+    "file": "media/vesper-9x16.en.mp4",
+    "preset": "instagram-reels",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 12,
+    "container": "mp4",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_kbps": 192,
+    "captions": {
+      "burned_in": true,
+      "sidecar": "captions/vesper.en.srt"
+    },
+    "first_frame_empty": false,
+    "ai_generated": true,
+    "ai_realistic": true,
+    "ai_label_planned": true,
+    "elements": [
+      {
+        "id": "wordmark",
+        "kind": "logo",
+        "x": 96,
+        "y": 286,
+        "w": 888,
+        "h": 56
+      },
+      {
+        "id": "ring",
+        "kind": "product",
+        "x": 350,
+        "y": 356,
+        "w": 380,
+        "h": 380
+      },
+      {
+        "id": "title",
+        "kind": "text",
+        "x": 96,
+        "y": 770,
+        "w": 888,
+        "h": 280
+      },
+      {
+        "id": "captions",
+        "kind": "caption",
+        "x": 96,
+        "y": 1110,
+        "w": 888,
+        "h": 124
+      }
+    ]
+  },
+  {
+    "id": "Reel-1x1",
+    "file": "media/vesper-1x1.en.mp4",
+    "preset": "linkedin-video",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30,
+    "duration_s": 12,
+    "container": "mp4",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_kbps": 192,
+    "captions": {
+      "burned_in": true,
+      "sidecar": "captions/vesper.en.srt"
+    },
+    "first_frame_empty": false,
+    "ai_generated": true,
+    "ai_realistic": true,
+    "ai_label_planned": true,
+    "elements": [
+      {
+        "id": "wordmark",
+        "kind": "logo",
+        "x": 90,
+        "y": 84,
+        "w": 900,
+        "h": 50
+      },
+      {
+        "id": "ring",
+        "kind": "product",
+        "x": 380,
+        "y": 170,
+        "w": 320,
+        "h": 320
+      },
+      {
+        "id": "title",
+        "kind": "text",
+        "x": 90,
+        "y": 530,
+        "w": 900,
+        "h": 230
+      },
+      {
+        "id": "captions",
+        "kind": "caption",
+        "x": 90,
+        "y": 860,
+        "w": 900,
+        "h": 120
+      }
+    ]
+  },
+  {
+    "id": "Reel-16x9",
+    "file": "media/vesper-16x9.en.mp4",
+    "preset": "linkedin-video",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_s": 12,
+    "container": "mp4",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_kbps": 192,
+    "captions": {
+      "burned_in": true,
+      "sidecar": "captions/vesper.en.srt"
+    },
+    "first_frame_empty": false,
+    "ai_generated": true,
+    "ai_realistic": true,
+    "ai_label_planned": true,
+    "elements": [
+      {
+        "id": "wordmark",
+        "kind": "logo",
+        "x": 1010,
+        "y": 190,
+        "w": 780,
+        "h": 50
+      },
+      {
+        "id": "ring",
+        "kind": "product",
+        "x": 300,
+        "y": 250,
+        "w": 500,
+        "h": 500
+      },
+      {
+        "id": "title",
+        "kind": "text",
+        "x": 1010,
+        "y": 320,
+        "w": 780,
+        "h": 300
+      },
+      {
+        "id": "captions",
+        "kind": "caption",
+        "x": 1010,
+        "y": 770,
+        "w": 780,
+        "h": 124
+      }
+    ]
+  }
+]

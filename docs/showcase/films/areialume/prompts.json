@@ -1,0 +1,31 @@
+{
+  "generated_by": "takesheet/shot-prompt.mjs",
+  "errors": 0,
+  "warnings": 0,
+  "shots": [
+    {
+      "id": "s01",
+      "still_prompt": "An empty tropical beach seen from the air at sunrise: a curve of pale sand, turquoise water turning deep blue, a line of coconut palms, long waves breaking in white lines. Low warm sun from the left, long shadows of the palms on the sand. Aerial view from a drone about forty metres up, looking down at forty-five degrees, wide lens. The shoreline runs diagonally from the lower left to the upper right of a vertical frame. Travel documentary photograph, natural colour, fine detail in the water.",
+      "motion_prompt": "The waves roll in and foam spreads over the sand, palm leaves move in the wind. The drone flies slowly forward along the shoreline. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s02",
+      "still_prompt": "A woman in her thirties in a loose white linen dress walks barefoot along the waterline of an empty beach, seen from behind, her dark hair moving in the wind, a thin wave washing over her feet. Golden hour sun low in front of her, a warm rim of light on her hair and shoulders, glitter on the wet sand. 50 mm lens at hip height, a few steps behind her, shallow depth of field. She is in the upper two thirds of a vertical frame, the lower third is wet sand reflecting the sky. Editorial travel photograph, natural skin and fabric texture, natural colour, fine film grain.",
+      "motion_prompt": "She walks forward at an easy pace, the dress and her hair move in the wind, a wave slides in and pulls back around her feet. The camera follows her at the same pace. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s03",
+      "still_prompt": "A small clear wave washes over wet sand and a few seashells, foam bubbles and sun glitter on the water. Low sun from behind, backlit spray, bright sparkles on the water. 100 mm macro lens ten centimetres above the sand, very shallow depth of field, only water, sand and shells in the frame. The shells sit in the upper half of a vertical frame, the foam fills the lower half. Nature macro photograph, natural colour, fine detail.",
+      "motion_prompt": "The wave slides in slow motion over the shells, bubbles burst, and the water draws back leaving the sand shining. The camera holds its position. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s04",
+      "still_prompt": "A wooden deck of a small beach guesthouse at sunset: a woven hammock, a low table with two glasses of juice, white linen curtains, palm leaves, the sea behind. Orange sunset from behind the palms, long warm shadows on the boards. 35 mm lens at eye level. The hammock and the table are in the upper half of a vertical frame, the lower third is the wooden floor in warm light. Editorial travel photograph, natural colour, fine film grain.",
+      "motion_prompt": "The curtains and the hammock sway gently in the breeze, palm shadows move across the boards, the sea shimmers behind. The camera pushes in very slowly. Silent.",
+      "findings": []
+    }
+  ]
+}

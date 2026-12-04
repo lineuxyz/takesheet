@@ -1,0 +1,57 @@
+{
+  "generated_by": "takesheet/captions.mjs",
+  "language": "pt-BR",
+  "max_words": 6,
+  "cues": [
+    {
+      "n": 1,
+      "start_s": 0.5,
+      "end_s": 2.8,
+      "text": "Tudo começa na brasa.",
+      "lines": [
+        "Tudo começa na brasa."
+      ],
+      "segment": "n1"
+    },
+    {
+      "n": 2,
+      "start_s": 3.4,
+      "end_s": 5.8,
+      "text": "Fogo alto, mão firme.",
+      "lines": [
+        "Fogo alto, mão firme."
+      ],
+      "segment": "n2"
+    },
+    {
+      "n": 3,
+      "start_s": 6.4,
+      "end_s": 8.8,
+      "text": "O ponto certo, sem pressa.",
+      "lines": [
+        "O ponto certo, sem pressa."
+      ],
+      "segment": "n3"
+    },
+    {
+      "n": 4,
+      "start_s": 9.4,
+      "end_s": 11.8,
+      "text": "Fogolume, cozinha de fogo.",
+      "lines": [
+        "Fogolume, cozinha de fogo."
+      ],
+      "segment": "n4"
+    },
+    {
+      "n": 5,
+      "start_s": 12.3,
+      "end_s": 14.7,
+      "text": "Aberto de quinta a domingo.",
+      "lines": [
+        "Aberto de quinta a domingo."
+      ],
+      "segment": "n5"
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "takesheet": 1,
+  "project": "nevoalta-film",
+  "brief": {
+    "goal": "A 15 second photoreal film that introduces a perfume, for Instagram Reels and YouTube Shorts.",
+    "modes": [
+      "generate",
+      "voice",
+      "export"
+    ],
+    "language": "pt-BR",
+    "commercial": true,
+    "targets": [
+      "instagram-reels",
+      "youtube-shorts"
+    ],
+    "duration_s": 15,
+    "product": {
+      "name": "Nevoalta eau de parfum",
+      "reference_images": [
+        "ref/product.jpg"
+      ],
+      "must_not_change": [
+        "the square clear glass bottle with rounded edges",
+        "the pale green-gold liquid",
+        "the cylindrical matte black cap",
+        "the plain unbranded front"
+      ]
+    },
+    "claims": [
+      "notas de figo, cedro e pedra molhada",
+      "edição de cem frascos"
+    ],
+    "defaults_used": [
+      "Vertical 9:16 at 1080 x 1920 and 30 fps, because both targets are vertical placements.",
+      "Generated audio is not used, because the piece has its own narration.",
+      "Nevoalta is an invented brand. Nothing in this film shows a real place, product or company.",
+      "The product is invented, so no photograph of it exists. Its reference image was generated from text and stands in for the product photo; in a real job that file is the client's own photograph."
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The bottle appears as mist rolls past.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s01.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A square perfume bottle of thick clear glass with softly rounded edges, filled with a pale green-gold liquid, with a cylindrical matte black cap, its front plain and unbranded",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The bottle stands on wet dark slate, low mist rolling around it, the background black",
+        "light": "One cool beam of light from the upper right cutting through the mist, a bright edge on the glass",
+        "camera": "100 mm macro lens at table height, three-quarter view",
+        "composition": "The bottle is in the upper half of a vertical frame, the lower third is wet slate and mist",
+        "style": "Studio product photograph, natural colour, fine film grain",
+        "motion": "Mist rolls slowly past the bottle and the beam of light shifts through it, the bottle stays still",
+        "camera_move": "The camera pushes in very slowly",
+        "audio": "Silent",
+        "locks": [
+          "the square clear glass bottle with rounded edges",
+          "the pale green-gold liquid",
+          "the cylindrical matte black cap",
+          "the plain unbranded front"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24180-341c-7b73-ab62-d402ba633743",
+          "output": "takes/s01-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s02",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The notes: figs, cedar and wet stone in the rain.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s02.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A square perfume bottle of thick clear glass with softly rounded edges, filled with a pale green-gold liquid, with a cylindrical matte black cap, its front plain and unbranded",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The bottle stands among halved fresh figs, cedar shavings and wet grey stones, raindrops falling and beading on the glass",
+        "light": "Soft overcast daylight from above, small highlights in the raindrops",
+        "camera": "85 mm lens slightly above table height",
+        "composition": "The bottle is in the upper half of a vertical frame, the figs and stones around its base, the lower third is wet stone",
+        "style": "Editorial still-life photograph, natural colour, fine film grain",
+        "motion": "Raindrops fall and splash on the stones and the figs, a drop runs down the glass, the bottle stays still",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent",
+        "locks": [
+          "the square clear glass bottle with rounded edges",
+          "the pale green-gold liquid",
+          "the cylindrical matte black cap",
+          "the plain unbranded front"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24180-341b-7813-9f36-9996abb6af28",
+          "output": "takes/s02-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s03",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Water: a crown of water rises around the bottle.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s03.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A square perfume bottle of thick clear glass with softly rounded edges, filled with a pale green-gold liquid, with a cylindrical matte black cap, its front plain and unbranded",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The bottle stands in a shallow pool of dark water; a crown of water rises around its base, drops frozen in the air",
+        "light": "A hard light from behind on the left, the drops backlit, the background black",
+        "camera": "85 mm lens at water level",
+        "composition": "The bottle is centred in the upper half of a vertical frame, the lower third is dark water with ripples",
+        "style": "Studio product photograph, natural colour, crisp detail",
+        "motion": "The crown of water rises in slow motion around the bottle and falls back, ripples spread, the bottle stays still",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent",
+        "locks": [
+          "the square clear glass bottle with rounded edges",
+          "the pale green-gold liquid",
+          "the cylindrical matte black cap",
+          "the plain unbranded front"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24180-341b-7233-a0a2-a13c18c19053",
+          "output": "takes/s03-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s04",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Morning: the bottle on moss as sun comes through mist.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s04.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A square perfume bottle of thick clear glass with softly rounded edges, filled with a pale green-gold liquid, with a cylindrical matte black cap, its front plain and unbranded",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The bottle rests on a mossy rock in a forest at dawn, ferns around it, rays of sun coming through the mist between the trees",
+        "light": "Low sun from behind on the right, shafts of light in the mist, a glow through the green-gold liquid",
+        "camera": "50 mm lens at the height of the rock, shallow depth of field",
+        "composition": "The bottle is in the upper half of a vertical frame, the lower third is moss in soft shadow",
+        "style": "Editorial still-life photograph, natural colour, fine film grain",
+        "motion": "The rays of sun move slowly through the mist, the ferns sway a little, the liquid glows",
+        "camera_move": "The camera moves a few degrees around the bottle to the left",
+        "audio": "Silent",
+        "locks": [
+          "the square clear glass bottle with rounded edges",
+          "the pale green-gold liquid",
+          "the cylindrical matte black cap",
+          "the plain unbranded front"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24180-341b-7cb1-aebf-a8101bbcb573",
+          "output": "takes/s04-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s05",
+      "kind": "motion",
+      "duration_s": 3,
+      "purpose": "End card drawn in code: the name, a hairline and the address. No generated image.",
+      "shows_product": false,
+      "on_screen_text": [
+        {
+          "text": "NEVOALTA",
+          "kind": "logo",
+          "layer": "edit"
+        },
+        {
+          "text": "Nevoalta",
+          "kind": "text",
+          "layer": "edit"
+        },
+        {
+          "text": "nevoalta.example",
+          "kind": "cta",
+          "layer": "edit"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "pf_dora (pt-BR)",
+    "hosted": false,
+    "generated": true,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "narration.pt-BR.json"
+  },
+  "exports": [
+    {
+      "id": "film-instagram",
+      "preset": "instagram-reels",
+      "file": "../../media/nevoalta-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/nevoalta.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "film-shorts",
+      "preset": "youtube-shorts",
+      "file": "../../media/nevoalta-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/nevoalta.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    }
+  ],
+  "spend": {
+    "currency": "USD",
+    "approvals": [
+      {
+        "id": "a-image",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "blackforestlabs/flux-3.1/text-to-image",
+        "max_jobs": 1,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a-edit",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "fal-ai/nano-banana-pro/edit",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a-video",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "kling/v4/image-to-video",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      }
+    ]
+  }
+}

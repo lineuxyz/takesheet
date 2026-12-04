@@ -1,0 +1,31 @@
+{
+  "generated_by": "takesheet/shot-prompt.mjs",
+  "errors": 0,
+  "warnings": 0,
+  "shots": [
+    {
+      "id": "s01",
+      "still_prompt": "A square perfume bottle of thick clear glass with softly rounded edges, filled with a pale green-gold liquid, with a cylindrical matte black cap, its front plain and unbranded. Image 1 is the product. Reproduce it exactly as photographed. The bottle stands on wet dark slate, low mist rolling around it, the background black. One cool beam of light from the upper right cutting through the mist, a bright edge on the glass. 100 mm macro lens at table height, three-quarter view. The bottle is in the upper half of a vertical frame, the lower third is wet slate and mist. Studio product photograph, natural colour, fine film grain. Keep exactly as in the reference image: the square clear glass bottle with rounded edges; the pale green-gold liquid; the cylindrical matte black cap; the plain unbranded front.",
+      "motion_prompt": "Mist rolls slowly past the bottle and the beam of light shifts through it, the bottle stays still. The camera pushes in very slowly. Silent. Keep exactly as in the reference image: the square clear glass bottle with rounded edges; the pale green-gold liquid; the cylindrical matte black cap; the plain unbranded front.",
+      "findings": []
+    },
+    {
+      "id": "s02",
+      "still_prompt": "A square perfume bottle of thick clear glass with softly rounded edges, filled with a pale green-gold liquid, with a cylindrical matte black cap, its front plain and unbranded. Image 1 is the product. Reproduce it exactly as photographed. The bottle stands among halved fresh figs, cedar shavings and wet grey stones, raindrops falling and beading on the glass. Soft overcast daylight from above, small highlights in the raindrops. 85 mm lens slightly above table height. The bottle is in the upper half of a vertical frame, the figs and stones around its base, the lower third is wet stone. Editorial still-life photograph, natural colour, fine film grain. Keep exactly as in the reference image: the square clear glass bottle with rounded edges; the pale green-gold liquid; the cylindrical matte black cap; the plain unbranded front.",
+      "motion_prompt": "Raindrops fall and splash on the stones and the figs, a drop runs down the glass, the bottle stays still. The camera holds its position. Silent. Keep exactly as in the reference image: the square clear glass bottle with rounded edges; the pale green-gold liquid; the cylindrical matte black cap; the plain unbranded front.",
+      "findings": []
+    },
+    {
+      "id": "s03",
+      "still_prompt": "A square perfume bottle of thick clear glass with softly rounded edges, filled with a pale green-gold liquid, with a cylindrical matte black cap, its front plain and unbranded. Image 1 is the product. Reproduce it exactly as photographed. The bottle stands in a shallow pool of dark water; a crown of water rises around its base, drops frozen in the air. A hard light from behind on the left, the drops backlit, the background black. 85 mm lens at water level. The bottle is centred in the upper half of a vertical frame, the lower third is dark water with ripples. Studio product photograph, natural colour, crisp detail. Keep exactly as in the reference image: the square clear glass bottle with rounded edges; the pale green-gold liquid; the cylindrical matte black cap; the plain unbranded front.",
+      "motion_prompt": "The crown of water rises in slow motion around the bottle and falls back, ripples spread, the bottle stays still. The camera holds its position. Silent. Keep exactly as in the reference image: the square clear glass bottle with rounded edges; the pale green-gold liquid; the cylindrical matte black cap; the plain unbranded front.",
+      "findings": []
+    },
+    {
+      "id": "s04",
+      "still_prompt": "A square perfume bottle of thick clear glass with softly rounded edges, filled with a pale green-gold liquid, with a cylindrical matte black cap, its front plain and unbranded. Image 1 is the product. Reproduce it exactly as photographed. The bottle rests on a mossy rock in a forest at dawn, ferns around it, rays of sun coming through the mist between the trees. Low sun from behind on the right, shafts of light in the mist, a glow through the green-gold liquid. 50 mm lens at the height of the rock, shallow depth of field. The bottle is in the upper half of a vertical frame, the lower third is moss in soft shadow. Editorial still-life photograph, natural colour, fine film grain. Keep exactly as in the reference image: the square clear glass bottle with rounded edges; the pale green-gold liquid; the cylindrical matte black cap; the plain unbranded front.",
+      "motion_prompt": "The rays of sun move slowly through the mist, the ferns sway a little, the liquid glows. The camera moves a few degrees around the bottle to the left. Silent. Keep exactly as in the reference image: the square clear glass bottle with rounded edges; the pale green-gold liquid; the cylindrical matte black cap; the plain unbranded front.",
+      "findings": []
+    }
+  ]
+}

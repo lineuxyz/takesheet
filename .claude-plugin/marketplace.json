@@ -1,0 +1,16 @@
+{
+  "name": "takesheet",
+  "owner": {
+    "name": "lineuxyz",
+    "url": "https://github.com/lineuxyz"
+  },
+  "description": "Video and voice production for agents: one take sheet for motion graphics, AI video, voice and per-network export.",
+  "plugins": [
+    {
+      "name": "takesheet",
+      "source": "./",
+      "description": "Plan, generate, voice and export social video. Spend gate before any paid call, product shots from the real photo, text composed in the edit, consent record for a cloned voice. Bring your own key, or use none.",
+      "version": "1.0.0"
+    }
+  ]
+}

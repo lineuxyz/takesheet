@@ -1,0 +1,203 @@
+{
+  "generated_by": "docs/showcase/reel/voice/make_narration.py",
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "model_license": "Apache-2.0",
+  "runs": "on this machine; nothing was sent to a service",
+  "environment": {
+    "python": "3.12.13",
+    "mlx-audio": "0.6.9",
+    "misaki": "0.9.4",
+    "soundfile": "0.14.0"
+  },
+  "sample_rate": 24000,
+  "channels": 1,
+  "total_s": 12.0,
+  "speed": 1.0,
+  "target_lufs": -14.0,
+  "peak_ceiling_db": -2.0,
+  "min_gap_s": 0.2,
+  "levels_measured_by": "this script (ITU-R BS.1770 gating, true peak at four times the sample rate)",
+  "languages": {
+    "en": {
+      "lang_code": "b",
+      "voice": "bf_emma",
+      "file": "public/voice/vesper.en.wav",
+      "sha256": "9ca37981121feae9feeadd3748a696f7f3e1d2c04d6b417f10a9fe5f0b22c9e6",
+      "bytes": 576044,
+      "levels": {
+        "integrated_lufs": -14.04,
+        "sample_peak_db": -2.0,
+        "true_peak_db": -1.39,
+        "gain_db": 10.83,
+        "limiter_max_reduction_db": 6.59,
+        "limiter_active_share": 0.3367
+      },
+      "segments": [
+        {
+          "id": "n1",
+          "text": "Evening has a colour.",
+          "start_s": 0.4,
+          "end_s": 1.7,
+          "spoken_s": 1.223,
+          "spoken_end_s": 1.623,
+          "silence_after_s": 1.177,
+          "pauses": []
+        },
+        {
+          "id": "n2",
+          "text": "We set it in gold.",
+          "start_s": 2.8,
+          "end_s": 4.2,
+          "spoken_s": 1.341,
+          "spoken_end_s": 4.141,
+          "silence_after_s": 1.259,
+          "pauses": []
+        },
+        {
+          "id": "n3",
+          "text": "One oval stone. Recycled gold, eighteen karat.",
+          "start_s": 5.4,
+          "end_s": 8.7,
+          "spoken_s": 3.275,
+          "spoken_end_s": 8.675,
+          "silence_after_s": 0.325,
+          "pauses": [
+            [
+              6.47,
+              6.78
+            ]
+          ]
+        },
+        {
+          "id": "n4",
+          "text": "Made to order, in twenty-one days.",
+          "start_s": 9.0,
+          "end_s": 11.0,
+          "spoken_s": 1.912,
+          "spoken_end_s": 10.912,
+          "silence_after_s": 1.088,
+          "pauses": []
+        }
+      ]
+    },
+    "pt-BR": {
+      "lang_code": "p",
+      "voice": "pf_dora",
+      "file": "public/voice/vesper.pt-BR.wav",
+      "sha256": "aa2cb2013243405df03da81ffa2d293bd32a88b5ed3c3dcaf527277f6c2af89f",
+      "bytes": 576044,
+      "levels": {
+        "integrated_lufs": -14.04,
+        "sample_peak_db": -2.0,
+        "true_peak_db": -1.51,
+        "gain_db": 16.96,
+        "limiter_max_reduction_db": 13.69,
+        "limiter_active_share": 0.4406
+      },
+      "segments": [
+        {
+          "id": "n1",
+          "text": "O entardecer tem cor.",
+          "start_s": 0.4,
+          "end_s": 1.9,
+          "spoken_s": 1.442,
+          "spoken_end_s": 1.842,
+          "silence_after_s": 0.958,
+          "pauses": []
+        },
+        {
+          "id": "n2",
+          "text": "Nós a guardamos em ouro.",
+          "start_s": 2.8,
+          "end_s": 4.3,
+          "spoken_s": 1.46,
+          "spoken_end_s": 4.26,
+          "silence_after_s": 1.14,
+          "pauses": []
+        },
+        {
+          "id": "n3",
+          "text": "Uma pedra oval. Ouro reciclado, dezoito quilates.",
+          "start_s": 5.4,
+          "end_s": 8.4,
+          "spoken_s": 2.933,
+          "spoken_end_s": 8.333,
+          "silence_after_s": 0.667,
+          "pauses": []
+        },
+        {
+          "id": "n4",
+          "text": "Sob encomenda, em três semanas.",
+          "start_s": 9.0,
+          "end_s": 11.0,
+          "spoken_s": 1.957,
+          "spoken_end_s": 10.957,
+          "silence_after_s": 1.043,
+          "pauses": []
+        }
+      ]
+    },
+    "es": {
+      "lang_code": "e",
+      "voice": "ef_dora",
+      "file": "public/voice/vesper.es.wav",
+      "sha256": "813de42a82d48eca10b6f73c36fd22532b062a12e594ea0a7ef8db23842fa006",
+      "bytes": 576044,
+      "levels": {
+        "integrated_lufs": -14.05,
+        "sample_peak_db": -2.0,
+        "true_peak_db": -1.46,
+        "gain_db": 17.02,
+        "limiter_max_reduction_db": 13.9,
+        "limiter_active_share": 0.4435
+      },
+      "segments": [
+        {
+          "id": "n1",
+          "text": "El atardecer tiene color.",
+          "start_s": 0.4,
+          "end_s": 2.0,
+          "spoken_s": 1.522,
+          "spoken_end_s": 1.921,
+          "silence_after_s": 0.878,
+          "pauses": []
+        },
+        {
+          "id": "n2",
+          "text": "Lo guardamos en oro.",
+          "start_s": 2.8,
+          "end_s": 4.2,
+          "spoken_s": 1.316,
+          "spoken_end_s": 4.116,
+          "silence_after_s": 1.284,
+          "pauses": []
+        },
+        {
+          "id": "n3",
+          "text": "Una piedra oval. Oro reciclado, dieciocho quilates.",
+          "start_s": 5.4,
+          "end_s": 8.4,
+          "spoken_s": 2.939,
+          "spoken_end_s": 8.339,
+          "silence_after_s": 0.661,
+          "pauses": [
+            [
+              6.29,
+              6.47
+            ]
+          ]
+        },
+        {
+          "id": "n4",
+          "text": "Por encargo, en veintiún días.",
+          "start_s": 9.0,
+          "end_s": 10.9,
+          "spoken_s": 1.843,
+          "spoken_end_s": 10.843,
+          "silence_after_s": 1.157,
+          "pauses": []
+        }
+      ]
+    }
+  }
+}

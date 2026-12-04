@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "id": "n1",
+      "start_s": 0.5,
+      "end_s": 2.8,
+      "text": "The street is yours tonight."
+    },
+    {
+      "id": "n2",
+      "start_s": 3.4,
+      "end_s": 5.8,
+      "text": "Every step lands soft."
+    },
+    {
+      "id": "n3",
+      "start_s": 6.4,
+      "end_s": 8.8,
+      "text": "Rain is only weather."
+    },
+    {
+      "id": "n4",
+      "start_s": 9.4,
+      "end_s": 11.8,
+      "text": "Ventoalto, running shoes."
+    },
+    {
+      "id": "n5",
+      "start_s": 12.3,
+      "end_s": 14.7,
+      "text": "Out this spring."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "generated_by": "takesheet/captions.mjs",
+  "language": "en",
+  "max_words": 4,
+  "cues": [
+    {
+      "n": 1,
+      "start_s": 0.4,
+      "end_s": 1.7,
+      "text": "Evening has a colour.",
+      "lines": [
+        "Evening has a colour."
+      ],
+      "segment": "n1"
+    },
+    {
+      "n": 2,
+      "start_s": 2.8,
+      "end_s": 3.541,
+      "text": "We set it",
+      "lines": [
+        "We set it"
+      ],
+      "segment": "n2"
+    },
+    {
+      "n": 3,
+      "start_s": 3.541,
+      "end_s": 4.2,
+      "text": "in gold.",
+      "lines": [
+        "in gold."
+      ],
+      "segment": "n2"
+    },
+    {
+      "n": 4,
+      "start_s": 5.4,
+      "end_s": 6.5,
+      "text": "One oval stone.",
+      "lines": [
+        "One oval stone."
+      ],
+      "segment": "n3"
+    },
+    {
+      "n": 5,
+      "start_s": 6.5,
+      "end_s": 8.7,
+      "text": "Recycled gold, eighteen karat.",
+      "lines": [
+        "Recycled gold, eighteen karat."
+      ],
+      "segment": "n3"
+    },
+    {
+      "n": 6,
+      "start_s": 9,
+      "end_s": 9.848,
+      "text": "Made to order,",
+      "lines": [
+        "Made to order,"
+      ],
+      "segment": "n4"
+    },
+    {
+      "n": 7,
+      "start_s": 9.848,
+      "end_s": 11,
+      "text": "in twenty-one days.",
+      "lines": [
+        "in twenty-one days."
+      ],
+      "segment": "n4"
+    }
+  ]
+}

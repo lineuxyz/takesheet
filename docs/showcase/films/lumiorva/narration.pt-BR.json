@@ -1,0 +1,35 @@
+{
+  "language": "pt-BR",
+  "segments": [
+    {
+      "id": "n1",
+      "start_s": 0.5,
+      "end_s": 2.8,
+      "text": "Sua pele, de manhã cedo."
+    },
+    {
+      "id": "n2",
+      "start_s": 3.4,
+      "end_s": 5.8,
+      "text": "Uma gota basta."
+    },
+    {
+      "id": "n3",
+      "start_s": 6.4,
+      "end_s": 8.8,
+      "text": "Leve como água."
+    },
+    {
+      "id": "n4",
+      "start_s": 9.4,
+      "end_s": 11.8,
+      "text": "Lumiorva, sérum de orvalho."
+    },
+    {
+      "id": "n5",
+      "start_s": 12.3,
+      "end_s": 14.7,
+      "text": "Feito em pequenos lotes."
+    }
+  ]
+}

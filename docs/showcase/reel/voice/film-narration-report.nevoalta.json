@@ -1,0 +1,92 @@
+{
+  "generated_by": "docs/showcase/reel/voice/make_film_narration.py",
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "model_license": "Apache-2.0",
+  "runs": "on this machine; nothing was sent to a service",
+  "sample_rate": 24000,
+  "channels": 1,
+  "total_s": 15.0,
+  "speed": 1.0,
+  "target_lufs": -14.0,
+  "narration": {
+    "lang_code": "p",
+    "voice": "pf_dora",
+    "file": "public/voice/nevoalta.pt-BR.wav",
+    "sha256": "efd0b0b21d8d9d3613cfe1eed1ca8cd926c33cf9abe79645cebbb49c9ad915d3",
+    "bytes": 720044,
+    "levels": {
+      "integrated_lufs": -14.05,
+      "sample_peak_db": -2.0,
+      "true_peak_db": -1.01,
+      "gain_db": 17.62,
+      "limiter_max_reduction_db": 14.1,
+      "limiter_active_share": 0.3677
+    },
+    "segments": [
+      {
+        "id": "n1",
+        "text": "Antes da chuva, o silêncio.",
+        "start_s": 0.5,
+        "end_s": 2.8,
+        "spoken_s": 1.638,
+        "spoken_end_s": 2.138,
+        "silence_after_s": 1.262,
+        "pauses": []
+      },
+      {
+        "id": "n2",
+        "text": "Figo, cedro e pedra molhada.",
+        "start_s": 3.4,
+        "end_s": 5.8,
+        "spoken_s": 1.915,
+        "spoken_end_s": 5.315,
+        "silence_after_s": 1.085,
+        "pauses": []
+      },
+      {
+        "id": "n3",
+        "text": "Fica na pele, devagar.",
+        "start_s": 6.4,
+        "end_s": 8.8,
+        "spoken_s": 1.496,
+        "spoken_end_s": 7.896,
+        "silence_after_s": 1.504,
+        "pauses": []
+      },
+      {
+        "id": "n4",
+        "text": "Nevoalta, eau de parfum.",
+        "start_s": 9.4,
+        "end_s": 11.8,
+        "spoken_s": 1.643,
+        "spoken_end_s": 11.043,
+        "silence_after_s": 1.257,
+        "pauses": []
+      },
+      {
+        "id": "n5",
+        "text": "Edição de cem frascos.",
+        "start_s": 12.3,
+        "end_s": 14.7,
+        "spoken_s": 1.529,
+        "spoken_end_s": 13.829,
+        "silence_after_s": 1.171,
+        "pauses": []
+      }
+    ]
+  },
+  "bed": {
+    "file": "public/voice/vesper-film.bed.wav",
+    "sha256": "19b1bf48580e3d3435735ac92680bbea04fab1122cc23e23fe0f571c1c0679e9",
+    "bytes": 720044,
+    "made_of": "sine waves written by this script",
+    "peak_db": -27.0,
+    "notes_hz": [
+      110.0,
+      164.81,
+      220.0,
+      277.18,
+      329.63
+    ]
+  }
+}

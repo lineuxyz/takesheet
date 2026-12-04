@@ -1,0 +1,481 @@
+{
+  "generated_from": "docs/showcase/ultra-realistic and docs/showcase/films: brand, palette, cut points and the caption cues that captions.mjs wrote",
+  "films": {
+    "vesper": {
+      "id": "Film-9x16",
+      "brand": "TESSALUZ",
+      "title": "Vésper",
+      "url": "tessaluz.example",
+      "lang": "en",
+      "night": "#100F0D",
+      "glow": "#7A3B1D",
+      "accent": "#C9A45A",
+      "wordmark": "#EBD49B",
+      "scrim": false,
+      "clips": "film",
+      "voice": "voice/vesper-film.en.wav",
+      "cuts": [
+        0,
+        3,
+        6.5,
+        9.5,
+        12
+      ],
+      "cues": [
+        {
+          "n": 1,
+          "start_s": 0.5,
+          "end_s": 2.7,
+          "text": "Evening has a colour.",
+          "lines": [
+            "Evening has a colour."
+          ]
+        },
+        {
+          "n": 2,
+          "start_s": 3.3,
+          "end_s": 6.1,
+          "text": "One oval stone, held in gold.",
+          "lines": [
+            "One oval stone, held in gold."
+          ]
+        },
+        {
+          "n": 3,
+          "start_s": 6.8,
+          "end_s": 9.2,
+          "text": "A plain band. Nothing added.",
+          "lines": [
+            "A plain band. Nothing added."
+          ]
+        },
+        {
+          "n": 4,
+          "start_s": 9.7,
+          "end_s": 11.7,
+          "text": "Vésper, by Tessaluz.",
+          "lines": [
+            "Vésper, by Tessaluz."
+          ]
+        },
+        {
+          "n": 5,
+          "start_s": 12.2,
+          "end_s": 14.6,
+          "text": "Made to order, in twenty-one days.",
+          "lines": [
+            "Made to order, in twenty-one days."
+          ]
+        }
+      ]
+    },
+    "areialume": {
+      "id": "Film-areialume",
+      "brand": "AREIALUME",
+      "title": "Areialume",
+      "url": "areialume.example",
+      "lang": "pt-BR",
+      "night": "#0E1517",
+      "glow": "#C8793A",
+      "accent": "#C8793A",
+      "wordmark": "#F4EEE2",
+      "scrim": true,
+      "clips": "film/areialume",
+      "voice": "voice/areialume.pt-BR.wav",
+      "cuts": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "cues": [
+        {
+          "n": 1,
+          "start_s": 0.5,
+          "end_s": 2.8,
+          "text": "O dia começa devagar.",
+          "lines": [
+            "O dia começa devagar."
+          ]
+        },
+        {
+          "n": 2,
+          "start_s": 3.4,
+          "end_s": 5.8,
+          "text": "Pé na areia, sem pressa.",
+          "lines": [
+            "Pé na areia, sem pressa."
+          ]
+        },
+        {
+          "n": 3,
+          "start_s": 6.4,
+          "end_s": 8.8,
+          "text": "O mar faz o resto.",
+          "lines": [
+            "O mar faz o resto."
+          ]
+        },
+        {
+          "n": 4,
+          "start_s": 9.4,
+          "end_s": 11.8,
+          "text": "Areialume, pousada à beira-mar.",
+          "lines": [
+            "Areialume, pousada à beira-mar."
+          ]
+        },
+        {
+          "n": 5,
+          "start_s": 12.3,
+          "end_s": 14.7,
+          "text": "Reservas abertas para o verão.",
+          "lines": [
+            "Reservas abertas para o verão."
+          ]
+        }
+      ]
+    },
+    "lumiorva": {
+      "id": "Film-lumiorva",
+      "brand": "LUMIORVA",
+      "title": "Lumiorva",
+      "url": "lumiorva.example",
+      "lang": "pt-BR",
+      "night": "#14110F",
+      "glow": "#D9A75A",
+      "accent": "#D9A75A",
+      "wordmark": "#F4EEE2",
+      "scrim": true,
+      "clips": "film/lumiorva",
+      "voice": "voice/lumiorva.pt-BR.wav",
+      "cuts": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "cues": [
+        {
+          "n": 1,
+          "start_s": 0.5,
+          "end_s": 2.8,
+          "text": "Sua pele, de manhã cedo.",
+          "lines": [
+            "Sua pele, de manhã cedo."
+          ]
+        },
+        {
+          "n": 2,
+          "start_s": 3.4,
+          "end_s": 5.8,
+          "text": "Uma gota basta.",
+          "lines": [
+            "Uma gota basta."
+          ]
+        },
+        {
+          "n": 3,
+          "start_s": 6.4,
+          "end_s": 8.8,
+          "text": "Leve como água.",
+          "lines": [
+            "Leve como água."
+          ]
+        },
+        {
+          "n": 4,
+          "start_s": 9.4,
+          "end_s": 11.8,
+          "text": "Lumiorva, sérum de orvalho.",
+          "lines": [
+            "Lumiorva, sérum de orvalho."
+          ]
+        },
+        {
+          "n": 5,
+          "start_s": 12.3,
+          "end_s": 14.7,
+          "text": "Feito em pequenos lotes.",
+          "lines": [
+            "Feito em pequenos lotes."
+          ]
+        }
+      ]
+    },
+    "torraluz": {
+      "id": "Film-torraluz",
+      "brand": "TORRALUZ",
+      "title": "Torraluz",
+      "url": "torraluz.example",
+      "lang": "en",
+      "night": "#120D0A",
+      "glow": "#B5642B",
+      "accent": "#B5642B",
+      "wordmark": "#F4EEE2",
+      "scrim": true,
+      "clips": "film/torraluz",
+      "voice": "voice/torraluz.en.wav",
+      "cuts": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "cues": [
+        {
+          "n": 1,
+          "start_s": 0.5,
+          "end_s": 2.8,
+          "text": "Roasted at first light.",
+          "lines": [
+            "Roasted at first light."
+          ]
+        },
+        {
+          "n": 2,
+          "start_s": 3.4,
+          "end_s": 5.8,
+          "text": "Pulled a moment ago.",
+          "lines": [
+            "Pulled a moment ago."
+          ]
+        },
+        {
+          "n": 3,
+          "start_s": 6.4,
+          "end_s": 8.8,
+          "text": "Worth slowing down for.",
+          "lines": [
+            "Worth slowing down for."
+          ]
+        },
+        {
+          "n": 4,
+          "start_s": 9.4,
+          "end_s": 11.8,
+          "text": "Torraluz, small-batch coffee.",
+          "lines": [
+            "Torraluz, small-batch coffee."
+          ]
+        },
+        {
+          "n": 5,
+          "start_s": 12.3,
+          "end_s": 14.7,
+          "text": "Fresh to your door, every Friday.",
+          "lines": [
+            "Fresh to your door, every Friday."
+          ]
+        }
+      ]
+    },
+    "ventoalto": {
+      "id": "Film-ventoalto",
+      "brand": "VENTOALTO",
+      "title": "Ventoalto",
+      "url": "ventoalto.example",
+      "lang": "en",
+      "night": "#0B0F14",
+      "glow": "#E0563B",
+      "accent": "#E0563B",
+      "wordmark": "#F4EEE2",
+      "scrim": true,
+      "clips": "film/ventoalto",
+      "voice": "voice/ventoalto.en.wav",
+      "cuts": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "cues": [
+        {
+          "n": 1,
+          "start_s": 0.5,
+          "end_s": 2.8,
+          "text": "The street is yours tonight.",
+          "lines": [
+            "The street is yours tonight."
+          ]
+        },
+        {
+          "n": 2,
+          "start_s": 3.4,
+          "end_s": 5.8,
+          "text": "Every step lands soft.",
+          "lines": [
+            "Every step lands soft."
+          ]
+        },
+        {
+          "n": 3,
+          "start_s": 6.4,
+          "end_s": 8.8,
+          "text": "Rain is only weather.",
+          "lines": [
+            "Rain is only weather."
+          ]
+        },
+        {
+          "n": 4,
+          "start_s": 9.4,
+          "end_s": 11.8,
+          "text": "Ventoalto, running shoes.",
+          "lines": [
+            "Ventoalto, running shoes."
+          ]
+        },
+        {
+          "n": 5,
+          "start_s": 12.3,
+          "end_s": 14.7,
+          "text": "Out this spring.",
+          "lines": [
+            "Out this spring."
+          ]
+        }
+      ]
+    },
+    "nevoalta": {
+      "id": "Film-nevoalta",
+      "brand": "NEVOALTA",
+      "title": "Nevoalta",
+      "url": "nevoalta.example",
+      "lang": "pt-BR",
+      "night": "#0C1210",
+      "glow": "#6F8F5A",
+      "accent": "#6F8F5A",
+      "wordmark": "#F4EEE2",
+      "scrim": true,
+      "clips": "film/nevoalta",
+      "voice": "voice/nevoalta.pt-BR.wav",
+      "cuts": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "cues": [
+        {
+          "n": 1,
+          "start_s": 0.5,
+          "end_s": 2.8,
+          "text": "Antes da chuva, o silêncio.",
+          "lines": [
+            "Antes da chuva, o silêncio."
+          ]
+        },
+        {
+          "n": 2,
+          "start_s": 3.4,
+          "end_s": 5.8,
+          "text": "Figo, cedro e pedra molhada.",
+          "lines": [
+            "Figo, cedro e pedra molhada."
+          ]
+        },
+        {
+          "n": 3,
+          "start_s": 6.4,
+          "end_s": 8.8,
+          "text": "Fica na pele, devagar.",
+          "lines": [
+            "Fica na pele, devagar."
+          ]
+        },
+        {
+          "n": 4,
+          "start_s": 9.4,
+          "end_s": 11.8,
+          "text": "Nevoalta, eau de parfum.",
+          "lines": [
+            "Nevoalta, eau de parfum."
+          ]
+        },
+        {
+          "n": 5,
+          "start_s": 12.3,
+          "end_s": 14.7,
+          "text": "Edição de cem frascos.",
+          "lines": [
+            "Edição de cem frascos."
+          ]
+        }
+      ]
+    },
+    "fogolume": {
+      "id": "Film-fogolume",
+      "brand": "FOGOLUME",
+      "title": "Fogolume",
+      "url": "fogolume.example",
+      "lang": "pt-BR",
+      "night": "#120B08",
+      "glow": "#D2551F",
+      "accent": "#D2551F",
+      "wordmark": "#F4EEE2",
+      "scrim": true,
+      "clips": "film/fogolume",
+      "voice": "voice/fogolume.pt-BR.wav",
+      "cuts": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "cues": [
+        {
+          "n": 1,
+          "start_s": 0.5,
+          "end_s": 2.8,
+          "text": "Tudo começa na brasa.",
+          "lines": [
+            "Tudo começa na brasa."
+          ]
+        },
+        {
+          "n": 2,
+          "start_s": 3.4,
+          "end_s": 5.8,
+          "text": "Fogo alto, mão firme.",
+          "lines": [
+            "Fogo alto, mão firme."
+          ]
+        },
+        {
+          "n": 3,
+          "start_s": 6.4,
+          "end_s": 8.8,
+          "text": "O ponto certo, sem pressa.",
+          "lines": [
+            "O ponto certo, sem pressa."
+          ]
+        },
+        {
+          "n": 4,
+          "start_s": 9.4,
+          "end_s": 11.8,
+          "text": "Fogolume, cozinha de fogo.",
+          "lines": [
+            "Fogolume, cozinha de fogo."
+          ]
+        },
+        {
+          "n": 5,
+          "start_s": 12.3,
+          "end_s": 14.7,
+          "text": "Aberto de quinta a domingo.",
+          "lines": [
+            "Aberto de quinta a domingo."
+          ]
+        }
+      ]
+    }
+  }
+}

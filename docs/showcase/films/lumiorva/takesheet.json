@@ -1,0 +1,384 @@
+{
+  "takesheet": 1,
+  "project": "lumiorva-film",
+  "brief": {
+    "goal": "A 15 second photoreal film that introduces a face serum, for Instagram Reels and YouTube Shorts.",
+    "modes": [
+      "generate",
+      "voice",
+      "export"
+    ],
+    "language": "pt-BR",
+    "commercial": true,
+    "targets": [
+      "instagram-reels",
+      "youtube-shorts"
+    ],
+    "duration_s": 15,
+    "product": {
+      "name": "Lumiorva serum",
+      "reference_images": [
+        "ref/product.jpg"
+      ],
+      "must_not_change": [
+        "the rounded clear glass bottle",
+        "the pale golden serum",
+        "the matte white dropper cap",
+        "the plain blank cream band"
+      ]
+    },
+    "claims": [
+      "feito em pequenos lotes"
+    ],
+    "defaults_used": [
+      "Vertical 9:16 at 1080 x 1920 and 30 fps, because both targets are vertical placements.",
+      "Generated audio is not used, because the piece has its own narration.",
+      "Lumiorva is an invented brand. Nothing in this film shows a real place, product or company.",
+      "The product is invented, so no photograph of it exists. Its reference image was generated from text and stands in for the product photo; in a real job that file is the client's own photograph.",
+      "The person in this film does not exist. She was generated from a text description, with no photograph of anyone as a reference."
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The product: one golden drop falls from the dropper.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s01.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A small clear glass dropper bottle with rounded shoulders, filled with a pale golden serum, with a matte white dropper cap and a plain blank cream band around it",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The bottle stands open on wet pale stone; above it its glass dropper holds one golden drop about to fall; beads of water on the stone",
+        "light": "Soft morning daylight from a window on the left, a bright edge on the glass",
+        "camera": "100 mm macro lens, focus on the drop at the tip of the dropper",
+        "composition": "The dropper tip is in the upper third of a vertical frame, the bottle below it, the lower third is wet stone",
+        "style": "Beauty product photograph, natural colour, clean and bright",
+        "motion": "The golden drop swells, falls in slow motion into the bottle and a small ripple spreads on the serum",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent",
+        "locks": [
+          "the rounded clear glass bottle",
+          "the pale golden serum",
+          "the matte white dropper cap",
+          "the plain blank cream band"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a2417c-040e-70c0-8466-ca7d0c8f7b53",
+          "output": "takes/s01-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s02",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "A face in morning light, eyes opening.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s02.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "Close portrait of a woman in her early thirties with light brown skin and dark hair pulled back, bare shoulders, eyes closed, face relaxed, fine drops of water on her cheeks and forehead, visible skin texture and pores",
+        "light": "Soft morning window light from the left, gentle shadow on the right cheek",
+        "camera": "85 mm lens at eye level, shallow depth of field, focus on the near eye",
+        "composition": "Her face fills the upper two thirds of a vertical frame, her neck and shoulders the lower third, pale neutral background",
+        "style": "Beauty editorial photograph, unretouched natural skin, natural colour",
+        "motion": "She opens her eyes slowly and a small smile begins, a drop of water runs down her cheek",
+        "camera_move": "The camera pushes in very slowly",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a2417c-040e-70c0-8466-ca8e40fbfa60",
+          "output": "takes/s02-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s03",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The same woman spreads the serum on her cheek.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s03.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "role": "Image 1 is the same woman. Keep her face exactly as photographed",
+        "scene": "The woman touches her cheek with two fingertips, spreading a thin layer of golden serum, her skin dewy, her eyes looking down",
+        "light": "Soft morning window light from the left",
+        "camera": "100 mm macro lens, tight on her cheek, eye and fingers",
+        "composition": "Her eye and her fingers are in the upper half of a vertical frame, the jawline and neck in the lower half",
+        "style": "Beauty editorial photograph, unretouched natural skin, natural colour",
+        "motion": "Her fingertips glide slowly along her cheekbone and the serum leaves a soft sheen",
+        "camera_move": "The camera holds its position",
+        "locks": [
+          "her face",
+          "her light brown skin tone",
+          "her dark hair pulled back"
+        ],
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a2417c-0410-7823-a4c5-1da641af1cc8",
+          "output": "takes/s03-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s04",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The product in a splash of water.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s04.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A small clear glass dropper bottle with rounded shoulders, filled with a pale golden serum, with a matte white dropper cap and a plain blank cream band around it",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The closed bottle stands on pale stone in a thin layer of clear water; a splash of water rises around its base, drops frozen in the air",
+        "light": "Bright morning sun from the upper left, sparkles in the drops, a soft shadow",
+        "camera": "85 mm lens at table height",
+        "composition": "The bottle is centred in the upper half of a vertical frame, the lower third is water and stone",
+        "style": "Beauty product photograph, natural colour, clean and bright",
+        "motion": "Water splashes up around the bottle in slow motion and falls back, ripples spread, the bottle stays still",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent",
+        "locks": [
+          "the rounded clear glass bottle",
+          "the pale golden serum",
+          "the matte white dropper cap",
+          "the plain blank cream band"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a2417c-040d-7331-ba74-5c071cdfd262",
+          "output": "takes/s04-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s05",
+      "kind": "motion",
+      "duration_s": 3,
+      "purpose": "End card drawn in code: the name, a hairline and the address. No generated image.",
+      "shows_product": false,
+      "on_screen_text": [
+        {
+          "text": "LUMIORVA",
+          "kind": "logo",
+          "layer": "edit"
+        },
+        {
+          "text": "Lumiorva",
+          "kind": "text",
+          "layer": "edit"
+        },
+        {
+          "text": "lumiorva.example",
+          "kind": "cta",
+          "layer": "edit"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "pf_dora (pt-BR)",
+    "hosted": false,
+    "generated": true,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "narration.pt-BR.json"
+  },
+  "exports": [
+    {
+      "id": "film-instagram",
+      "preset": "instagram-reels",
+      "file": "../../media/lumiorva-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/lumiorva.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "film-shorts",
+      "preset": "youtube-shorts",
+      "file": "../../media/lumiorva-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/lumiorva.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    }
+  ],
+  "spend": {
+    "currency": "USD",
+    "approvals": [
+      {
+        "id": "a-image",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "blackforestlabs/flux-3.1/text-to-image",
+        "max_jobs": 2,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a-edit",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "fal-ai/nano-banana-pro/edit",
+        "max_jobs": 3,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a-video",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "kling/v4/image-to-video",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      }
+    ]
+  }
+}

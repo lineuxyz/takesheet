@@ -1,0 +1,31 @@
+{
+  "generated_by": "takesheet/shot-prompt.mjs",
+  "errors": 0,
+  "warnings": 0,
+  "shots": [
+    {
+      "id": "s01",
+      "still_prompt": "Roasted coffee beans tumble out of a steel roaster drum into a cooling tray, a few beans in the air, thin smoke rising. One warm light from the upper right, a dark workshop behind, the smoke lit from behind. 100 mm macro lens at tray height, shallow depth of field. The falling beans are in the upper half of a vertical frame, the tray of beans fills the lower half. Food documentary photograph, natural colour, fine film grain.",
+      "motion_prompt": "Beans pour and tumble in slow motion into the tray, smoke curls upward. The camera holds its position. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s02",
+      "still_prompt": "Espresso flows in two thin streams from a chrome portafilter into a small clear glass, golden crema building on the surface. Warm side light from the left, dark background, highlights on the chrome. 100 mm macro lens, focus on the streams. The portafilter is at the top of a vertical frame, the glass in the middle, the lower third is the dark steel drip tray. Food documentary photograph, natural colour, fine film grain.",
+      "motion_prompt": "The espresso streams flow steadily, the crema swirls and rises in the glass. The camera pushes in very slowly. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s03",
+      "still_prompt": "A hand lifts a ceramic cup of black coffee from a wooden table beside a window, steam rising from the cup, a linen napkin and a small spoon beside it. Low morning sun through the window from the left, the steam backlit. 50 mm lens at table height, shallow depth of field. The cup is in the upper half of a vertical frame, the lower third is the wooden table in soft shadow. Editorial food photograph, natural colour, fine film grain.",
+      "motion_prompt": "Steam curls up from the cup, the hand lifts the cup a little and holds it. The camera holds its position. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s04",
+      "still_prompt": "Side view of a tall clear glass of iced black coffee on a marble counter as a thin stream of milk pours in, white clouds blooming through the dark coffee around the ice cubes. Soft daylight from the upper left, bright reflections on the ice and the glass. 85 mm lens at counter height. The glass is in the upper two thirds of a vertical frame, the lower third is the marble counter. Editorial food photograph, natural colour, crisp detail.",
+      "motion_prompt": "Milk pours in slow motion and blooms into clouds that swirl down through the coffee. The camera holds its position. Silent.",
+      "findings": []
+    }
+  ]
+}

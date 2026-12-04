@@ -1,0 +1,3 @@
+$ node skills/takesheet/scripts/qc-media.mjs docs/showcase/media/vesper-9x16.en.mp4
+Nothing was measured: no ffprobe and no ffmpeg on this machine. Install ffmpeg yourself if you want this check, or point --ffprobe and --ffmpeg at existing binaries. The video was not inspected.
+exit code: 3

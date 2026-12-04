@@ -1,0 +1,77 @@
+{
+  "generated_by": "takesheet/captions.mjs",
+  "language": "pt-BR",
+  "max_words": 4,
+  "cues": [
+    {
+      "n": 1,
+      "start_s": 0.4,
+      "end_s": 1.9,
+      "text": "O entardecer tem cor.",
+      "lines": [
+        "O entardecer tem cor."
+      ],
+      "segment": "n1"
+    },
+    {
+      "n": 2,
+      "start_s": 2.8,
+      "end_s": 3.778,
+      "text": "Nós a guardamos",
+      "lines": [
+        "Nós a guardamos"
+      ],
+      "segment": "n2"
+    },
+    {
+      "n": 3,
+      "start_s": 3.778,
+      "end_s": 4.3,
+      "text": "em ouro.",
+      "lines": [
+        "em ouro."
+      ],
+      "segment": "n2"
+    },
+    {
+      "n": 4,
+      "start_s": 5.4,
+      "end_s": 6.338,
+      "text": "Uma pedra oval.",
+      "lines": [
+        "Uma pedra oval."
+      ],
+      "segment": "n3"
+    },
+    {
+      "n": 5,
+      "start_s": 6.338,
+      "end_s": 8.4,
+      "text": "Ouro reciclado, dezoito quilates.",
+      "lines": [
+        "Ouro reciclado, dezoito quilates."
+      ],
+      "segment": "n3"
+    },
+    {
+      "n": 6,
+      "start_s": 9,
+      "end_s": 9.933,
+      "text": "Sob encomenda,",
+      "lines": [
+        "Sob encomenda,"
+      ],
+      "segment": "n4"
+    },
+    {
+      "n": 7,
+      "start_s": 9.933,
+      "end_s": 11,
+      "text": "em três semanas.",
+      "lines": [
+        "em três semanas."
+      ],
+      "segment": "n4"
+    }
+  ]
+}

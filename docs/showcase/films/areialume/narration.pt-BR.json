@@ -1,0 +1,35 @@
+{
+  "language": "pt-BR",
+  "segments": [
+    {
+      "id": "n1",
+      "start_s": 0.5,
+      "end_s": 2.8,
+      "text": "O dia começa devagar."
+    },
+    {
+      "id": "n2",
+      "start_s": 3.4,
+      "end_s": 5.8,
+      "text": "Pé na areia, sem pressa."
+    },
+    {
+      "id": "n3",
+      "start_s": 6.4,
+      "end_s": 8.8,
+      "text": "O mar faz o resto."
+    },
+    {
+      "id": "n4",
+      "start_s": 9.4,
+      "end_s": 11.8,
+      "text": "Areialume, pousada à beira-mar."
+    },
+    {
+      "id": "n5",
+      "start_s": 12.3,
+      "end_s": 14.7,
+      "text": "Reservas abertas para o verão."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "language": "en",
+  "segments": [
+    { "id": "n1", "start_s": 0.4, "end_s": 2.6, "text": "Flat tyre on the way to work?" },
+    { "id": "n2", "start_s": 3.0, "end_s": 7.0, "text": "Bring the bike in. We swap the tube, check the rim and send you off in twenty minutes." },
+    { "id": "n3", "start_s": 7.4, "end_s": 10.2, "text": "No booking. Open on Saturdays too." },
+    { "id": "n4", "start_s": 10.6, "end_s": 13.4, "text": "Rua do Moinho, next to the bakery." }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "takesheet": 1,
+  "project": "ventoalto-film",
+  "brief": {
+    "goal": "A 15 second photoreal film that launches a running shoe, for Instagram Reels and YouTube Shorts.",
+    "modes": [
+      "generate",
+      "voice",
+      "export"
+    ],
+    "language": "en",
+    "commercial": true,
+    "targets": [
+      "instagram-reels",
+      "youtube-shorts"
+    ],
+    "duration_s": 15,
+    "product": {
+      "name": "Ventoalto running shoe",
+      "reference_images": [
+        "ref/product.jpg"
+      ],
+      "must_not_change": [
+        "the off-white knit upper",
+        "the thick white foam sole with the amber outsole",
+        "the coral red heel tab",
+        "the plain unbranded sides"
+      ]
+    },
+    "claims": [
+      "out this spring"
+    ],
+    "defaults_used": [
+      "Vertical 9:16 at 1080 x 1920 and 30 fps, because both targets are vertical placements.",
+      "Generated audio is not used, because the piece has its own narration.",
+      "Ventoalto is an invented brand. Nothing in this film shows a real place, product or company.",
+      "The product is invented, so no photograph of it exists. Its reference image was generated from text and stands in for the product photo; in a real job that file is the client's own photograph.",
+      "The person in this film does not exist. She was generated from a text description, with no photograph of anyone as a reference."
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The shoe on wet asphalt in the rain.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s01.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A running shoe with an off-white knit upper, a thick white foam sole with a translucent amber outsole, a coral red heel tab and plain white laces, its sides plain and unbranded",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The shoe stands on wet black asphalt at night, raindrops falling around it, coloured city lights blurred in the background and reflected in the wet ground",
+        "light": "A cool white street light from the upper left, warm orange and teal reflections on the asphalt",
+        "camera": "85 mm lens at ground level, side view of the shoe",
+        "composition": "The shoe is in the upper half of a vertical frame, the lower third is wet asphalt with reflections",
+        "style": "Sports advertising photograph, natural colour, crisp detail",
+        "motion": "Rain falls and drops splash on the asphalt around the shoe, the reflections shimmer, the shoe stays still",
+        "camera_move": "The camera pushes in very slowly",
+        "audio": "Silent",
+        "locks": [
+          "the off-white knit upper",
+          "the thick white foam sole with the amber outsole",
+          "the coral red heel tab",
+          "the plain unbranded sides"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24180-3403-71f2-b2de-3a8a6428b6fe",
+          "output": "takes/s01-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s02",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Impact: the shoe lands in a puddle.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s02.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A running shoe with an off-white knit upper, a thick white foam sole with a translucent amber outsole, a coral red heel tab and plain white laces, its sides plain and unbranded",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The shoe, worn by a runner seen from the knee down in dark leggings, lands in a shallow puddle on wet asphalt at night, a crown of water bursting outward around the sole",
+        "light": "A cool white street light from behind, the water drops backlit",
+        "camera": "85 mm lens at ground level, side view, the drops frozen in the air",
+        "composition": "The shoe and the splash are in the upper half of a vertical frame, the lower third is the puddle and its reflections",
+        "style": "Sports advertising photograph, natural colour, crisp detail",
+        "motion": "The foot presses into the puddle in slow motion and the crown of water spreads outward, drops flying",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent",
+        "locks": [
+          "the off-white knit upper",
+          "the thick white foam sole with the amber outsole",
+          "the coral red heel tab",
+          "the plain unbranded sides"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24180-341b-71d0-916b-0fb6226503f7",
+          "output": "takes/s02-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s03",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The runner on an empty street at night.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s03.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A running shoe with an off-white knit upper, a thick white foam sole with a translucent amber outsole, a coral red heel tab and plain white laces, its sides plain and unbranded",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "A woman runner in a dark running jacket and leggings, wearing the shoes, runs along an empty city street at night in light rain, seen from the side, her breath visible in the cold air",
+        "light": "Backlit by street lights, a rim of light on the rain and on her outline",
+        "camera": "50 mm lens at waist height, beside her",
+        "composition": "She is in the upper two thirds of a vertical frame, the lower third is the wet street",
+        "style": "Sports advertising photograph, natural colour, fine film grain",
+        "motion": "She runs with a steady stride, rain streaks past, her feet throw small splashes",
+        "camera_move": "The camera tracks beside her at her speed",
+        "audio": "Silent",
+        "locks": [
+          "the off-white knit upper",
+          "the thick white foam sole with the amber outsole",
+          "the coral red heel tab",
+          "the plain unbranded sides"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24180-3404-7ee1-ab55-dbadf9405e2f",
+          "output": "takes/s03-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s04",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The shoe alone, rim-lit, in mist.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s04.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A running shoe with an off-white knit upper, a thick white foam sole with a translucent amber outsole, a coral red heel tab and plain white laces, its sides plain and unbranded",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The shoe rests on a dark reflective surface covered in a thin film of water, fine mist drifting behind it",
+        "light": "A strong rim light from behind on the right, the edge of the sole glowing, the front in soft fill",
+        "camera": "85 mm lens at surface height, three-quarter view",
+        "composition": "The shoe is in the upper half of a vertical frame, its reflection in the lower half",
+        "style": "Sports advertising photograph, natural colour, crisp detail",
+        "motion": "Mist drifts slowly behind the shoe, drops of water run down the knit, a light sweeps along the sole",
+        "camera_move": "The camera moves a few degrees around the shoe to the right",
+        "audio": "Silent",
+        "locks": [
+          "the off-white knit upper",
+          "the thick white foam sole with the amber outsole",
+          "the coral red heel tab",
+          "the plain unbranded sides"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "product_check": "match",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-04",
+          "license_commercial": true,
+          "job_id": "01a24180-341c-7de1-9c87-ef0cdaa41859",
+          "output": "takes/s04-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s05",
+      "kind": "motion",
+      "duration_s": 3,
+      "purpose": "End card drawn in code: the name, a hairline and the address. No generated image.",
+      "shows_product": false,
+      "on_screen_text": [
+        {
+          "text": "VENTOALTO",
+          "kind": "logo",
+          "layer": "edit"
+        },
+        {
+          "text": "Ventoalto",
+          "kind": "text",
+          "layer": "edit"
+        },
+        {
+          "text": "ventoalto.example",
+          "kind": "cta",
+          "layer": "edit"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "bf_emma (en)",
+    "hosted": false,
+    "generated": true,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "narration.en.json"
+  },
+  "exports": [
+    {
+      "id": "film-instagram",
+      "preset": "instagram-reels",
+      "file": "../../media/ventoalto-9x16.en.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/ventoalto.en.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "film-shorts",
+      "preset": "youtube-shorts",
+      "file": "../../media/ventoalto-9x16.en.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/ventoalto.en.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    }
+  ],
+  "spend": {
+    "currency": "USD",
+    "approvals": [
+      {
+        "id": "a-image",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "blackforestlabs/flux-3.1/text-to-image",
+        "max_jobs": 1,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a-edit",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "fal-ai/nano-banana-pro/edit",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      },
+      {
+        "id": "a-video",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-04",
+        "provider": "fal",
+        "model": "kling/v4/image-to-video",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-04",
+        "note": "The person who paid said to spend the remaining credit on more films before this estimate existed, and saw the figures with the result. The skill asks for the yes after the estimate; this record says what happened instead."
+      }
+    ]
+  }
+}

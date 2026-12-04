@@ -1,0 +1,20 @@
+{
+  "id": "reel-oferta",
+  "preset": "instagram-reels",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "duration_s": 14,
+  "container": "mp4",
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "captions": { "burned_in": true },
+  "first_frame_empty": false,
+  "ai_generated": false,
+  "elements": [
+    { "id": "logo", "kind": "logo", "x": 390, "y": 320, "w": 300, "h": 90 },
+    { "id": "titulo", "kind": "text", "x": 120, "y": 520, "w": 840, "h": 260 },
+    { "id": "legenda", "kind": "caption", "x": 120, "y": 1080, "w": 840, "h": 130 },
+    { "id": "botao-comprar", "kind": "cta", "x": 240, "y": 1560, "w": 600, "h": 110 }
+  ]
+}

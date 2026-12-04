@@ -1,0 +1,25 @@
+# The layout boxes of the three canvases, written by scripts/export-plans.mjs:
+$ node skills/takesheet/scripts/check-export.mjs docs/showcase/reel/checks/export-plans.json
+instagram-reels 1080x1920: safe area x 65-1015, y 269-1248
+  INFO ai-label [media/vesper-9x16.en.mp4]: Instagram: Meta shows an "AI info" label when it detects industry signals or when you declare it. Its update of 2026-12-02 says realistic AI content posted without a label, and in some cases the profile, can lose eligibility for recommendation. Declare realistic AI content when you post.
+linkedin-video 1080x1080: safe area x 54-1026, y 54-1026
+  INFO ai-label [media/vesper-1x1.en.mp4]: LinkedIn: LinkedIn shows a Content Credentials icon on media signed with C2PA and names the AI tool. The page read states no duty for the creator. Re-encoding a file can drop the C2PA manifest, so say in the post that the footage is AI-generated when it is realistic.
+linkedin-video 1920x1080: safe area x 96-1824, y 54-1026
+  INFO ai-label [media/vesper-16x9.en.mp4]: LinkedIn: LinkedIn shows a Content Credentials icon on media signed with C2PA and names the AI tool. The page read states no duty for the creator. Re-encoding a file can drop the C2PA manifest, so say in the post that the footage is AI-generated when it is realistic.
+0 error(s), 0 warning(s) in 3 export(s).
+exit code: 0
+
+# The five files the take sheet lists:
+$ node skills/takesheet/scripts/check-export.mjs docs/showcase/reel/takesheet.json
+instagram-reels 1080x1920: safe area x 65-1015, y 269-1248
+  INFO ai-label [../media/vesper-9x16.en.mp4]: Instagram: Meta shows an "AI info" label when it detects industry signals or when you declare it. Its update of 2026-12-02 says realistic AI content posted without a label, and in some cases the profile, can lose eligibility for recommendation. Declare realistic AI content when you post.
+instagram-reels 1080x1920: safe area x 65-1015, y 269-1248
+  INFO ai-label [../media/vesper-9x16.pt-BR.mp4]: Instagram: Meta shows an "AI info" label when it detects industry signals or when you declare it. Its update of 2026-12-02 says realistic AI content posted without a label, and in some cases the profile, can lose eligibility for recommendation. Declare realistic AI content when you post.
+instagram-reels 1080x1920: safe area x 65-1015, y 269-1248
+  INFO ai-label [../media/vesper-9x16.es.mp4]: Instagram: Meta shows an "AI info" label when it detects industry signals or when you declare it. Its update of 2026-12-02 says realistic AI content posted without a label, and in some cases the profile, can lose eligibility for recommendation. Declare realistic AI content when you post.
+linkedin-video 1080x1080: safe area x 54-1026, y 54-1026
+  INFO ai-label [../media/vesper-1x1.en.mp4]: LinkedIn: LinkedIn shows a Content Credentials icon on media signed with C2PA and names the AI tool. The page read states no duty for the creator. Re-encoding a file can drop the C2PA manifest, so say in the post that the footage is AI-generated when it is realistic.
+linkedin-video 1920x1080: safe area x 96-1824, y 54-1026
+  INFO ai-label [../media/vesper-16x9.en.mp4]: LinkedIn: LinkedIn shows a Content Credentials icon on media signed with C2PA and names the AI tool. The page read states no duty for the creator. Re-encoding a file can drop the C2PA manifest, so say in the post that the footage is AI-generated when it is realistic.
+0 error(s), 0 warning(s) in 5 export(s).
+exit code: 0

@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "voice_note": "Narration for the Tessaluz showcase reel. Tessaluz is a brand invented for this showcase. Spoken by a synthetic voice, Kokoro 82M with the stock voice ef_dora, run on the maintainer's machine. No person's voice was cloned. Each end time is where the line ends in the audio, rounded up to a tenth of a second.",
+  "segments": [
+    {
+      "id": "n1",
+      "start_s": 0.4,
+      "end_s": 2.0,
+      "text": "El atardecer tiene color."
+    },
+    {
+      "id": "n2",
+      "start_s": 2.8,
+      "end_s": 4.2,
+      "text": "Lo guardamos en oro."
+    },
+    {
+      "id": "n3",
+      "start_s": 5.4,
+      "end_s": 8.4,
+      "text": "Una piedra oval. Oro reciclado, dieciocho quilates."
+    },
+    {
+      "id": "n4",
+      "start_s": 9.0,
+      "end_s": 10.9,
+      "text": "Por encargo, en veintiún días."
+    }
+  ]
+}

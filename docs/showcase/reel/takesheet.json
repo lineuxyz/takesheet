@@ -1,0 +1,49 @@
+{
+  "takesheet": 1,
+  "project": "tessaluz-vesper-reel",
+  "brief": {
+    "goal": "A 12 second reel that introduces the Vésper ring, in three canvases and three languages.",
+    "modes": ["motion", "voice", "export"],
+    "language": "en",
+    "commercial": true,
+    "targets": ["instagram-reels", "linkedin-video"],
+    "duration_s": 12,
+    "claims": ["18 karat recycled gold", "made to order in 21 days"],
+    "defaults_used": [
+      "Tessaluz and the Vésper ring are invented for this showcase, so there is no product photograph: the ring is drawn in SVG and no shot is marked as showing a real product.",
+      "30 fps and 1080 pixels on the short side, the pack's defaults for these placements.",
+      "Captions are burned in and also delivered as SRT and VTT files, in groups of at most four words.",
+      "The narration is a stock synthetic voice from a model that runs on the maintainer's machine. No person's voice was cloned, so no consent record applies.",
+      "Every line is spoken at speed 1.0. The script was retimed to fit the longest line; no line was sped up.",
+      "The three language tracks were brought to -14 LUFS, the loudness target in references/export.md."
+    ]
+  },
+  "shots": [
+    { "id": "s01", "kind": "motion", "duration_s": 2.6, "purpose": "Open: the wordmark, and the ring drawing itself over the dusk disc.", "on_screen_text": [{ "text": "TESSALUZ", "kind": "logo", "layer": "edit" }] },
+    { "id": "s02", "kind": "motion", "duration_s": 2.6, "purpose": "Name: the ring's name and its line.", "on_screen_text": [{ "text": "Vésper", "kind": "title", "layer": "edit" }, { "text": "the evening ring", "kind": "subtitle", "layer": "edit" }] },
+    { "id": "s03", "kind": "motion", "duration_s": 3.8, "purpose": "Facts: three lines that enter one after the other.", "on_screen_text": [{ "text": "18k recycled gold", "kind": "claim", "layer": "edit" }, { "text": "One oval champagne stone", "kind": "fact", "layer": "edit" }, { "text": "Made to order", "kind": "claim", "layer": "edit" }] },
+    { "id": "s04", "kind": "motion", "duration_s": 3, "purpose": "End card: the delivery time and the address.", "on_screen_text": [{ "text": "Made to order in 21 days", "kind": "claim", "layer": "edit" }, { "text": "tessaluz.example", "kind": "cta", "layer": "edit" }] }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "bf_emma (en), pf_dora (pt-BR), ef_dora (es)",
+    "hosted": false,
+    "generated": true,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "data/narration.en.json"
+  },
+  "exports": [
+    { "preset": "instagram-reels", "file": "../media/vesper-9x16.en.mp4", "width": 1080, "height": 1920, "fps": 30, "duration_s": 12, "container": "mp4", "video_codec": "h264", "audio_codec": "aac", "audio_kbps": 192, "captions": { "burned_in": true, "sidecar": "captions/vesper.en.srt" }, "ai_generated": true, "ai_realistic": true, "ai_label_planned": true },
+    { "preset": "instagram-reels", "file": "../media/vesper-9x16.pt-BR.mp4", "width": 1080, "height": 1920, "fps": 30, "duration_s": 12, "container": "mp4", "video_codec": "h264", "audio_codec": "aac", "audio_kbps": 192, "captions": { "burned_in": true, "sidecar": "captions/vesper.pt-BR.srt" }, "ai_generated": true, "ai_realistic": true, "ai_label_planned": true },
+    { "preset": "instagram-reels", "file": "../media/vesper-9x16.es.mp4", "width": 1080, "height": 1920, "fps": 30, "duration_s": 12, "container": "mp4", "video_codec": "h264", "audio_codec": "aac", "audio_kbps": 192, "captions": { "burned_in": true, "sidecar": "captions/vesper.es.srt" }, "ai_generated": true, "ai_realistic": true, "ai_label_planned": true },
+    { "preset": "linkedin-video", "file": "../media/vesper-1x1.en.mp4", "width": 1080, "height": 1080, "fps": 30, "duration_s": 12, "container": "mp4", "video_codec": "h264", "audio_codec": "aac", "audio_kbps": 192, "captions": { "burned_in": true, "sidecar": "captions/vesper.en.srt" }, "ai_generated": true, "ai_realistic": true, "ai_label_planned": true },
+    { "preset": "linkedin-video", "file": "../media/vesper-16x9.en.mp4", "width": 1920, "height": 1080, "fps": 30, "duration_s": 12, "container": "mp4", "video_codec": "h264", "audio_codec": "aac", "audio_kbps": 192, "captions": { "burned_in": true, "sidecar": "captions/vesper.en.srt" }, "ai_generated": true, "ai_realistic": true, "ai_label_planned": true }
+  ],
+  "spend": { "currency": "USD", "approvals": [] }
+}

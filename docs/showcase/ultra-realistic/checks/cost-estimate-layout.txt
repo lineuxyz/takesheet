@@ -1,0 +1,24 @@
+# The prices in this request are made up. They show the layout of the approval text and are
+# not any provider's prices. No provider was called. The request is dated 2026-12-04, and the
+# script refuses prices read more than 14 days ago: later than that, change the date in a copy.
+$ node skills/takesheet/scripts/cost.mjs estimate docs/showcase/ultra-realistic/cost-request.made-up.json
+Spend approval needed. Nothing has been submitted.
+
+1. Stills for s01 to s04: example-host / example-model
+   4 job(s) x 1 image(s) at 0.05 per image = USD 0.20 (worst case with 1 retry each: USD 0.40)
+2. Video take for s01: example-host / example-model
+   1 job(s) x 3 second(s) at 0.5 per second = USD 1.50 (worst case with 1 retry each: USD 3.00)
+3. Video take for s02: example-host / example-model
+   1 job(s) x 3.5 second(s) at 0.5 per second = USD 1.75 (worst case with 1 retry each: USD 3.50)
+4. Video take for s03: example-host / example-model
+   1 job(s) x 3 second(s) at 0.5 per second = USD 1.50 (worst case with 1 retry each: USD 3.00)
+5. Video take for s04: example-host / example-model
+   1 job(s) x 2.5 second(s) at 0.5 per second = USD 1.25 (worst case with 1 retry each: USD 2.50)
+6. Narration, 132 characters: example-host / example-model
+   1 job(s) x 132 character(s) at 0.0002 per character = USD 0.03 (worst case with 1 retry each: USD 0.06)
+
+Total: USD 6.23 expected, USD 12.46 worst case.
+Amounts are rounded up to the cent.
+Prices read on 2026-12-04 from made-up figures that show the layout of the approval text. They change: the provider's invoice is the real figure.
+Reply yes to approve exactly this list. A key in the environment is not an approval.
+exit code: 0

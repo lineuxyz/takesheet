@@ -1,0 +1,10 @@
+{
+  "name": "takesheet",
+  "version": "1.0.0",
+  "description": "Video and voice production desk for agents: motion graphics by code, AI-generated video with a still-first product workflow, voice with a consent record, and per-network export with safe-zone checks. Shows the cost and waits for a yes before any paid call.",
+  "author": { "name": "lineuxyz", "url": "https://github.com/lineuxyz" },
+  "homepage": "https://github.com/lineuxyz/takesheet",
+  "repository": "https://github.com/lineuxyz/takesheet",
+  "license": "MIT",
+  "keywords": ["video", "reels", "motion-graphics", "remotion", "ai-video", "text-to-speech", "captions", "safe-zone", "claude-code", "codex", "agent-skills"]
+}
