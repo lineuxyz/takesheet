@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Bash(orca skills get:*)",
+      "Bash(orca status:*)",
+      "Bash(orca orchestration:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git rev-parse:*)",
+      "Bash(git show:*)",
+      "Bash(ls:*)",
+      "Bash(mktemp:*)",
+      "Bash(mkdir -p .claude/agents .claude/commands)",
+      "Bash(cp orquestrador/claude/agents/orq-*.md .claude/agents/)",
+      "Bash(cp orquestrador/claude/commands/*.md .claude/commands/)"
+    ],
+    "deny": [
+      "Bash(git push:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(rm -rf:*)"
+    ]
+  }
+}
