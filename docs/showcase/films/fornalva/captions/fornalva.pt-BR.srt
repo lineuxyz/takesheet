@@ -1,0 +1,19 @@
+1
+00:00:00,500 --> 00:00:02,800
+Farinha, água e tempo.
+
+2
+00:00:03,400 --> 00:00:05,800
+A massa descansa a noite toda.
+
+3
+00:00:06,400 --> 00:00:08,800
+Forno a lenha, antes do sol.
+
+4
+00:00:09,400 --> 00:00:11,800
+Fornalva, padaria de bairro.
+
+5
+00:00:12,300 --> 00:00:14,700
+Pão quente, sempre às seis.

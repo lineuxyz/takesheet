@@ -1,0 +1,346 @@
+{
+  "takesheet": 1,
+  "project": "fornalva-film",
+  "brief": {
+    "goal": "A 15 second photoreal film for a neighbourhood bakery, for Instagram Reels and YouTube Shorts.",
+    "modes": [
+      "generate",
+      "voice",
+      "export"
+    ],
+    "language": "pt-BR",
+    "commercial": true,
+    "targets": [
+      "instagram-reels",
+      "youtube-shorts"
+    ],
+    "duration_s": 15,
+    "claims": [
+      "forno a lenha",
+      "pão quente às seis"
+    ],
+    "defaults_used": [
+      "Vertical 9:16 at 1080 x 1920 and 30 fps, because both targets are vertical placements.",
+      "Generated audio is not used, because the piece has its own narration.",
+      "Fornalva is an invented brand. Nothing in this film shows a real place, product or company."
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Flour falling through a shaft of light before dawn.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s01.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "Flour falls from a hand onto a wooden worktable in a small bakery before dawn, a cloud of flour hanging in the air",
+        "light": "One shaft of light from a high window on the left, the flour glowing in it, the rest of the room dark",
+        "camera": "50 mm lens at table height",
+        "composition": "The falling flour is in the upper half of a vertical frame, the lower third is the dark wooden table",
+        "style": "Documentary photograph, natural colour, fine film grain",
+        "motion": "Flour drifts down through the shaft of light and settles on the table",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279bf-433f-7bc1-8736-e6efed1669a8",
+          "output": "takes/s01-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s02",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Hands folding the dough.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s02.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "A baker's floured hands fold a soft round of dough on a wooden table, seen from the forearms down",
+        "light": "Soft window light from the left",
+        "camera": "50 mm lens slightly above the table",
+        "composition": "The hands and the dough are in the upper half of a vertical frame, the lower third is floured wood",
+        "style": "Documentary photograph, natural colour, fine film grain",
+        "motion": "The hands keep pressing and folding the dough for the whole shot, a puff of flour rises",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "rejected",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279bf-7468-77e2-b81d-5b8a7955e483",
+          "output": "takes/s02-take1.mp4",
+          "approval": "a-video",
+          "reject_reason": "The hands left the frame and the dough lost its shape at the end. Made again from the same still, asking the hands to keep working."
+        },
+        {
+          "n": 2,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279d1-11a4-7e71-914c-2e75da04907e",
+          "output": "takes/s02-take2.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 2
+    },
+    {
+      "id": "s03",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Loaves coming out of the wood-fired oven.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s03.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "A baker in a dark apron, seen from the chest down, slides a long wooden peel of round crusty loaves out of a brick wood-fired oven, embers glowing inside",
+        "light": "The orange glow of the oven from the front, the bakery in shadow",
+        "camera": "35 mm lens at oven height",
+        "composition": "The oven mouth and the loaves are in the upper half of a vertical frame, the lower third is the dark floor of the oven",
+        "style": "Documentary photograph, natural colour, fine film grain",
+        "motion": "The peel slides the loaves out, steam rises off the crusts, the embers glow",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279c0-2574-7571-9662-282a5dc8c420",
+          "output": "takes/s03-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s04",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "A knife opens a warm loaf.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s04.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "A bread knife cuts a crusty round loaf on a wooden board, the open crumb showing, steam rising from the cut",
+        "light": "Morning light from a window on the right",
+        "camera": "85 mm lens at table height",
+        "composition": "The loaf is in the upper half of a vertical frame, the lower third is the wooden board with crumbs",
+        "style": "Food photograph, natural colour, fine film grain",
+        "motion": "The knife finishes the cut, the slice falls open, steam rises slowly",
+        "camera_move": "The camera pushes in very slowly",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279c0-26bf-7782-8d71-1258c4d6e5ca",
+          "output": "takes/s04-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s05",
+      "kind": "motion",
+      "duration_s": 3,
+      "purpose": "End card drawn in code: the name, a hairline and the address. No generated image.",
+      "shows_product": false,
+      "on_screen_text": [
+        {
+          "text": "FORNALVA",
+          "kind": "logo",
+          "layer": "edit"
+        },
+        {
+          "text": "Fornalva",
+          "kind": "text",
+          "layer": "edit"
+        },
+        {
+          "text": "fornalva.example",
+          "kind": "cta",
+          "layer": "edit"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "pf_dora (pt-BR)",
+    "hosted": false,
+    "generated": false,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "narration.pt-BR.json"
+  },
+  "exports": [
+    {
+      "id": "film-instagram",
+      "preset": "instagram-reels",
+      "file": "../../media/fornalva-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/fornalva.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "film-shorts",
+      "preset": "youtube-shorts",
+      "file": "../../media/fornalva-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/fornalva.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    }
+  ],
+  "spend": {
+    "currency": "USD",
+    "approvals": [
+      {
+        "id": "a-image",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-15",
+        "provider": "fal",
+        "model": "blackforestlabs/flux-3.1/text-to-image",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-15",
+        "note": "The estimate from cost.mjs estimate (prices read from the fal pricing API on 2026-12-15) was shown first, and the person paying answered yes to that exact list before the first job."
+      },
+      {
+        "id": "a-video",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-15",
+        "provider": "fal",
+        "model": "kling/v4/image-to-video",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-15",
+        "note": "The estimate from cost.mjs estimate (prices read from the fal pricing API on 2026-12-15) was shown first, and the person paying answered yes to that exact list before the first job."
+      }
+    ]
+  }
+}

@@ -7,11 +7,12 @@ um único registro.
 
 [English](README.md) | Português | [Español](README.es.md)
 
-<p align="center"><a href="docs/showcase/README.md#3-six-more-films-six-trades-rendered"><img src="docs/showcase/media/films.gif" alt="Sete trechos curtos de filmes gerados: um cozinheiro salteando uma frigideira em chamas, um frasco de perfume numa coroa de água, uma mulher andando na praia, leite caindo no café gelado, uma corredora à noite, um rosto com gotas de sérum, um anel de ouro" width="324"></a></p>
+<p align="center"><a href="docs/showcase/README.md#3-six-more-films-six-trades-rendered"><img src="docs/showcase/media/films.gif" alt="Trechos curtos de filmes gerados: um relógio de mergulho afundando na água azul, um cozinheiro salteando uma frigideira em chamas, uma mulher de fone num trem à noite, um frasco de perfume numa coroa de água, pães saindo do forno a lenha, uma mulher andando na praia, mãos centrando barro no torno" width="324"></a></p>
 
-Sete filmes fotorrealistas de 15 segundos feitos com o modo generate, para uma joalheria, uma
-pousada na praia, um sérum facial, uma torrefação de café, um tênis de corrida, um perfume e um
-restaurante de fogo. Todo plano parte de um quadro inicial aprovado, e os planos de produto partem
+Doze filmes fotorrealistas de 15 segundos feitos com o modo generate, para uma joalheria, uma
+pousada na praia, um sérum facial, uma torrefação de café, um tênis de corrida, um perfume, um
+restaurante de fogo, um relógio de mergulho, um fone de ouvido, uma padaria, um ateliê de
+cerâmica e uma casa de chá, narrados em português, inglês e espanhol. Todo plano parte de um quadro inicial aprovado, e os planos de produto partem
 de uma única imagem de referência. Cada job pago rodou com uma
 aprovação registrada. **As marcas, os produtos e as pessoas não existem, e as imagens são geradas.**
 Clique em uma imagem para abrir o filme; as folhas de takes, os prompts e o que não foi conferido
@@ -20,6 +21,12 @@ estão na [vitrine](docs/showcase/README.md).
 | Joalheria | Pousada na praia | Sérum facial | Café | Tênis de corrida | Perfume | Restaurante de fogo |
 |---|---|---|---|---|---|---|
 | [<img src="docs/showcase/ultra-realistic/stills/s01.jpg" width="108" alt="Tessaluz">](docs/showcase/media/vesper-film-9x16.en.mp4) | [<img src="docs/showcase/films/areialume/stills/s02.jpg" width="108" alt="Areialume">](docs/showcase/media/areialume-9x16.pt-BR.mp4) | [<img src="docs/showcase/films/lumiorva/stills/s02.jpg" width="108" alt="Lumiorva">](docs/showcase/media/lumiorva-9x16.pt-BR.mp4) | [<img src="docs/showcase/films/torraluz/stills/s04.jpg" width="108" alt="Torraluz">](docs/showcase/media/torraluz-9x16.en.mp4) | [<img src="docs/showcase/films/ventoalto/stills/s03.jpg" width="108" alt="Ventoalto">](docs/showcase/media/ventoalto-9x16.en.mp4) | [<img src="docs/showcase/films/nevoalta/stills/s03.jpg" width="108" alt="Nevoalta">](docs/showcase/media/nevoalta-9x16.pt-BR.mp4) | [<img src="docs/showcase/films/fogolume/stills/s02.jpg" width="108" alt="Fogolume">](docs/showcase/media/fogolume-9x16.pt-BR.mp4) |
+
+| Relógio de mergulho | Fone de ouvido | Padaria | Ateliê de cerâmica | Casa de chá |
+|---|---|---|---|---|
+| [<img src="docs/showcase/films/horavela/stills/s02.jpg" width="108" alt="Horavela">](docs/showcase/media/horavela-9x16.en.mp4) | [<img src="docs/showcase/films/ondessa/stills/s03.jpg" width="108" alt="Ondessa">](docs/showcase/media/ondessa-9x16.pt-BR.mp4) | [<img src="docs/showcase/films/fornalva/stills/s03.jpg" width="108" alt="Fornalva">](docs/showcase/media/fornalva-9x16.pt-BR.mp4) | [<img src="docs/showcase/films/barroluna/stills/s01.jpg" width="108" alt="Barroluna">](docs/showcase/media/barroluna-9x16.es.mp4) | [<img src="docs/showcase/films/mirelva/stills/s02.jpg" width="108" alt="Mirelva">](docs/showcase/media/mirelva-9x16.pt-BR.mp4) |
+
+Uma apresentação de 61 segundos feita com os quatro filmes mais novos (4:5, em português, primeiro os recursos e depois os filmes): [`takesheet-apresentacao-4x5.pt-BR.mp4`](docs/showcase/media/takesheet-apresentacao-4x5.pt-BR.mp4).
 
 <p align="center"><a href="docs/showcase/README.md"><img src="docs/showcase/media/preview.gif" alt="Um reel de 12 segundos de uma marca de joias inventada, mostrado em 9:16, 1:1 e 16:9, com legendas" width="820"></a></p>
 
@@ -293,7 +300,7 @@ Quais delas um script verifica e quais só o agente pode seguir:
 | `scripts/check-consent.mjs` | Verifica o registro de consentimento de uma voz clonada, de uma dublagem ou de um lip-sync, e o hash do arquivo de evidência |
 | `scripts/qc-media.mjs` | Resolução, duração, trechos pretos e congelados, loudness, com ffprobe e ffmpeg se você os tiver |
 | `agents/takesheet-reviewer.md` | Um subagente do Claude Code que revisa um trabalho antes de qualquer gasto e antes de um arquivo ser publicado. Ele não produz nada e não gasta nada |
-| `docs/showcase/` | O reel (código-fonte, cinco vídeos, stills), sete filmes fotorrealistas com as folhas de takes e os registros de gastos e a saída de cada verificação |
+| `docs/showcase/` | O reel (código-fonte, cinco vídeos, stills), doze filmes fotorrealistas com as folhas de takes e os registros de gastos e a saída de cada verificação |
 | `evals/` | O executor do benchmark, 16 casos, um conjunto reservado de 10 casos escrito por um revisor e os arquivos de resultado |
 | `tests/` | Testes unitários de cada script, o teste do instalador e o validador do pacote |
 
@@ -361,7 +368,7 @@ sistema, 2 de 3 posts foram avaliados como acrescentando fatos:
 |---|---|---|
 | [Um reel de 12 segundos em três formatos e três idiomas](docs/showcase/README.md#1-the-reel-rendered) | motion | Renderizado, com narração: cinco arquivos MP4, uma prévia sem som e stills |
 | [Um filme de produto fotorrealista de 15 segundos](docs/showcase/README.md#2-the-photoreal-film-rendered) | generate | Renderizado: quatro takes gerados a partir de stills de um mesmo anel inventado, com narração e legendas |
-| [Mais seis filmes de outros ramos](docs/showcase/README.md#3-six-more-films-six-trades-rendered) | generate | Renderizados: uma pousada na praia, um sérum facial, uma torrefação de café, um tênis de corrida, um perfume e um restaurante de fogo, todos inventados. Quatro em português, dois em inglês |
+| [Mais dez filmes de outros ramos](docs/showcase/README.md#3-six-more-films-six-trades-rendered) | generate | Renderizados: uma pousada na praia, um sérum facial, uma torrefação de café, um tênis de corrida, um perfume, um restaurante de fogo, um relógio de mergulho, um fone de ouvido, uma padaria e um ateliê de cerâmica, todos inventados. Seis em português, três em inglês, um em espanhol |
 | [Narração e legendas](docs/showcase/README.md#4-voice-narration-from-a-local-model) | voice | A narração do reel, falada por uma voz sintética de um modelo local em três idiomas, com arquivos de legenda. **Ninguém ouviu o resultado** |
 
 <p align="center"><img src="docs/showcase/media/three-canvases-safe-zones.png" alt="Os três formatos com a área segura desenhada em linha tracejada e as caixas do layout por cima" width="820"></p>
@@ -396,7 +403,7 @@ Linux e o instalador no Windows. Ele ainda não rodou.
 
 ## Limites
 
-- Os exemplos fotorrealistas são sete filmes, cada um renderizado uma vez, com um único modelo
+- Os exemplos fotorrealistas são doze filmes, cada um renderizado uma vez, com um único modelo
   de vídeo, para produtos que não existem; por isso as imagens de referência também são geradas.
   A conferência do produto olhou dois ou três quadros de cada take. Os únicos pesos de modelo usados são os do modelo de fala que
   narra o reel e os filmes, baixados depois que o mantenedor aprovou. Fora essas execuções, não foi testado até que ponto as regras de

@@ -1,0 +1,57 @@
+{
+  "generated_by": "takesheet/captions.mjs",
+  "language": "pt-BR",
+  "max_words": null,
+  "cues": [
+    {
+      "n": 1,
+      "start_s": 0.5,
+      "end_s": 2.8,
+      "text": "Folhas enroladas à mão.",
+      "lines": [
+        "Folhas enroladas à mão."
+      ],
+      "segment": "n1"
+    },
+    {
+      "n": 2,
+      "start_s": 3.4,
+      "end_s": 5.8,
+      "text": "A tampa guarda o aroma.",
+      "lines": [
+        "A tampa guarda o aroma."
+      ],
+      "segment": "n2"
+    },
+    {
+      "n": 3,
+      "start_s": 6.4,
+      "end_s": 8.8,
+      "text": "Um punhado basta.",
+      "lines": [
+        "Um punhado basta."
+      ],
+      "segment": "n3"
+    },
+    {
+      "n": 4,
+      "start_s": 9.4,
+      "end_s": 11.8,
+      "text": "Mirelva, casa de chá.",
+      "lines": [
+        "Mirelva, casa de chá."
+      ],
+      "segment": "n4"
+    },
+    {
+      "n": 5,
+      "start_s": 12.3,
+      "end_s": 14.7,
+      "text": "Chá em folhas, sem pressa.",
+      "lines": [
+        "Chá em folhas, sem pressa."
+      ],
+      "segment": "n5"
+    }
+  ]
+}

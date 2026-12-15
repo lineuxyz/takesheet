@@ -1,0 +1,6 @@
+instagram-reels 1080x1920: safe area x 65-1015, y 269-1248
+  INFO ai-label [../../media/fornalva-9x16.pt-BR.mp4]: Instagram: Meta shows an "AI info" label when it detects industry signals or when you declare it. Its update of 2026-12-02 says realistic AI content posted without a label, and in some cases the profile, can lose eligibility for recommendation. Declare realistic AI content when you post.
+youtube-shorts 1080x1920: safe area x 65-1015, y 269-1248
+  INFO ai-label [../../media/fornalva-9x16.pt-BR.mp4]: YouTube: YouTube requires you to disclose realistic content that was generated or altered with AI; clearly unrealistic content and cosmetic edits are exempt. Repeated failure to disclose can lead to removal or suspension from the partner programme. Answer the altered-content question when you upload.
+0 error(s), 0 warning(s) in 2 export(s).
+exit code: 0

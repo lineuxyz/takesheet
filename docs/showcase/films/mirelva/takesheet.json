@@ -1,0 +1,371 @@
+{
+  "takesheet": 1,
+  "project": "mirelva-film",
+  "brief": {
+    "goal": "A 15 second photoreal film that introduces a loose-leaf tea tin, for Instagram Reels and YouTube Shorts.",
+    "modes": [
+      "generate",
+      "voice",
+      "export"
+    ],
+    "language": "pt-BR",
+    "commercial": true,
+    "targets": [
+      "instagram-reels",
+      "youtube-shorts"
+    ],
+    "duration_s": 15,
+    "product": {
+      "name": "Mirelva tea tin",
+      "reference_images": [
+        "ref/product.jpg"
+      ],
+      "must_not_change": [
+        "the matte sage-green cylindrical tin",
+        "the brushed brass slip lid",
+        "the blank surfaces"
+      ]
+    },
+    "claims": [],
+    "defaults_used": [
+      "Vertical 9:16 at 1080 x 1920 and 30 fps, because both targets are vertical placements.",
+      "Generated audio is not used, because the piece has its own narration.",
+      "Mirelva is an invented brand. Nothing in this film shows a real place, product or company.",
+      "The product is invented, so no photograph of it exists. Its reference image was generated from text on the fal site's free generations and stands in for the product photo; in a real job that file is the client's own photograph.",
+      "The reference and the four first frames came from the account's free generations on the fal site, which only work in the browser, so they were made there and downloaded. The video takes were paid API jobs."
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The brass lid against the green tin, up close.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s01.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true,
+        "note": "Made with Nano Banana 3 on the fal site, on the account's free generations (nb-08.png); the button read Free before the run."
+      },
+      "prompt": {
+        "product": "A cylindrical matte sage-green steel tea tin, about 9 cm tall, with a brushed brass slip lid, plain blank surfaces",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "Extreme close view of the edge where the brushed brass lid meets the matte green surface of the tin, the brushing lines of the brass and the soft texture of the green visible",
+        "light": "Raking light from the left",
+        "camera": "100 mm macro lens",
+        "composition": "The brass band crosses the upper half of a vertical frame, the green surface fills the lower half",
+        "style": "Macro product photograph, natural colour",
+        "motion": "A thin band of light slides slowly across the brushed brass lid",
+        "camera_move": "The camera pushes in very slowly",
+        "audio": "Silent",
+        "locks": [
+          "the matte sage-green cylindrical tin",
+          "the brushed brass slip lid",
+          "the blank surfaces"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a27a23-3abf-7e90-ae52-b7c440536562",
+          "output": "takes/s01-take1.mp4",
+          "approval": "a-video",
+          "product_check": "match"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s02",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "A hand lifts the lid.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s02.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true,
+        "note": "Made with Nano Banana 3 on the fal site, on the account's free generations (nb-05.png); the button read Free before the run."
+      },
+      "prompt": {
+        "product": "A cylindrical matte sage-green steel tea tin, about 9 cm tall, with a brushed brass slip lid, plain blank surfaces",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "Close view of one hand lifting the brass lid off the tin, the tin standing on a pale wooden table, five relaxed fingers holding the lid edge",
+        "light": "Window light from the side",
+        "camera": "100 mm macro lens",
+        "composition": "The lid and the hand in the upper third of a vertical frame, the tin below them",
+        "style": "Product photograph, natural colour",
+        "motion": "The hand lifts the lid slowly off the tin and holds it just above the opening",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent",
+        "locks": [
+          "the matte sage-green cylindrical tin",
+          "the brushed brass slip lid",
+          "the blank surfaces"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a27a23-3aba-7512-adef-387a4db7519e",
+          "output": "takes/s02-take1.mp4",
+          "approval": "a-video",
+          "product_check": "match"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s03",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The open tin on slate, rolled leaves spilled beside it.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s03.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true,
+        "note": "Made with Nano Banana 3 on the fal site, on the account's free generations (nb-02.png); the button read Free before the run."
+      },
+      "prompt": {
+        "product": "A cylindrical matte sage-green steel tea tin, about 9 cm tall, with a brushed brass slip lid, plain blank surfaces",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The tin stands on a dark slate counter with its brass lid off, resting beside it, dry rolled tea leaves spilled from the open tin onto the slate",
+        "light": "One low window light from the left",
+        "camera": "50 mm lens at table height",
+        "composition": "The tin sits in the upper half of a vertical frame, the lower third is dark slate",
+        "style": "Product photograph, natural colour",
+        "motion": "Fine dust drifts through the window light, one dry tea leaf settles on the slate beside the tin",
+        "camera_move": "The camera pushes in very slowly",
+        "audio": "Silent",
+        "locks": [
+          "the matte sage-green cylindrical tin",
+          "the brushed brass slip lid",
+          "the blank surfaces"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a27a23-3ac2-7bc3-a967-6204ec251828",
+          "output": "takes/s03-take1.mp4",
+          "approval": "a-video",
+          "product_check": "match"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s04",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Steam over a glass teapot behind the closed tin.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s04.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true,
+        "note": "Made with Nano Banana 3 on the fal site, on the account's free generations (nb-06.png); the button read Free before the run."
+      },
+      "prompt": {
+        "product": "A cylindrical matte sage-green steel tea tin, about 9 cm tall, with a brushed brass slip lid, plain blank surfaces",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The tin, lid on, stands in the foreground on a dark surface, behind it a glass teapot releases rising steam against a dark background",
+        "light": "One backlight behind the teapot lights the steam",
+        "camera": "85 mm lens",
+        "composition": "The tin in the lower half of a vertical frame, the steam in the upper half",
+        "style": "Product photograph, natural colour",
+        "motion": "Steam rises and curls slowly above the glass teapot behind the tin, the tin stays still",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent",
+        "locks": [
+          "the matte sage-green cylindrical tin",
+          "the brushed brass slip lid",
+          "the blank surfaces"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a27a23-3ac0-7bf2-b7b8-7736bf978dea",
+          "output": "takes/s04-take1.mp4",
+          "approval": "a-video",
+          "product_check": "match"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s05",
+      "kind": "motion",
+      "duration_s": 3,
+      "purpose": "End card drawn in code: the name, a hairline and the address. No generated image.",
+      "shows_product": false,
+      "on_screen_text": [
+        {
+          "text": "MIRELVA",
+          "kind": "logo",
+          "layer": "edit"
+        },
+        {
+          "text": "Mirelva",
+          "kind": "text",
+          "layer": "edit"
+        },
+        {
+          "text": "mirelva.example",
+          "kind": "cta",
+          "layer": "edit"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "pf_dora (pt-BR)",
+    "hosted": false,
+    "generated": false,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "narration.pt-BR.json"
+  },
+  "exports": [
+    {
+      "id": "film-instagram",
+      "preset": "instagram-reels",
+      "file": "../../media/mirelva-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/mirelva.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "film-shorts",
+      "preset": "youtube-shorts",
+      "file": "../../media/mirelva-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/mirelva.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    }
+  ],
+  "spend": {
+    "currency": "USD",
+    "approvals": [
+      {
+        "id": "a-video",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-15",
+        "provider": "fal",
+        "model": "kling/v4/image-to-video",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-15",
+        "note": "The estimate from cost.mjs estimate (prices read from the fal pricing API on 2026-12-15) was shown first, and the person paying answered yes to that exact list before the first job. The amount is not published."
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "generated_by": "takesheet/shot-prompt.mjs",
+  "errors": 0,
+  "warnings": 0,
+  "shots": [
+    {
+      "id": "s01",
+      "still_prompt": "Flour falls from a hand onto a wooden worktable in a small bakery before dawn, a cloud of flour hanging in the air. One shaft of light from a high window on the left, the flour glowing in it, the rest of the room dark. 50 mm lens at table height. The falling flour is in the upper half of a vertical frame, the lower third is the dark wooden table. Documentary photograph, natural colour, fine film grain.",
+      "motion_prompt": "Flour drifts down through the shaft of light and settles on the table. The camera holds its position. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s02",
+      "still_prompt": "A baker's floured hands fold a soft round of dough on a wooden table, seen from the forearms down. Soft window light from the left. 50 mm lens slightly above the table. The hands and the dough are in the upper half of a vertical frame, the lower third is floured wood. Documentary photograph, natural colour, fine film grain.",
+      "motion_prompt": "The hands keep pressing and folding the dough for the whole shot, a puff of flour rises. The camera holds its position. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s03",
+      "still_prompt": "A baker in a dark apron, seen from the chest down, slides a long wooden peel of round crusty loaves out of a brick wood-fired oven, embers glowing inside. The orange glow of the oven from the front, the bakery in shadow. 35 mm lens at oven height. The oven mouth and the loaves are in the upper half of a vertical frame, the lower third is the dark floor of the oven. Documentary photograph, natural colour, fine film grain.",
+      "motion_prompt": "The peel slides the loaves out, steam rises off the crusts, the embers glow. The camera holds its position. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s04",
+      "still_prompt": "A bread knife cuts a crusty round loaf on a wooden board, the open crumb showing, steam rising from the cut. Morning light from a window on the right. 85 mm lens at table height. The loaf is in the upper half of a vertical frame, the lower third is the wooden board with crumbs. Food photograph, natural colour, fine film grain.",
+      "motion_prompt": "The knife finishes the cut, the slice falls open, steam rises slowly. The camera pushes in very slowly. Silent.",
+      "findings": []
+    }
+  ]
+}

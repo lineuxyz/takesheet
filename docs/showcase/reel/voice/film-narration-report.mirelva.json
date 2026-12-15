@@ -1,0 +1,92 @@
+{
+  "generated_by": "docs/showcase/reel/voice/make_film_narration.py",
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "model_license": "Apache-2.0",
+  "runs": "on this machine; nothing was sent to a service",
+  "sample_rate": 24000,
+  "channels": 1,
+  "total_s": 15.0,
+  "speed": 1.0,
+  "target_lufs": -14.0,
+  "narration": {
+    "lang_code": "p",
+    "voice": "pf_dora",
+    "file": "public/voice/mirelva.pt-BR.wav",
+    "sha256": "fdcc9e64ac9acf2175e3a9a8c2c20a37f5c9c432dde849c79ed8e5f651ecb13e",
+    "bytes": 720044,
+    "levels": {
+      "integrated_lufs": -14.05,
+      "sample_peak_db": -2.0,
+      "true_peak_db": -1.81,
+      "gain_db": 16.38,
+      "limiter_max_reduction_db": 13.08,
+      "limiter_active_share": 0.315
+    },
+    "segments": [
+      {
+        "id": "n1",
+        "text": "Folhas enroladas à mão.",
+        "start_s": 0.5,
+        "end_s": 2.8,
+        "spoken_s": 1.525,
+        "spoken_end_s": 2.025,
+        "silence_after_s": 1.375,
+        "pauses": []
+      },
+      {
+        "id": "n2",
+        "text": "A tampa guarda o aroma.",
+        "start_s": 3.4,
+        "end_s": 5.8,
+        "spoken_s": 1.591,
+        "spoken_end_s": 4.991,
+        "silence_after_s": 1.409,
+        "pauses": []
+      },
+      {
+        "id": "n3",
+        "text": "Um punhado basta.",
+        "start_s": 6.4,
+        "end_s": 8.8,
+        "spoken_s": 1.171,
+        "spoken_end_s": 7.571,
+        "silence_after_s": 1.829,
+        "pauses": []
+      },
+      {
+        "id": "n4",
+        "text": "Mirelva, casa de chá.",
+        "start_s": 9.4,
+        "end_s": 11.8,
+        "spoken_s": 1.469,
+        "spoken_end_s": 10.869,
+        "silence_after_s": 1.431,
+        "pauses": []
+      },
+      {
+        "id": "n5",
+        "text": "Chá em folhas, sem pressa.",
+        "start_s": 12.3,
+        "end_s": 14.7,
+        "spoken_s": 1.54,
+        "spoken_end_s": 13.84,
+        "silence_after_s": 1.16,
+        "pauses": []
+      }
+    ]
+  },
+  "bed": {
+    "file": "public/voice/vesper-film.bed.wav",
+    "sha256": "19b1bf48580e3d3435735ac92680bbea04fab1122cc23e23fe0f571c1c0679e9",
+    "bytes": 720044,
+    "made_of": "sine waves written by this script",
+    "peak_db": -27.0,
+    "notes_hz": [
+      110.0,
+      164.81,
+      220.0,
+      277.18,
+      329.63
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "generated_by": "takesheet/captions.mjs",
+  "language": "pt-BR",
+  "max_words": null,
+  "cues": [
+    {
+      "n": 1,
+      "start_s": 0.5,
+      "end_s": 2.8,
+      "text": "Farinha, água e tempo.",
+      "lines": [
+        "Farinha, água e tempo."
+      ],
+      "segment": "n1"
+    },
+    {
+      "n": 2,
+      "start_s": 3.4,
+      "end_s": 5.8,
+      "text": "A massa descansa a noite toda.",
+      "lines": [
+        "A massa descansa a noite toda."
+      ],
+      "segment": "n2"
+    },
+    {
+      "n": 3,
+      "start_s": 6.4,
+      "end_s": 8.8,
+      "text": "Forno a lenha, antes do sol.",
+      "lines": [
+        "Forno a lenha, antes do sol."
+      ],
+      "segment": "n3"
+    },
+    {
+      "n": 4,
+      "start_s": 9.4,
+      "end_s": 11.8,
+      "text": "Fornalva, padaria de bairro.",
+      "lines": [
+        "Fornalva, padaria de bairro."
+      ],
+      "segment": "n4"
+    },
+    {
+      "n": 5,
+      "start_s": 12.3,
+      "end_s": 14.7,
+      "text": "Pão quente, sempre às seis.",
+      "lines": [
+        "Pão quente, sempre às seis."
+      ],
+      "segment": "n5"
+    }
+  ]
+}

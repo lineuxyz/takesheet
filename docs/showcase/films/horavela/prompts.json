@@ -1,0 +1,31 @@
+{
+  "generated_by": "takesheet/shot-prompt.mjs",
+  "errors": 0,
+  "warnings": 0,
+  "shots": [
+    {
+      "id": "s01",
+      "still_prompt": "A dive watch with a round brushed steel case, a deep petrol-blue sunburst dial with short luminous baton markers and a round luminous dot at six o'clock, three slim polished steel hands with luminous fill, a plain brushed steel bezel with fine grip notches, on a brushed steel three-link bracelet. Image 1 is the product. Reproduce it exactly as photographed. The watch lies on a slab of dark wet basalt, the background falls to black. A single narrow strip light from the upper left, its long reflection on the crystal. 100 mm macro lens at table height, three-quarter view. The watch is in the upper half of a vertical frame, the lower third is dark wet stone. Studio product photograph, natural colour, fine film grain. Keep exactly as in the reference image: the round brushed steel case; the petrol-blue sunburst dial with baton markers and a round dot at six o'clock; the plain notched steel bezel; the three-link steel bracelet.",
+      "motion_prompt": "A slow band of light sweeps across the dial and the bezel, the seconds hand moves, the watch stays still. The camera pushes in very slowly. Silent. Keep exactly as in the reference image: the round brushed steel case; the petrol-blue sunburst dial with baton markers and a round dot at six o'clock; the plain notched steel bezel; the three-link steel bracelet.",
+      "findings": []
+    },
+    {
+      "id": "s02",
+      "still_prompt": "A dive watch with a round brushed steel case, a deep petrol-blue sunburst dial with short luminous baton markers and a round luminous dot at six o'clock, three slim polished steel hands with luminous fill, a plain brushed steel bezel with fine grip notches, on a brushed steel three-link bracelet. Image 1 is the product. Reproduce it exactly as photographed. The watch sinks through clear deep blue water, small silver bubbles rising past it. Sunlight from the surface above, rippling caustic patterns across the steel. 85 mm lens underwater, the dial facing the camera. The watch is in the upper half of a vertical frame, the lower third is deep blue water fading darker. Underwater product photograph, natural colour, crisp detail. Keep exactly as in the reference image: the round brushed steel case; the petrol-blue sunburst dial with baton markers and a round dot at six o'clock; the plain notched steel bezel; the three-link steel bracelet.",
+      "motion_prompt": "The watch drifts slowly down through the water turning a few degrees, bubbles rise past it, light ripples over the case. The camera follows it down slowly. Silent. Keep exactly as in the reference image: the round brushed steel case; the petrol-blue sunburst dial with baton markers and a round dot at six o'clock; the plain notched steel bezel; the three-link steel bracelet.",
+      "findings": []
+    },
+    {
+      "id": "s03",
+      "still_prompt": "A dive watch with a round brushed steel case, a deep petrol-blue sunburst dial with short luminous baton markers and a round luminous dot at six o'clock, three slim polished steel hands with luminous fill, a plain brushed steel bezel with fine grip notches, on a brushed steel three-link bracelet. Image 1 is the product. Reproduce it exactly as photographed. Close view of the dial and the hands under a dry crystal, one thin line of reflected light lying across the crystal. One soft light from the right, the sunburst on the dial glowing. 100 mm macro lens, the hands and the markers sharp, the bezel soft at the edges. The dial fills in the upper half of a vertical frame, the lower third is the bracelet in soft shadow. Macro product photograph, natural colour, crisp detail. Keep exactly as in the reference image: the round brushed steel case; the petrol-blue sunburst dial with baton markers and a round dot at six o'clock; the plain notched steel bezel; the three-link steel bracelet.",
+      "motion_prompt": "The seconds hand sweeps on, the line of reflected light slides slowly across the crystal. The camera holds its position. Silent. Keep exactly as in the reference image: the round brushed steel case; the petrol-blue sunburst dial with baton markers and a round dot at six o'clock; the plain notched steel bezel; the three-link steel bracelet.",
+      "findings": []
+    },
+    {
+      "id": "s04",
+      "still_prompt": "A dive watch with a round brushed steel case, a deep petrol-blue sunburst dial with short luminous baton markers and a round luminous dot at six o'clock, three slim polished steel hands with luminous fill, a plain brushed steel bezel with fine grip notches, on a brushed steel three-link bracelet. Image 1 is the product. Reproduce it exactly as photographed. The watch on the wrist of a diver in a dark wetsuit, the forearm resting on the wooden rail of a small boat, the open sea at dawn behind. Low warm sun from the left, a bright edge along the case. 50 mm lens, shallow depth of field, the sea soft behind. The wrist and the watch are in the upper half of a vertical frame, the lower third is the dark wooden rail. Documentary photograph, natural colour, fine film grain. Keep exactly as in the reference image: the round brushed steel case; the petrol-blue sunburst dial with baton markers and a round dot at six o'clock; the plain notched steel bezel; the three-link steel bracelet.",
+      "motion_prompt": "The boat rocks gently, the sea glitters behind, the hand stays relaxed. The camera moves a few degrees to the right. Silent. Keep exactly as in the reference image: the round brushed steel case; the petrol-blue sunburst dial with baton markers and a round dot at six o'clock; the plain notched steel bezel; the three-link steel bracelet.",
+      "findings": []
+    }
+  ]
+}

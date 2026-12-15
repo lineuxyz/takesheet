@@ -1,0 +1,10 @@
+{
+  "language": "pt-BR",
+  "segments": [
+    { "id": "n1", "start_s": 0.5, "end_s": 2.8, "text": "Folhas enroladas à mão." },
+    { "id": "n2", "start_s": 3.4, "end_s": 5.8, "text": "A tampa guarda o aroma." },
+    { "id": "n3", "start_s": 6.4, "end_s": 8.8, "text": "Um punhado basta." },
+    { "id": "n4", "start_s": 9.4, "end_s": 11.8, "text": "Mirelva, casa de chá." },
+    { "id": "n5", "start_s": 12.3, "end_s": 14.7, "text": "Chá em folhas, sem pressa." }
+  ]
+}

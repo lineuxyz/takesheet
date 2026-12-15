@@ -6,10 +6,11 @@ and waits for a yes before any paid call, and it keeps every take on one record.
 
 English | [Português](README.pt-BR.md) | [Español](README.es.md)
 
-<p align="center"><a href="docs/showcase/README.md#3-six-more-films-six-trades-rendered"><img src="docs/showcase/media/films.gif" alt="Seven short clips from generated films: a cook tossing a flaming pan, a perfume bottle in a crown of water, a woman walking on a beach, milk poured into iced coffee, a runner at night, a face with drops of serum, a gold ring" width="324"></a></p>
+<p align="center"><a href="docs/showcase/README.md#3-six-more-films-six-trades-rendered"><img src="docs/showcase/media/films.gif" alt="Short clips from generated films: a dive watch sinking through blue water, a cook tossing a flaming pan, a woman with headphones on a night train, a perfume bottle in a crown of water, loaves coming out of a wood oven, a woman walking on a beach, hands centring clay on a potter's wheel" width="324"></a></p>
 
-Seven photoreal films of 15 seconds made with the generate mode, for a jeweller, a beach
-guesthouse, a face serum, a coffee roaster, a running shoe, a perfume and a fire restaurant. Every
+Twelve photoreal films of 15 seconds made with the generate mode, for a jeweller, a beach
+guesthouse, a face serum, a coffee roaster, a running shoe, a perfume, a fire restaurant, a dive
+watch, headphones, a bakery, a ceramics studio and a tea house, narrated in English, Portuguese and Spanish. Every
 shot starts from an approved first frame, and product shots start from one reference image.
 Every paid job ran under a recorded approval. **The brands, products and
 people do not exist, and the footage is generated.** Click a picture to open its film; the take
@@ -18,6 +19,12 @@ sheets, prompts and what was not checked are in the [showcase](docs/showcase/REA
 | Jewellery | Beach guesthouse | Face serum | Coffee | Running shoe | Perfume | Fire restaurant |
 |---|---|---|---|---|---|---|
 | [<img src="docs/showcase/ultra-realistic/stills/s01.jpg" width="108" alt="Tessaluz">](docs/showcase/media/vesper-film-9x16.en.mp4) | [<img src="docs/showcase/films/areialume/stills/s02.jpg" width="108" alt="Areialume">](docs/showcase/media/areialume-9x16.pt-BR.mp4) | [<img src="docs/showcase/films/lumiorva/stills/s02.jpg" width="108" alt="Lumiorva">](docs/showcase/media/lumiorva-9x16.pt-BR.mp4) | [<img src="docs/showcase/films/torraluz/stills/s04.jpg" width="108" alt="Torraluz">](docs/showcase/media/torraluz-9x16.en.mp4) | [<img src="docs/showcase/films/ventoalto/stills/s03.jpg" width="108" alt="Ventoalto">](docs/showcase/media/ventoalto-9x16.en.mp4) | [<img src="docs/showcase/films/nevoalta/stills/s03.jpg" width="108" alt="Nevoalta">](docs/showcase/media/nevoalta-9x16.pt-BR.mp4) | [<img src="docs/showcase/films/fogolume/stills/s02.jpg" width="108" alt="Fogolume">](docs/showcase/media/fogolume-9x16.pt-BR.mp4) |
+
+| Dive watch | Headphones | Bakery | Ceramics studio | Tea house |
+|---|---|---|---|---|
+| [<img src="docs/showcase/films/horavela/stills/s02.jpg" width="108" alt="Horavela">](docs/showcase/media/horavela-9x16.en.mp4) | [<img src="docs/showcase/films/ondessa/stills/s03.jpg" width="108" alt="Ondessa">](docs/showcase/media/ondessa-9x16.pt-BR.mp4) | [<img src="docs/showcase/films/fornalva/stills/s03.jpg" width="108" alt="Fornalva">](docs/showcase/media/fornalva-9x16.pt-BR.mp4) | [<img src="docs/showcase/films/barroluna/stills/s01.jpg" width="108" alt="Barroluna">](docs/showcase/media/barroluna-9x16.es.mp4) | [<img src="docs/showcase/films/mirelva/stills/s02.jpg" width="108" alt="Mirelva">](docs/showcase/media/mirelva-9x16.pt-BR.mp4) |
+
+A 61 second presentation built on the four newest films (4:5, Portuguese, the features first and then the films): [`takesheet-apresentacao-4x5.pt-BR.mp4`](docs/showcase/media/takesheet-apresentacao-4x5.pt-BR.mp4).
 
 <p align="center"><a href="docs/showcase/README.md"><img src="docs/showcase/media/preview.gif" alt="A 12 second reel for an invented jewellery brand, shown in 9:16, 1:1 and 16:9, with captions" width="820"></a></p>
 
@@ -281,7 +288,7 @@ Which of these a script checks and which only the agent can follow:
 | `scripts/check-consent.mjs` | Checks the consent record for a cloned voice, a dub or a lip-sync, and the hash of its evidence file |
 | `scripts/qc-media.mjs` | Resolution, duration, black and frozen stretches, loudness, with ffprobe and ffmpeg if you have them |
 | `agents/takesheet-reviewer.md` | A Claude Code subagent that reviews a job before money is spent and before a file is posted. It makes nothing and spends nothing |
-| `docs/showcase/` | The reel (source, five videos, stills), seven photoreal films with their take sheets and spend logs, and the output of each check |
+| `docs/showcase/` | The reel (source, five videos, stills), twelve photoreal films with their take sheets and spend logs, and the output of each check |
 | `evals/` | The benchmark runner, 16 cases, a held-out set of 10 cases written by a reviewer, and the result files |
 | `tests/` | Unit tests for every script, the installer test and the package validator |
 
@@ -348,7 +355,7 @@ system prompt, 2 of 3 posts were graded as adding facts:
 |---|---|---|
 | [A 12 second reel in three canvases and three languages](docs/showcase/README.md#1-the-reel-rendered) | motion | Rendered, with narration: five MP4 files, a silent preview and stills |
 | [A 15 second photoreal product film](docs/showcase/README.md#2-the-photoreal-film-rendered) | generate | Rendered: four takes generated from stills of one invented ring, with narration and captions |
-| [Six more films in other trades](docs/showcase/README.md#3-six-more-films-six-trades-rendered) | generate | Rendered: a beach guesthouse, a face serum, a coffee roaster, a running shoe, a perfume and a fire restaurant, all invented. Four in Portuguese, two in English |
+| [Ten more films in other trades](docs/showcase/README.md#3-six-more-films-six-trades-rendered) | generate | Rendered: a beach guesthouse, a face serum, a coffee roaster, a running shoe, a perfume, a fire restaurant, a dive watch, headphones, a bakery and a ceramics studio, all invented. Six in Portuguese, three in English, one in Spanish |
 | [Narration and captions](docs/showcase/README.md#4-voice-narration-from-a-local-model) | voice | The reel's narration, spoken by a synthetic voice from a local model in three languages, with caption files. **No one has listened to it** |
 
 <p align="center"><img src="docs/showcase/media/three-canvases-safe-zones.png" alt="The three canvases with the safe area drawn as a dashed line and the layout boxes on top" width="820"></p>
@@ -383,7 +390,7 @@ on Windows. It has not run yet.
 
 ## Limits
 
-- The photoreal examples are seven films rendered once each, with one video model, for
+- The photoreal examples are twelve films rendered once each, with one video model, for
   products that do not exist, so their reference images are generated too. The product check
   looked at two or three frames of each take. The only model weights used are those of the speech model that narrates
   the reel and the film, downloaded after the maintainer approved it. How well its prompt rules hold a product steady

@@ -1,0 +1,57 @@
+{
+  "generated_by": "takesheet/captions.mjs",
+  "language": "es",
+  "max_words": null,
+  "cues": [
+    {
+      "n": 1,
+      "start_s": 0.5,
+      "end_s": 2.8,
+      "text": "Barro, agua y manos.",
+      "lines": [
+        "Barro, agua y manos."
+      ],
+      "segment": "n1"
+    },
+    {
+      "n": 2,
+      "start_s": 3.4,
+      "end_s": 5.8,
+      "text": "Cada pieza sube despacio.",
+      "lines": [
+        "Cada pieza sube despacio."
+      ],
+      "segment": "n2"
+    },
+    {
+      "n": 3,
+      "start_s": 6.4,
+      "end_s": 8.8,
+      "text": "El esmalte hace su parte.",
+      "lines": [
+        "El esmalte hace su parte."
+      ],
+      "segment": "n3"
+    },
+    {
+      "n": 4,
+      "start_s": 9.4,
+      "end_s": 11.8,
+      "text": "Barroluna, taller de cerámica.",
+      "lines": [
+        "Barroluna, taller de cerámica."
+      ],
+      "segment": "n4"
+    },
+    {
+      "n": 5,
+      "start_s": 12.3,
+      "end_s": 14.7,
+      "text": "Piezas únicas, hechas a mano.",
+      "lines": [
+        "Piezas únicas, hechas a mano."
+      ],
+      "segment": "n5"
+    }
+  ]
+}

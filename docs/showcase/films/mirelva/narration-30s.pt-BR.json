@@ -1,0 +1,15 @@
+{
+  "language": "pt-BR",
+  "segments": [
+    { "id": "n1", "start_s": 0.5, "end_s": 2.8, "text": "Folhas enroladas à mão." },
+    { "id": "n2", "start_s": 3.4, "end_s": 5.8, "text": "Uma lata de aço e latão." },
+    { "id": "n3", "start_s": 6.4, "end_s": 8.8, "text": "A tampa guarda o aroma." },
+    { "id": "n4", "start_s": 9.4, "end_s": 11.8, "text": "Um punhado basta." },
+    { "id": "n5", "start_s": 12.4, "end_s": 14.8, "text": "Luz de manhã, sem pressa." },
+    { "id": "n6", "start_s": 15.4, "end_s": 17.8, "text": "Guardada perto da janela." },
+    { "id": "n7", "start_s": 18.4, "end_s": 20.8, "text": "Água quente, e só." },
+    { "id": "n8", "start_s": 21.4, "end_s": 23.8, "text": "Chá em folhas, como antes." },
+    { "id": "n9", "start_s": 24.4, "end_s": 26.8, "text": "Mirelva, casa de chá." },
+    { "id": "n10", "start_s": 27.4, "end_s": 29.6, "text": "Uma xícara por vez." }
+  ]
+}
