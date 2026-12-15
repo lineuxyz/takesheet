@@ -1,0 +1,31 @@
+{
+  "generated_by": "takesheet/shot-prompt.mjs",
+  "errors": 0,
+  "warnings": 0,
+  "shots": [
+    {
+      "id": "s01",
+      "still_prompt": "A cylindrical matte sage-green steel tea tin, about 9 cm tall, with a brushed brass slip lid, plain blank surfaces. Image 1 is the product. Reproduce it exactly as photographed. Extreme close view of the edge where the brushed brass lid meets the matte green surface of the tin, the brushing lines of the brass and the soft texture of the green visible. Raking light from the left. 100 mm macro lens. The brass band crosses the upper half of a vertical frame, the green surface fills the lower half. Macro product photograph, natural colour. Keep exactly as in the reference image: the matte sage-green cylindrical tin; the brushed brass slip lid; the blank surfaces.",
+      "motion_prompt": "A thin band of light slides slowly across the brushed brass lid. The camera pushes in very slowly. Silent. Keep exactly as in the reference image: the matte sage-green cylindrical tin; the brushed brass slip lid; the blank surfaces.",
+      "findings": []
+    },
+    {
+      "id": "s02",
+      "still_prompt": "A cylindrical matte sage-green steel tea tin, about 9 cm tall, with a brushed brass slip lid, plain blank surfaces. Image 1 is the product. Reproduce it exactly as photographed. Close view of one hand lifting the brass lid off the tin, the tin standing on a pale wooden table, five relaxed fingers holding the lid edge. Window light from the side. 100 mm macro lens. The lid and the hand in the upper third of a vertical frame, the tin below them. Product photograph, natural colour. Keep exactly as in the reference image: the matte sage-green cylindrical tin; the brushed brass slip lid; the blank surfaces.",
+      "motion_prompt": "The hand lifts the lid slowly off the tin and holds it just above the opening. The camera holds its position. Silent. Keep exactly as in the reference image: the matte sage-green cylindrical tin; the brushed brass slip lid; the blank surfaces.",
+      "findings": []
+    },
+    {
+      "id": "s03",
+      "still_prompt": "A cylindrical matte sage-green steel tea tin, about 9 cm tall, with a brushed brass slip lid, plain blank surfaces. Image 1 is the product. Reproduce it exactly as photographed. The tin stands on a dark slate counter with its brass lid off, resting beside it, dry rolled tea leaves spilled from the open tin onto the slate. One low window light from the left. 50 mm lens at table height. The tin sits in the upper half of a vertical frame, the lower third is dark slate. Product photograph, natural colour. Keep exactly as in the reference image: the matte sage-green cylindrical tin; the brushed brass slip lid; the blank surfaces.",
+      "motion_prompt": "Fine dust drifts through the window light, one dry tea leaf settles on the slate beside the tin. The camera pushes in very slowly. Silent. Keep exactly as in the reference image: the matte sage-green cylindrical tin; the brushed brass slip lid; the blank surfaces.",
+      "findings": []
+    },
+    {
+      "id": "s04",
+      "still_prompt": "A cylindrical matte sage-green steel tea tin, about 9 cm tall, with a brushed brass slip lid, plain blank surfaces. Image 1 is the product. Reproduce it exactly as photographed. The tin, lid on, stands in the foreground on a dark surface, behind it a glass teapot releases rising steam against a dark background. One backlight behind the teapot lights the steam. 85 mm lens. The tin in the lower half of a vertical frame, the steam in the upper half. Product photograph, natural colour. Keep exactly as in the reference image: the matte sage-green cylindrical tin; the brushed brass slip lid; the blank surfaces.",
+      "motion_prompt": "Steam rises and curls slowly above the glass teapot behind the tin, the tin stays still. The camera holds its position. Silent. Keep exactly as in the reference image: the matte sage-green cylindrical tin; the brushed brass slip lid; the blank surfaces.",
+      "findings": []
+    }
+  ]
+}

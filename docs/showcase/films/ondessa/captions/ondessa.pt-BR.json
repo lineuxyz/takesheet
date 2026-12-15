@@ -1,0 +1,57 @@
+{
+  "generated_by": "takesheet/captions.mjs",
+  "language": "pt-BR",
+  "max_words": null,
+  "cues": [
+    {
+      "n": 1,
+      "start_s": 0.5,
+      "end_s": 2.8,
+      "text": "O mundo pode esperar.",
+      "lines": [
+        "O mundo pode esperar."
+      ],
+      "segment": "n1"
+    },
+    {
+      "n": 2,
+      "start_s": 3.4,
+      "end_s": 5.8,
+      "text": "Tecido macio, som de perto.",
+      "lines": [
+        "Tecido macio, som de perto."
+      ],
+      "segment": "n2"
+    },
+    {
+      "n": 3,
+      "start_s": 6.4,
+      "end_s": 8.8,
+      "text": "Só você e a música.",
+      "lines": [
+        "Só você e a música."
+      ],
+      "segment": "n3"
+    },
+    {
+      "n": 4,
+      "start_s": 9.4,
+      "end_s": 11.8,
+      "text": "Ondessa, fone sem fio.",
+      "lines": [
+        "Ondessa, fone sem fio."
+      ],
+      "segment": "n4"
+    },
+    {
+      "n": 5,
+      "start_s": 12.3,
+      "end_s": 14.7,
+      "text": "Trinta horas de bateria.",
+      "lines": [
+        "Trinta horas de bateria."
+      ],
+      "segment": "n5"
+    }
+  ]
+}

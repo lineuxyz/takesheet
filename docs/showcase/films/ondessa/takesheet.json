@@ -1,0 +1,397 @@
+{
+  "takesheet": 1,
+  "project": "ondessa-film",
+  "brief": {
+    "goal": "A 15 second photoreal film that introduces wireless headphones, for Instagram Reels and YouTube Shorts.",
+    "modes": [
+      "generate",
+      "voice",
+      "export"
+    ],
+    "language": "pt-BR",
+    "commercial": true,
+    "targets": [
+      "instagram-reels",
+      "youtube-shorts"
+    ],
+    "duration_s": 15,
+    "product": {
+      "name": "Ondessa wireless headphones",
+      "reference_images": [
+        "ref/product.jpg"
+      ],
+      "must_not_change": [
+        "the matte sand-beige oval ear cups",
+        "the beige knit cushions and headband lining",
+        "the brushed aluminium sliders",
+        "the smooth plain outer shell"
+      ]
+    },
+    "claims": [
+      "trinta horas de bateria"
+    ],
+    "defaults_used": [
+      "Vertical 9:16 at 1080 x 1920 and 30 fps, because both targets are vertical placements.",
+      "Generated audio is not used, because the piece has its own narration.",
+      "Ondessa is an invented brand. Nothing in this film shows a real place, product or company.",
+      "The product is invented, so no photograph of it exists. Its reference image was generated from text and stands in for the product photo; in a real job that file is the client's own photograph."
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The headphones on travertine in late sun.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s01.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A pair of over-ear wireless headphones in matte sand-beige, oval ear cups with a smooth seamless outer shell, thick cushions covered in a slightly darker beige knit fabric, a short brushed aluminium slider on each side, the headband lined with the same knit fabric",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The headphones stand on a block of pale travertine in front of a warm off-white wall",
+        "light": "Late afternoon sun from a window on the left, the soft shadow of the window frame on the wall",
+        "camera": "85 mm lens at table height, three-quarter view",
+        "composition": "The headphones are in the upper half of a vertical frame, the lower third is the pale stone in soft shadow",
+        "style": "Editorial product photograph, natural colour, fine film grain",
+        "motion": "The window shadow drifts slowly across the wall, dust floats in the light, the headphones stay still",
+        "camera_move": "The camera pushes in very slowly",
+        "audio": "Silent",
+        "locks": [
+          "the matte sand-beige oval ear cups",
+          "the beige knit cushions and headband lining",
+          "the brushed aluminium sliders",
+          "the smooth plain outer shell"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279bb-6f06-7971-9ab6-ba96880d3143",
+          "output": "takes/s01-take1.mp4",
+          "approval": "a-video",
+          "product_check": "match"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s02",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The knit of the cushion, up close.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s02.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A pair of over-ear wireless headphones in matte sand-beige, oval ear cups with a smooth seamless outer shell, thick cushions covered in a slightly darker beige knit fabric, a short brushed aluminium slider on each side, the headband lined with the same knit fabric",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "Close view of one ear cup and its knit cushion, the fabric texture filling most of the frame",
+        "light": "Raking light from the left that shows every thread of the knit",
+        "camera": "100 mm macro lens, shallow depth of field",
+        "composition": "The ear cup is in the upper half of a vertical frame, the lower third is the shell curving away into shadow",
+        "style": "Macro product photograph, natural colour, crisp detail",
+        "motion": "The light moves slowly across the knit and along the curve of the cup",
+        "camera_move": "The camera slides slowly to the right",
+        "audio": "Silent",
+        "locks": [
+          "the matte sand-beige oval ear cups",
+          "the beige knit cushions and headband lining",
+          "the brushed aluminium sliders",
+          "the smooth plain outer shell"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279bb-6f08-77f3-a7e8-1250bc2896ae",
+          "output": "takes/s02-take1.mp4",
+          "approval": "a-video",
+          "product_check": "match"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s03",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "A listener on a night train.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s03.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A pair of over-ear wireless headphones in matte sand-beige, oval ear cups with a smooth seamless outer shell, thick cushions covered in a slightly darker beige knit fabric, a short brushed aluminium slider on each side, the headband lined with the same knit fabric",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "A young woman with short dark hair wears the headphones, seated by the window of a night train, eyes closed, city lights passing outside",
+        "light": "Passing city lights from the window sweep across her face, cool blue and warm amber",
+        "camera": "50 mm lens at seat height, her profile sharp, the window soft",
+        "composition": "Her head and the headphones are in the upper half of a vertical frame, the lower third is the dark seat and her coat",
+        "style": "Cinematic documentary photograph, natural colour, fine film grain",
+        "motion": "Lights stream past the window and sweep over her face, she breathes slowly, the train sways a little",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent",
+        "locks": [
+          "the matte sand-beige oval ear cups",
+          "the beige knit cushions and headband lining",
+          "the brushed aluminium sliders",
+          "the smooth plain outer shell"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279be-c177-7e81-b908-92e0f9ca7765",
+          "output": "takes/s03-take1.mp4",
+          "approval": "a-video",
+          "product_check": "match"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s04",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Evening at home, the headphones on a blanket.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s04.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A pair of over-ear wireless headphones in matte sand-beige, oval ear cups with a smooth seamless outer shell, thick cushions covered in a slightly darker beige knit fabric, a short brushed aluminium slider on each side, the headband lined with the same knit fabric",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The headphones rest on a folded wool blanket on a sofa, a cup of tea steaming beside them",
+        "light": "One warm lamp from the right, the room in soft shadow",
+        "camera": "50 mm lens slightly above, shallow depth of field",
+        "composition": "The headphones are in the upper half of a vertical frame, the lower third is the blanket in shadow",
+        "style": "Editorial still-life photograph, natural colour, fine film grain",
+        "motion": "Steam rises slowly from the tea, the lamp light glows softly on the shell",
+        "camera_move": "The camera moves a few degrees to the left",
+        "audio": "Silent",
+        "locks": [
+          "the matte sand-beige oval ear cups",
+          "the beige knit cushions and headband lining",
+          "the brushed aluminium sliders",
+          "the smooth plain outer shell"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279be-ef47-7ff3-b9e0-e73c1be34e4f",
+          "output": "takes/s04-take1.mp4",
+          "approval": "a-video",
+          "product_check": "match"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s05",
+      "kind": "motion",
+      "duration_s": 3,
+      "purpose": "End card drawn in code: the name, a hairline and the address. No generated image.",
+      "shows_product": false,
+      "on_screen_text": [
+        {
+          "text": "ONDESSA",
+          "kind": "logo",
+          "layer": "edit"
+        },
+        {
+          "text": "Ondessa",
+          "kind": "text",
+          "layer": "edit"
+        },
+        {
+          "text": "ondessa.example",
+          "kind": "cta",
+          "layer": "edit"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "pf_dora (pt-BR)",
+    "hosted": false,
+    "generated": false,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "narration.pt-BR.json"
+  },
+  "exports": [
+    {
+      "id": "film-instagram",
+      "preset": "instagram-reels",
+      "file": "../../media/ondessa-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/ondessa.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "film-shorts",
+      "preset": "youtube-shorts",
+      "file": "../../media/ondessa-9x16.pt-BR.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/ondessa.pt-BR.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    }
+  ],
+  "spend": {
+    "currency": "USD",
+    "approvals": [
+      {
+        "id": "a-image",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-15",
+        "provider": "fal",
+        "model": "blackforestlabs/flux-3.1/text-to-image",
+        "max_jobs": 1,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-15",
+        "note": "The estimate from cost.mjs estimate (prices read from the fal pricing API on 2026-12-15) was shown first, and the person paying answered yes to that exact list before the first job."
+      },
+      {
+        "id": "a-edit",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-15",
+        "provider": "fal",
+        "model": "fal-ai/nano-banana-pro/edit",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-15",
+        "note": "The estimate from cost.mjs estimate (prices read from the fal pricing API on 2026-12-15) was shown first, and the person paying answered yes to that exact list before the first job."
+      },
+      {
+        "id": "a-video",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-15",
+        "provider": "fal",
+        "model": "kling/v4/image-to-video",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-15",
+        "note": "The estimate from cost.mjs estimate (prices read from the fal pricing API on 2026-12-15) was shown first, and the person paying answered yes to that exact list before the first job."
+      }
+    ]
+  }
+}

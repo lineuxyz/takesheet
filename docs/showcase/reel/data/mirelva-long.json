@@ -1,0 +1,222 @@
+{
+  "id": "Film-mirelva-long",
+  "brand": "MIRELVA",
+  "title": "Mirelva",
+  "url": "mirelva.example",
+  "durationS": 30,
+  "night": "#10140F",
+  "glow": "#3E5A44",
+  "accent": "#C9A867",
+  "wordmark": "#F1EFE6",
+  "voice": "voice/mirelva-30.pt-BR.wav",
+  "bed": "voice/mirelva-30.bed.wav",
+  "endBg": "film/mirelva/slate.jpg",
+  "cuts": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "move",
+      "src": "film/mirelva/leaves.jpg",
+      "from": {
+        "scale": 1.18,
+        "x": 0,
+        "y": 40,
+        "rotate": -1.5
+      },
+      "to": {
+        "scale": 1.04,
+        "x": 0,
+        "y": -30,
+        "rotate": 0
+      }
+    },
+    {
+      "id": "s02",
+      "kind": "video",
+      "src": "film/mirelva/s01.mp4"
+    },
+    {
+      "id": "s03",
+      "kind": "video",
+      "src": "film/mirelva/s02.mp4"
+    },
+    {
+      "id": "s04",
+      "kind": "video",
+      "src": "film/mirelva/s03.mp4"
+    },
+    {
+      "id": "s05",
+      "kind": "move",
+      "src": "film/mirelva/nb-04.jpg",
+      "from": {
+        "scale": 1.04,
+        "x": 0,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": 0,
+        "y": -20
+      },
+      "overlay": {
+        "src": "film/mirelva/shadows.jpg",
+        "opacity": 0.28,
+        "driftX": [
+          -50,
+          40
+        ],
+        "driftY": [
+          0,
+          -30
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "kind": "move",
+      "src": "film/mirelva/nb-07.jpg",
+      "from": {
+        "scale": 1.14,
+        "x": 60,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.14,
+        "x": -60,
+        "y": 0
+      }
+    },
+    {
+      "id": "s07",
+      "kind": "video",
+      "src": "film/mirelva/s04.mp4"
+    },
+    {
+      "id": "s08",
+      "kind": "move",
+      "src": "film/mirelva/nb-03.jpg",
+      "from": {
+        "scale": 1.08,
+        "x": 0,
+        "y": 0,
+        "rotate": -2
+      },
+      "to": {
+        "scale": 1.16,
+        "x": 0,
+        "y": 0,
+        "rotate": 1.5
+      }
+    },
+    {
+      "id": "s09",
+      "kind": "packshot",
+      "bg": "film/mirelva/steam.jpg",
+      "product": "film/mirelva/cutout.png"
+    }
+  ],
+  "cues": [
+    {
+      "n": 1,
+      "start_s": 0.5,
+      "end_s": 2.8,
+      "text": "Folhas enroladas à mão.",
+      "lines": [
+        "Folhas enroladas à mão."
+      ]
+    },
+    {
+      "n": 2,
+      "start_s": 3.4,
+      "end_s": 5.8,
+      "text": "Uma lata de aço e latão.",
+      "lines": [
+        "Uma lata de aço e latão."
+      ]
+    },
+    {
+      "n": 3,
+      "start_s": 6.4,
+      "end_s": 8.8,
+      "text": "A tampa guarda o aroma.",
+      "lines": [
+        "A tampa guarda o aroma."
+      ]
+    },
+    {
+      "n": 4,
+      "start_s": 9.4,
+      "end_s": 11.8,
+      "text": "Um punhado basta.",
+      "lines": [
+        "Um punhado basta."
+      ]
+    },
+    {
+      "n": 5,
+      "start_s": 12.4,
+      "end_s": 14.8,
+      "text": "Luz de manhã, sem pressa.",
+      "lines": [
+        "Luz de manhã, sem pressa."
+      ]
+    },
+    {
+      "n": 6,
+      "start_s": 15.4,
+      "end_s": 17.8,
+      "text": "Guardada perto da janela.",
+      "lines": [
+        "Guardada perto da janela."
+      ]
+    },
+    {
+      "n": 7,
+      "start_s": 18.4,
+      "end_s": 20.8,
+      "text": "Água quente, e só.",
+      "lines": [
+        "Água quente, e só."
+      ]
+    },
+    {
+      "n": 8,
+      "start_s": 21.4,
+      "end_s": 23.8,
+      "text": "Chá em folhas, como antes.",
+      "lines": [
+        "Chá em folhas, como antes."
+      ]
+    },
+    {
+      "n": 9,
+      "start_s": 24.4,
+      "end_s": 26.8,
+      "text": "Mirelva, casa de chá.",
+      "lines": [
+        "Mirelva, casa de chá."
+      ]
+    },
+    {
+      "n": 10,
+      "start_s": 27.4,
+      "end_s": 29.6,
+      "text": "Uma xícara por vez.",
+      "lines": [
+        "Uma xícara por vez."
+      ]
+    }
+  ]
+}

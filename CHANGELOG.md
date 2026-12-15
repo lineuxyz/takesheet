@@ -3,6 +3,21 @@
 All notable changes to this project are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses semantic versioning.
 
+## [Unreleased]
+
+### Added
+- Four more photoreal films for invented brands (`docs/showcase/films/horavela`, `ondessa`,
+  `fornalva`, `barroluna`): a dive watch, headphones, a bakery and a ceramics studio, the last
+  one narrated in Spanish. The showcase now has eleven films. `media/films.gif` and the 4:5 cut
+  in `reel/src/Showreel.tsx` open with them.
+- A twelfth film, Mirelva, for an invented tea house (`docs/showcase/films/mirelva`). Its
+  reference image and first frames came from the fal account's free generations, made on the
+  fal site; the four video takes are paid API jobs approved after the estimate. A 30 second
+  cut adds five free images moved in code and a packshot from the cut-out
+  (`reel/src/LongFilm.tsx`, `reel/data/mirelva-long.json`).
+- A 61 second presentation in 4:5 built on the four new films
+  (`docs/showcase/media/takesheet-apresentacao-4x5.pt-BR.mp4`).
+
 ## [1.0.0] - 2026-12-04
 
 ### Changed after two independent reviews, before release

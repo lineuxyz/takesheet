@@ -1,0 +1,412 @@
+{
+  "takesheet": 1,
+  "project": "horavela-film",
+  "brief": {
+    "goal": "A 15 second photoreal film that introduces a dive watch, for Instagram Reels and YouTube Shorts.",
+    "modes": [
+      "generate",
+      "voice",
+      "export"
+    ],
+    "language": "en",
+    "commercial": true,
+    "targets": [
+      "instagram-reels",
+      "youtube-shorts"
+    ],
+    "duration_s": 15,
+    "product": {
+      "name": "Horavela dive watch",
+      "reference_images": [
+        "ref/product.jpg"
+      ],
+      "must_not_change": [
+        "the round brushed steel case",
+        "the petrol-blue sunburst dial with baton markers and a round dot at six o'clock",
+        "the plain notched steel bezel",
+        "the three-link steel bracelet"
+      ]
+    },
+    "claims": [
+      "sapphire crystal",
+      "water resistant to 300 metres"
+    ],
+    "defaults_used": [
+      "Vertical 9:16 at 1080 x 1920 and 30 fps, because both targets are vertical placements.",
+      "Generated audio is not used, because the piece has its own narration.",
+      "Horavela is an invented brand. Nothing in this film shows a real place, product or company.",
+      "The product is invented, so no photograph of it exists. Its reference image was generated from text and stands in for the product photo; in a real job that file is the client's own photograph."
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The watch on wet basalt as a band of light crosses the dial.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s01.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A dive watch with a round brushed steel case, a deep petrol-blue sunburst dial with short luminous baton markers and a round luminous dot at six o'clock, three slim polished steel hands with luminous fill, a plain brushed steel bezel with fine grip notches, on a brushed steel three-link bracelet",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The watch lies on a slab of dark wet basalt, the background falls to black",
+        "light": "A single narrow strip light from the upper left, its long reflection on the crystal",
+        "camera": "100 mm macro lens at table height, three-quarter view",
+        "composition": "The watch is in the upper half of a vertical frame, the lower third is dark wet stone",
+        "style": "Studio product photograph, natural colour, fine film grain",
+        "motion": "A slow band of light sweeps across the dial and the bezel, the seconds hand moves, the watch stays still",
+        "camera_move": "The camera pushes in very slowly",
+        "audio": "Silent",
+        "locks": [
+          "the round brushed steel case",
+          "the petrol-blue sunburst dial with baton markers and a round dot at six o'clock",
+          "the plain notched steel bezel",
+          "the three-link steel bracelet"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279bb-6f09-7a11-8fd9-897497f5d597",
+          "output": "takes/s01-take1.mp4",
+          "approval": "a-video",
+          "product_check": "match"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s02",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The watch sinks through deep blue water.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s02.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A dive watch with a round brushed steel case, a deep petrol-blue sunburst dial with short luminous baton markers and a round luminous dot at six o'clock, three slim polished steel hands with luminous fill, a plain brushed steel bezel with fine grip notches, on a brushed steel three-link bracelet",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The watch sinks through clear deep blue water, small silver bubbles rising past it",
+        "light": "Sunlight from the surface above, rippling caustic patterns across the steel",
+        "camera": "85 mm lens underwater, the dial facing the camera",
+        "composition": "The watch is in the upper half of a vertical frame, the lower third is deep blue water fading darker",
+        "style": "Underwater product photograph, natural colour, crisp detail",
+        "motion": "The watch drifts slowly down through the water turning a few degrees, bubbles rise past it, light ripples over the case",
+        "camera_move": "The camera follows it down slowly",
+        "audio": "Silent",
+        "locks": [
+          "the round brushed steel case",
+          "the petrol-blue sunburst dial with baton markers and a round dot at six o'clock",
+          "the plain notched steel bezel",
+          "the three-link steel bracelet"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279bb-6f07-7573-8192-a58f5c7a4924",
+          "output": "takes/s02-take1.mp4",
+          "approval": "a-video",
+          "product_check": "match"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s03",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The dial up close, a reflection crossing the crystal.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s03.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A dive watch with a round brushed steel case, a deep petrol-blue sunburst dial with short luminous baton markers and a round luminous dot at six o'clock, three slim polished steel hands with luminous fill, a plain brushed steel bezel with fine grip notches, on a brushed steel three-link bracelet",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "Close view of the dial and the hands under a dry crystal, one thin line of reflected light lying across the crystal",
+        "light": "One soft light from the right, the sunburst on the dial glowing",
+        "camera": "100 mm macro lens, the hands and the markers sharp, the bezel soft at the edges",
+        "composition": "The dial fills in the upper half of a vertical frame, the lower third is the bracelet in soft shadow",
+        "style": "Macro product photograph, natural colour, crisp detail",
+        "motion": "The seconds hand sweeps on, the line of reflected light slides slowly across the crystal",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent",
+        "locks": [
+          "the round brushed steel case",
+          "the petrol-blue sunburst dial with baton markers and a round dot at six o'clock",
+          "the plain notched steel bezel",
+          "the three-link steel bracelet"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "rejected",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279bb-6f06-7401-92fc-b4e7eedb4c76",
+          "output": "takes/s03-take1.mp4",
+          "approval": "a-video",
+          "product_check": "changed",
+          "reject_reason": "The still put water drops under the crystal, which reads as water inside a dive watch. Still and take made again with a dry crystal."
+        },
+        {
+          "n": 2,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279d4-e5b8-73b1-9f06-393a7690e546",
+          "output": "takes/s03-take2.mp4",
+          "approval": "a-video",
+          "product_check": "match"
+        }
+      ],
+      "selected_take": 2
+    },
+    {
+      "id": "s04",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "On the wrist, on a boat at dawn.",
+      "shows_product": true,
+      "realistic": true,
+      "still": {
+        "path": "stills/s04.jpg",
+        "origin": "generated-from-reference",
+        "product_reference": "ref/product.jpg",
+        "approved": true
+      },
+      "prompt": {
+        "product": "A dive watch with a round brushed steel case, a deep petrol-blue sunburst dial with short luminous baton markers and a round luminous dot at six o'clock, three slim polished steel hands with luminous fill, a plain brushed steel bezel with fine grip notches, on a brushed steel three-link bracelet",
+        "role": "Image 1 is the product. Reproduce it exactly as photographed",
+        "scene": "The watch on the wrist of a diver in a dark wetsuit, the forearm resting on the wooden rail of a small boat, the open sea at dawn behind",
+        "light": "Low warm sun from the left, a bright edge along the case",
+        "camera": "50 mm lens, shallow depth of field, the sea soft behind",
+        "composition": "The wrist and the watch are in the upper half of a vertical frame, the lower third is the dark wooden rail",
+        "style": "Documentary photograph, natural colour, fine film grain",
+        "motion": "The boat rocks gently, the sea glitters behind, the hand stays relaxed",
+        "camera_move": "The camera moves a few degrees to the right",
+        "audio": "Silent",
+        "locks": [
+          "the round brushed steel case",
+          "the petrol-blue sunburst dial with baton markers and a round dot at six o'clock",
+          "the plain notched steel bezel",
+          "the three-link steel bracelet"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279bb-6f04-7df1-9896-2d38191677dc",
+          "output": "takes/s04-take1.mp4",
+          "approval": "a-video",
+          "product_check": "match"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s05",
+      "kind": "motion",
+      "duration_s": 3,
+      "purpose": "End card drawn in code: the name, a hairline and the address. No generated image.",
+      "shows_product": false,
+      "on_screen_text": [
+        {
+          "text": "HORAVELA",
+          "kind": "logo",
+          "layer": "edit"
+        },
+        {
+          "text": "Horavela",
+          "kind": "text",
+          "layer": "edit"
+        },
+        {
+          "text": "horavela.example",
+          "kind": "cta",
+          "layer": "edit"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "bf_emma (en-GB)",
+    "hosted": false,
+    "generated": false,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "narration.en.json"
+  },
+  "exports": [
+    {
+      "id": "film-instagram",
+      "preset": "instagram-reels",
+      "file": "../../media/horavela-9x16.en.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/horavela.en.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "film-shorts",
+      "preset": "youtube-shorts",
+      "file": "../../media/horavela-9x16.en.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/horavela.en.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    }
+  ],
+  "spend": {
+    "currency": "USD",
+    "approvals": [
+      {
+        "id": "a-image",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-15",
+        "provider": "fal",
+        "model": "blackforestlabs/flux-3.1/text-to-image",
+        "max_jobs": 1,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-15",
+        "note": "The estimate from cost.mjs estimate (prices read from the fal pricing API on 2026-12-15) was shown first, and the person paying answered yes to that exact list before the first job."
+      },
+      {
+        "id": "a-edit",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-15",
+        "provider": "fal",
+        "model": "fal-ai/nano-banana-pro/edit",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-15",
+        "note": "The estimate from cost.mjs estimate (prices read from the fal pricing API on 2026-12-15) was shown first, and the person paying answered yes to that exact list before the first job."
+      },
+      {
+        "id": "a-video",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-15",
+        "provider": "fal",
+        "model": "kling/v4/image-to-video",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-15",
+        "note": "The estimate from cost.mjs estimate (prices read from the fal pricing API on 2026-12-15) was shown first, and the person paying answered yes to that exact list before the first job."
+      }
+    ]
+  }
+}

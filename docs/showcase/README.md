@@ -8,7 +8,7 @@ well, so that no real company, person or client appears in any example.
 |---|---|---|
 | [A 12 second reel in three canvases](#1-the-reel-rendered) | motion | Rendered, with narration. The files are in `media/` |
 | [A 15 second photoreal product film](#2-the-photoreal-film-rendered) | generate | Rendered: four generated takes of an invented ring. The file is in `media/` |
-| [Six more films in other trades](#3-six-more-films-six-trades-rendered) | generate | Rendered: beach, skin care, coffee, running, perfume and fire, four in Portuguese and two in English. The files are in `media/` |
+| [Ten more films in other trades](#3-six-more-films-six-trades-rendered) | generate | Rendered: beach, skin care, coffee, running, perfume, fire, a dive watch, headphones, a bakery and a ceramics studio. Six in Portuguese, three in English, one in Spanish. The files are in `media/` |
 | [Narration and captions](#4-voice-narration-from-a-local-model) | voice | Spoken by a synthetic voice on the maintainer's machine, in three languages. **No one has listened to it** |
 
 ## 1. The reel (rendered)
@@ -330,9 +330,9 @@ the local voice and burned-in captions.
 
 Each picture is the first frame of one shot and links to the film.
 
-`media/films.gif` (324 x 405, 10 frames a second, silent, 5.7 MB) is a loop of one shot from each
-of the seven films, cut by `reel/src/Showreel.tsx`. The same component makes a 31 second cut in
-4:5 with captions in Portuguese, for a feed post; that file is not in the repository.
+`media/films.gif` (324 x 405, 10 frames a second, silent, 5.4 MB) is a loop of seven shots, the four
+newest films first, cut by `reel/src/Showreel.tsx`. The same component makes a 33.5 second cut in
+4:5 with one shot of each of the eleven films, for a feed post; that file is not in the repository.
 
 > **None of these brands, products, places or people exist.** The six names were made up for
 > this page, and the addresses end in `.example`. The woman on the beach, the woman with the
@@ -395,6 +395,102 @@ Each folder under `films/` holds the take sheet, the narration script, the promp
   received the 2K originals.
 - The narration lines make claims no one can check, such as a hundred bottles or a Friday
   delivery. They are part of the invented brands, not facts.
+
+### Four more films, made on 2026-12-15
+
+The same recipe again, on four new trades, and the first film narrated in Spanish.
+
+| Horavela | Ondessa | Fornalva | Barroluna |
+|---|---|---|---|
+| [<img src="films/horavela/stills/s02.jpg" width="130" alt="A dive watch sinking through deep blue water">](media/horavela-9x16.en.mp4) | [<img src="films/ondessa/stills/s03.jpg" width="130" alt="A woman with sand-coloured headphones asleep on a night train">](media/ondessa-9x16.pt-BR.mp4) | [<img src="films/fornalva/stills/s03.jpg" width="130" alt="A baker pulls loaves out of a wood-fired oven">](media/fornalva-9x16.pt-BR.mp4) | [<img src="films/barroluna/stills/s01.jpg" width="130" alt="Hands centre wet clay on a potter's wheel">](media/barroluna-9x16.es.mp4) |
+| Dive watch | Headphones | Bakery | Ceramics studio |
+| en | pt-BR | pt-BR | es |
+
+> **None of these brands, products, places or people exist.** The watch and the headphones
+> start from a reference image generated from text (`films/<name>/ref/`), as the ring's did.
+
+| Film | What the four shots show | Paid jobs |
+|---|---|---|
+| Horavela | The watch on wet basalt as a band of light crosses it, sinking through blue water, the dial up close, on a diver's wrist on a boat at dawn | 11 |
+| Ondessa | The headphones on travertine in late sun, the knit of a cushion, a listener on a night train, the headphones on a blanket by a cup of tea | 9 |
+| Fornalva | Flour falling through a shaft of light, hands folding dough, loaves leaving a wood-fired oven, a knife opening a warm loaf | 9 |
+| Barroluna | Hands centring clay on the wheel, a bowl rising between the fingers, the bowl lifted out of glaze, the fired bowl holding tea | 8 |
+| **Four films** | | **37** |
+
+What changed in the recipe, and what happened:
+
+- **The approval came first this time.** `cost.mjs estimate` printed the list (34 jobs, the
+  expected cost and a worst case with one retry each, prices read from fal's pricing API that
+  day) and the person paying said yes to it before the first job. As for the seven films above,
+  the amounts were taken out of the published take sheets, so `check-sheet.mjs` on these copies
+  reports the approvals as incomplete. Thirty-seven jobs ran, 34
+  planned and 3 retries, inside the approved worst case.
+- **Two takes were rejected.** Horavela s03: the first frame put drops of water on the dial,
+  under the crystal, which reads as water inside a dive watch. The still and the take were made
+  again with a dry crystal. Fornalva s02: the hands left the frame and the dough lost its shape
+  at the end; the take was made again from the same still. Each take sheet says why in
+  `reject_reason`. The other 14 takes were used, and all 16 first frames passed on the first try.
+- **One job ended unknown.** Barroluna s03 was still running when the client stopped waiting
+  after 15 minutes. It was not sent again: fal was asked for the job by its id, it had finished,
+  and the spend log has one line that settles the unknown one.
+- **The caption check changed a line.** The last line of Fornalva was at the 2.5 words a second
+  budget; the line was rewritten shorter rather than the budget raised.
+- **`cost.mjs total` reports two approvals as exceeded** (Horavela's edit and video approvals,
+  Fornalva's video approval). Each approval in the take sheet records the expected cost of its
+  planned jobs, and the retries were counted only in the worst case the person approved. The
+  check is right to say so; the records were left as they are.
+- `qc-media.mjs` passed on all four: 1080 x 1920, 30 fps, 15 s, between -14.3 and -14.1 LUFS.
+  Black and frozen frames were not measured, as above. `check-export.mjs`: 0 errors, 0 warnings.
+- Each take was looked at in two frames (1.4 and 2.8 seconds), and a crop of the dial at the end
+  of Horavela s03. Nobody watched every frame, and nobody listened to the narration.
+- The video takes are not in the repository, as with the six films before.
+- `media/films.gif` now opens with the four new films.
+- [`media/takesheet-apresentacao-4x5.pt-BR.mp4`](media/takesheet-apresentacao-4x5.pt-BR.mp4) is a 61 second
+  presentation of the pack in 4:5, in Portuguese, built on these four films only: it opens with
+  the six features as blocks that enter one by one, shows five of them one at a time, plays two
+  takes of each film and ends with the numbers and the address. It is silent, like the launch
+  video it follows, and its Remotion source is kept with the LinkedIn post, outside this
+  repository. Checked on still frames, not watched in full by an agent.
+
+### One more film, from the free generations (2026-12-15)
+
+| [<img src="films/mirelva/stills/s02.jpg" width="130" alt="A hand lifts the brass lid off a sage-green tea tin">](media/mirelva-30s-9x16.pt-BR.mp4) | [<img src="films/mirelva/stills/s03.jpg" width="130" alt="The open tea tin on slate with rolled leaves">](media/mirelva-9x16.pt-BR.mp4) |
+|---|---|
+| Tea house, 30 s, pt-BR | The 15 s cut |
+
+> **Mirelva does not exist.** The tin, its reference image and every frame are generated.
+
+The fal account came with free generations that only work on the fal site, not through the API.
+The agent operated the site in the maintainer's logged-in browser and, before each click, checked
+that the button read Free. The paid balance read the same before and after.
+
+- **What the free quota made.** 22 generations: 10 images in 4K with Nano Banana 3 (the
+  reference of a blank tea tin, seven scenes made from it and two 4:5 versions), 5 background
+  textures with FLUX.3 Klein, 2 videos with HappyWan Prime and 5 runs of the image tools (a
+  background cut-out and four upscales). One upscale came back smaller than its source and was
+  rejected. Three more upscales were refused because the 4K files are over the tool's 5 MB input
+  limit; those runs returned to the quota. The list, with the text the site showed for each run,
+  is not in the repository.
+- **Why the takes were paid.** The two free videos came back at 480 x 854, too soft to cut next to
+  1080p first frames. The agent proposed four 3 second takes at 1080p from four of the free
+  first frames, printed `cost.mjs estimate` and waited for a yes before the first job. Four jobs
+  ran, none was made again, and the spend stayed inside the approved worst case. As for the other
+  films, the amount was taken out of the published take sheet, so `check-sheet.mjs` on this copy
+  reports the approval as incomplete; on the full sheet it reported 0 errors and 0 warnings.
+- **A 30 second film that uses the rest.** `media/mirelva-30s-9x16.pt-BR.mp4` has ten shots:
+  the four video takes, five free images moved in code by `reel/src/LongFilm.tsx` (a push and a
+  turn on the leaf texture, a push with a second layer of leaf shadows drifting over the tin, a
+  pan along the shelf, a turn over the flat lay) and a packshot built from the cut-out over the
+  steam texture, then the end card over the slate texture. Its take sheet is
+  `films/mirelva/takesheet.30s.json`; its narration and captions are the `-30s` files. The cup
+  texture is left out of the film: it exists only at 576 x 1024. `qc-media.mjs`: 1080 x 1920,
+  30 s, -14.2 LUFS, 0 errors. `check-export.mjs`: 0 errors.
+- **The name is in the edit.** The tin was generated blank; MIRELVA, the end card and the captions
+  are drawn by `reel/src/Film.tsx`.
+- `shot-prompt.mjs`: 0 errors, 0 warnings. `qc-media.mjs`: 1080 x 1920, 30 fps, 15 s, -14.3 LUFS,
+  0 errors; black and frozen frames not measured. `check-export.mjs`: 0 errors, 0 warnings.
+- Each take was looked at in two or three frames. Nobody watched every frame, and nobody listened
+  to the narration. The video takes are not in the repository.
 
 ## 4. Voice: narration from a local model
 

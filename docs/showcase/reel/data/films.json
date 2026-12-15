@@ -1,6 +1,74 @@
 {
   "generated_from": "docs/showcase/ultra-realistic and docs/showcase/films: brand, palette, cut points and the caption cues that captions.mjs wrote",
   "films": {
+    "mirelva": {
+      "id": "Film-mirelva",
+      "brand": "MIRELVA",
+      "title": "Mirelva",
+      "url": "mirelva.example",
+      "lang": "pt-BR",
+      "night": "#10140F",
+      "glow": "#3E5A44",
+      "accent": "#C9A867",
+      "wordmark": "#F1EFE6",
+      "scrim": true,
+      "clips": "film/mirelva",
+      "voice": "voice/mirelva.pt-BR.wav",
+      "cuts": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "cues": [
+        {
+          "n": 1,
+          "start_s": 0.5,
+          "end_s": 2.8,
+          "text": "Folhas enroladas à mão.",
+          "lines": [
+            "Folhas enroladas à mão."
+          ]
+        },
+        {
+          "n": 2,
+          "start_s": 3.4,
+          "end_s": 5.8,
+          "text": "A tampa guarda o aroma.",
+          "lines": [
+            "A tampa guarda o aroma."
+          ]
+        },
+        {
+          "n": 3,
+          "start_s": 6.4,
+          "end_s": 8.8,
+          "text": "Um punhado basta.",
+          "lines": [
+            "Um punhado basta."
+          ]
+        },
+        {
+          "n": 4,
+          "start_s": 9.4,
+          "end_s": 11.8,
+          "text": "Mirelva, casa de chá.",
+          "lines": [
+            "Mirelva, casa de chá."
+          ]
+        },
+        {
+          "n": 5,
+          "start_s": 12.3,
+          "end_s": 14.7,
+          "text": "Chá em folhas, sem pressa.",
+          "lines": [
+            "Chá em folhas, sem pressa."
+          ]
+        }
+      ]
+    },
     "vesper": {
       "id": "Film-9x16",
       "brand": "TESSALUZ",
@@ -473,6 +541,278 @@
           "text": "Aberto de quinta a domingo.",
           "lines": [
             "Aberto de quinta a domingo."
+          ]
+        }
+      ]
+    },
+    "horavela": {
+      "id": "Film-horavela",
+      "brand": "HORAVELA",
+      "title": "Horavela",
+      "url": "horavela.example",
+      "lang": "en",
+      "night": "#0B1418",
+      "glow": "#1F5566",
+      "accent": "#8FB8C4",
+      "wordmark": "#E8EEF0",
+      "scrim": false,
+      "clips": "film/horavela",
+      "voice": "voice/horavela.en.wav",
+      "cuts": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "cues": [
+        {
+          "n": 1,
+          "start_s": 0.5,
+          "end_s": 2.8,
+          "text": "Built for the deep.",
+          "lines": [
+            "Built for the deep."
+          ]
+        },
+        {
+          "n": 2,
+          "start_s": 3.4,
+          "end_s": 5.8,
+          "text": "Steel, sapphire, and a steady hand.",
+          "lines": [
+            "Steel, sapphire, and a steady hand."
+          ]
+        },
+        {
+          "n": 3,
+          "start_s": 6.4,
+          "end_s": 8.8,
+          "text": "It keeps its time below.",
+          "lines": [
+            "It keeps its time below."
+          ]
+        },
+        {
+          "n": 4,
+          "start_s": 9.4,
+          "end_s": 11.8,
+          "text": "Horavela, dive watch.",
+          "lines": [
+            "Horavela, dive watch."
+          ]
+        },
+        {
+          "n": 5,
+          "start_s": 12.3,
+          "end_s": 14.7,
+          "text": "Tested to three hundred metres.",
+          "lines": [
+            "Tested to three hundred metres."
+          ]
+        }
+      ]
+    },
+    "ondessa": {
+      "id": "Film-ondessa",
+      "brand": "ONDESSA",
+      "title": "Ondessa",
+      "url": "ondessa.example",
+      "lang": "pt-BR",
+      "night": "#15120F",
+      "glow": "#8A6A48",
+      "accent": "#D8B98F",
+      "wordmark": "#F4EEE2",
+      "scrim": true,
+      "clips": "film/ondessa",
+      "voice": "voice/ondessa.pt-BR.wav",
+      "cuts": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "cues": [
+        {
+          "n": 1,
+          "start_s": 0.5,
+          "end_s": 2.8,
+          "text": "O mundo pode esperar.",
+          "lines": [
+            "O mundo pode esperar."
+          ]
+        },
+        {
+          "n": 2,
+          "start_s": 3.4,
+          "end_s": 5.8,
+          "text": "Tecido macio, som de perto.",
+          "lines": [
+            "Tecido macio, som de perto."
+          ]
+        },
+        {
+          "n": 3,
+          "start_s": 6.4,
+          "end_s": 8.8,
+          "text": "Só você e a música.",
+          "lines": [
+            "Só você e a música."
+          ]
+        },
+        {
+          "n": 4,
+          "start_s": 9.4,
+          "end_s": 11.8,
+          "text": "Ondessa, fone sem fio.",
+          "lines": [
+            "Ondessa, fone sem fio."
+          ]
+        },
+        {
+          "n": 5,
+          "start_s": 12.3,
+          "end_s": 14.7,
+          "text": "Trinta horas de bateria.",
+          "lines": [
+            "Trinta horas de bateria."
+          ]
+        }
+      ]
+    },
+    "fornalva": {
+      "id": "Film-fornalva",
+      "brand": "FORNALVA",
+      "title": "Fornalva",
+      "url": "fornalva.example",
+      "lang": "pt-BR",
+      "night": "#140E0A",
+      "glow": "#B4622B",
+      "accent": "#E0A86A",
+      "wordmark": "#F4EEE2",
+      "scrim": true,
+      "clips": "film/fornalva",
+      "voice": "voice/fornalva.pt-BR.wav",
+      "cuts": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "cues": [
+        {
+          "n": 1,
+          "start_s": 0.5,
+          "end_s": 2.8,
+          "text": "Farinha, água e tempo.",
+          "lines": [
+            "Farinha, água e tempo."
+          ]
+        },
+        {
+          "n": 2,
+          "start_s": 3.4,
+          "end_s": 5.8,
+          "text": "A massa descansa a noite toda.",
+          "lines": [
+            "A massa descansa a noite toda."
+          ]
+        },
+        {
+          "n": 3,
+          "start_s": 6.4,
+          "end_s": 8.8,
+          "text": "Forno a lenha, antes do sol.",
+          "lines": [
+            "Forno a lenha, antes do sol."
+          ]
+        },
+        {
+          "n": 4,
+          "start_s": 9.4,
+          "end_s": 11.8,
+          "text": "Fornalva, padaria de bairro.",
+          "lines": [
+            "Fornalva, padaria de bairro."
+          ]
+        },
+        {
+          "n": 5,
+          "start_s": 12.3,
+          "end_s": 14.7,
+          "text": "Pão quente, sempre às seis.",
+          "lines": [
+            "Pão quente, sempre às seis."
+          ]
+        }
+      ]
+    },
+    "barroluna": {
+      "id": "Film-barroluna",
+      "brand": "BARROLUNA",
+      "title": "Barroluna",
+      "url": "barroluna.example",
+      "lang": "es",
+      "night": "#11130F",
+      "glow": "#6E7A5A",
+      "accent": "#BCC7A2",
+      "wordmark": "#F2F0E6",
+      "scrim": true,
+      "clips": "film/barroluna",
+      "voice": "voice/barroluna.es.wav",
+      "cuts": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "cues": [
+        {
+          "n": 1,
+          "start_s": 0.5,
+          "end_s": 2.8,
+          "text": "Barro, agua y manos.",
+          "lines": [
+            "Barro, agua y manos."
+          ]
+        },
+        {
+          "n": 2,
+          "start_s": 3.4,
+          "end_s": 5.8,
+          "text": "Cada pieza sube despacio.",
+          "lines": [
+            "Cada pieza sube despacio."
+          ]
+        },
+        {
+          "n": 3,
+          "start_s": 6.4,
+          "end_s": 8.8,
+          "text": "El esmalte hace su parte.",
+          "lines": [
+            "El esmalte hace su parte."
+          ]
+        },
+        {
+          "n": 4,
+          "start_s": 9.4,
+          "end_s": 11.8,
+          "text": "Barroluna, taller de cerámica.",
+          "lines": [
+            "Barroluna, taller de cerámica."
+          ]
+        },
+        {
+          "n": 5,
+          "start_s": 12.3,
+          "end_s": 14.7,
+          "text": "Piezas únicas, hechas a mano.",
+          "lines": [
+            "Piezas únicas, hechas a mano."
           ]
         }
       ]

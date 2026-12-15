@@ -1,0 +1,92 @@
+{
+  "generated_by": "docs/showcase/reel/voice/make_film_narration.py",
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "model_license": "Apache-2.0",
+  "runs": "on this machine; nothing was sent to a service",
+  "sample_rate": 24000,
+  "channels": 1,
+  "total_s": 15.0,
+  "speed": 1.0,
+  "target_lufs": -14.0,
+  "narration": {
+    "lang_code": "p",
+    "voice": "pf_dora",
+    "file": "public/voice/fornalva.pt-BR.wav",
+    "sha256": "73502b6e37aa5e8646acf41517ad65ef7589b69b264829afe60c2db17d80f3f7",
+    "bytes": 720044,
+    "levels": {
+      "integrated_lufs": -14.04,
+      "sample_peak_db": -2.0,
+      "true_peak_db": -1.1,
+      "gain_db": 16.2,
+      "limiter_max_reduction_db": 12.51,
+      "limiter_active_share": 0.3575
+    },
+    "segments": [
+      {
+        "id": "n1",
+        "text": "Farinha, água e tempo.",
+        "start_s": 0.5,
+        "end_s": 2.8,
+        "spoken_s": 1.468,
+        "spoken_end_s": 1.968,
+        "silence_after_s": 1.432,
+        "pauses": []
+      },
+      {
+        "id": "n2",
+        "text": "A massa descansa a noite toda.",
+        "start_s": 3.4,
+        "end_s": 5.8,
+        "spoken_s": 1.904,
+        "spoken_end_s": 5.304,
+        "silence_after_s": 1.096,
+        "pauses": []
+      },
+      {
+        "id": "n3",
+        "text": "Forno a lenha, antes do sol.",
+        "start_s": 6.4,
+        "end_s": 8.8,
+        "spoken_s": 1.605,
+        "spoken_end_s": 8.005,
+        "silence_after_s": 1.395,
+        "pauses": []
+      },
+      {
+        "id": "n4",
+        "text": "Fornalva, padaria de bairro.",
+        "start_s": 9.4,
+        "end_s": 11.8,
+        "spoken_s": 1.767,
+        "spoken_end_s": 11.167,
+        "silence_after_s": 1.133,
+        "pauses": []
+      },
+      {
+        "id": "n5",
+        "text": "Pão quente, sempre às seis.",
+        "start_s": 12.3,
+        "end_s": 14.7,
+        "spoken_s": 1.698,
+        "spoken_end_s": 13.998,
+        "silence_after_s": 1.002,
+        "pauses": []
+      }
+    ]
+  },
+  "bed": {
+    "file": "public/voice/vesper-film.bed.wav",
+    "sha256": "19b1bf48580e3d3435735ac92680bbea04fab1122cc23e23fe0f571c1c0679e9",
+    "bytes": 720044,
+    "made_of": "sine waves written by this script",
+    "peak_db": -27.0,
+    "notes_hz": [
+      110.0,
+      164.81,
+      220.0,
+      277.18,
+      329.63
+    ]
+  }
+}

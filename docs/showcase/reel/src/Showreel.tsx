@@ -4,7 +4,7 @@ import { useFonts } from './Film';
 import { COLOR, FONT } from './theme.mjs';
 
 /**
- * A cut of the seven photoreal films for a feed post (4:5) and a short silent loop for the README.
+ * A cut of the eleven photoreal films for a feed post (4:5) and a short silent loop for the README.
  * It plays the takes in public/film/, the same files the films use. No narration, no captions:
  * the name of the invented brand and its trade, and a line saying the footage is generated.
  */
@@ -14,20 +14,21 @@ export type ShowreelProps = { variant: Variant };
 
 const VESPER = '';
 const CLIPS: Clip[] = [
+  { film: 'horavela', shot: 's02', brand: 'HORAVELA', trade: 'Relógio de mergulho' },
   { film: 'fogolume', shot: 's02', brand: 'FOGOLUME', trade: 'Restaurante de fogo' },
+  { film: 'ondessa', shot: 's03', brand: 'ONDESSA', trade: 'Fone de ouvido' },
   { film: 'nevoalta', shot: 's03', brand: 'NEVOALTA', trade: 'Perfume' },
+  { film: 'fornalva', shot: 's03', brand: 'FORNALVA', trade: 'Padaria' },
   { film: 'areialume', shot: 's02', brand: 'AREIALUME', trade: 'Pousada na praia' },
+  { film: 'barroluna', shot: 's01', brand: 'BARROLUNA', trade: 'Ateliê de cerâmica' },
   { film: 'torraluz', shot: 's04', brand: 'TORRALUZ', trade: 'Café' },
   { film: 'ventoalto', shot: 's03', brand: 'VENTOALTO', trade: 'Tênis de corrida' },
   { film: 'lumiorva', shot: 's02', brand: 'LUMIORVA', trade: 'Sérum facial' },
   { film: VESPER, shot: 's01', brand: 'TESSALUZ', trade: 'Joalheria' },
-  { film: 'fogolume', shot: 's04', brand: 'FOGOLUME', trade: 'Restaurante de fogo' },
-  { film: 'nevoalta', shot: 's04', brand: 'NEVOALTA', trade: 'Perfume' },
-  { film: 'areialume', shot: 's03', brand: 'AREIALUME', trade: 'Pousada na praia' },
-  { film: 'torraluz', shot: 's01', brand: 'TORRALUZ', trade: 'Café' },
-  { film: 'ventoalto', shot: 's02', brand: 'VENTOALTO', trade: 'Tênis de corrida' },
-  { film: 'lumiorva', shot: 's04', brand: 'LUMIORVA', trade: 'Sérum facial' },
-  { film: VESPER, shot: 's04', brand: 'TESSALUZ', trade: 'Joalheria' },
+  { film: 'horavela', shot: 's04', brand: 'HORAVELA', trade: 'Relógio de mergulho' },
+  { film: 'ondessa', shot: 's01', brand: 'ONDESSA', trade: 'Fone de ouvido' },
+  { film: 'fornalva', shot: 's01', brand: 'FORNALVA', trade: 'Padaria' },
+  { film: 'barroluna', shot: 's04', brand: 'BARROLUNA', trade: 'Ateliê de cerâmica' },
 ];
 const SHORT_CLIPS = 7;
 const CLIP_FRAMES: Record<Variant, number> = { full: 60, short: 36 };
@@ -35,8 +36,8 @@ const END_FRAMES = 105;
 // The takes are 3 seconds long. Skipping the first frames avoids the still each take starts from.
 const TRIM_BEFORE_FRAMES = 12;
 const LABEL_FADE_FRAMES = 6;
-const NOTICE = 'Marcas, produtos e pessoas inventados. Vídeo gerado por IA.';
-const TOTALS = '7 filmes · 28 takes gerados';
+const NOTICE = 'Marcas, produtos e pessoas inventados.';
+const TOTALS = '11 filmes · 44 planos gerados · 3 idiomas';
 const ADDRESS = 'github.com/lineuxyz/takesheet';
 // The films are 9:16 with the subject in the upper half. This keeps that half in a 4:5 frame.
 const CROP_ANCHOR = '50% 30%';

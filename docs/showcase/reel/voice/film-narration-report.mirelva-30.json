@@ -1,0 +1,142 @@
+{
+  "generated_by": "docs/showcase/reel/voice/make_film_narration.py",
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "model_license": "Apache-2.0",
+  "runs": "on this machine; nothing was sent to a service",
+  "sample_rate": 24000,
+  "channels": 1,
+  "total_s": 30.0,
+  "speed": 1.0,
+  "target_lufs": -14.0,
+  "narration": {
+    "lang_code": "p",
+    "voice": "pf_dora",
+    "file": "public/voice/mirelva-30.pt-BR.wav",
+    "sha256": "193a593ee10da8dbc713583434e618264e222e13f0d972c6b7f324cace670c10",
+    "bytes": 1440044,
+    "levels": {
+      "integrated_lufs": -14.04,
+      "sample_peak_db": -2.0,
+      "true_peak_db": -0.53,
+      "gain_db": 16.55,
+      "limiter_max_reduction_db": 13.74,
+      "limiter_active_share": 0.3267
+    },
+    "segments": [
+      {
+        "id": "n1",
+        "text": "Folhas enroladas à mão.",
+        "start_s": 0.5,
+        "end_s": 2.8,
+        "spoken_s": 1.548,
+        "spoken_end_s": 2.048,
+        "silence_after_s": 1.352,
+        "pauses": []
+      },
+      {
+        "id": "n2",
+        "text": "Uma lata de aço e latão.",
+        "start_s": 3.4,
+        "end_s": 5.8,
+        "spoken_s": 1.607,
+        "spoken_end_s": 5.007,
+        "silence_after_s": 1.393,
+        "pauses": []
+      },
+      {
+        "id": "n3",
+        "text": "A tampa guarda o aroma.",
+        "start_s": 6.4,
+        "end_s": 8.8,
+        "spoken_s": 1.59,
+        "spoken_end_s": 7.99,
+        "silence_after_s": 1.41,
+        "pauses": []
+      },
+      {
+        "id": "n4",
+        "text": "Um punhado basta.",
+        "start_s": 9.4,
+        "end_s": 11.8,
+        "spoken_s": 1.168,
+        "spoken_end_s": 10.568,
+        "silence_after_s": 1.832,
+        "pauses": []
+      },
+      {
+        "id": "n5",
+        "text": "Luz de manhã, sem pressa.",
+        "start_s": 12.4,
+        "end_s": 14.8,
+        "spoken_s": 1.551,
+        "spoken_end_s": 13.951,
+        "silence_after_s": 1.449,
+        "pauses": []
+      },
+      {
+        "id": "n6",
+        "text": "Guardada perto da janela.",
+        "start_s": 15.4,
+        "end_s": 17.8,
+        "spoken_s": 1.669,
+        "spoken_end_s": 17.069,
+        "silence_after_s": 1.331,
+        "pauses": []
+      },
+      {
+        "id": "n7",
+        "text": "Água quente, e só.",
+        "start_s": 18.4,
+        "end_s": 20.8,
+        "spoken_s": 1.276,
+        "spoken_end_s": 19.676,
+        "silence_after_s": 1.724,
+        "pauses": []
+      },
+      {
+        "id": "n8",
+        "text": "Chá em folhas, como antes.",
+        "start_s": 21.4,
+        "end_s": 23.8,
+        "spoken_s": 1.591,
+        "spoken_end_s": 22.991,
+        "silence_after_s": 1.409,
+        "pauses": []
+      },
+      {
+        "id": "n9",
+        "text": "Mirelva, casa de chá.",
+        "start_s": 24.4,
+        "end_s": 26.8,
+        "spoken_s": 1.469,
+        "spoken_end_s": 25.869,
+        "silence_after_s": 1.531,
+        "pauses": []
+      },
+      {
+        "id": "n10",
+        "text": "Uma xícara por vez.",
+        "start_s": 27.4,
+        "end_s": 29.6,
+        "spoken_s": 1.363,
+        "spoken_end_s": 28.763,
+        "silence_after_s": 1.237,
+        "pauses": []
+      }
+    ]
+  },
+  "bed": {
+    "file": "public/voice/vesper-film.bed.wav",
+    "sha256": "19b1bf48580e3d3435735ac92680bbea04fab1122cc23e23fe0f571c1c0679e9",
+    "bytes": 720044,
+    "made_of": "sine waves written by this script",
+    "peak_db": -27.0,
+    "notes_hz": [
+      110.0,
+      164.81,
+      220.0,
+      277.18,
+      329.63
+    ]
+  }
+}

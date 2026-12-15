@@ -1,0 +1,31 @@
+{
+  "generated_by": "takesheet/shot-prompt.mjs",
+  "errors": 0,
+  "warnings": 0,
+  "shots": [
+    {
+      "id": "s01",
+      "still_prompt": "Two hands centre a wet mound of grey clay on a spinning potter's wheel, slip running over the fingers, seen from the forearms down. Soft daylight from a large window on the left. 50 mm lens slightly above the wheel. The hands and the clay are in the upper half of a vertical frame, the lower third is the wet wheel head and the splash pan. Documentary photograph, natural colour, fine film grain.",
+      "motion_prompt": "The wheel spins, the clay rises and settles between the hands, the slip glistens. The camera holds its position. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s02",
+      "still_prompt": "Fingers draw up the thin wall of a grey clay bowl on the spinning wheel, the rim rising. Soft daylight from a large window on the left. 85 mm lens at wheel height, the rim sharp. The bowl and the fingers are in the upper half of a vertical frame, the lower third is the spinning wheel head. Documentary photograph, natural colour, fine film grain.",
+      "motion_prompt": "The wall of the bowl rises slowly between the fingers as the wheel turns. The camera holds its position. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s03",
+      "still_prompt": "A hand lifts a raw clay bowl out of a bucket of thick milky pale-green glaze in a ceramics studio. Soft daylight from a window behind on the right, the wet glaze shining. 50 mm lens at bucket height. The bowl and the hand are in the upper half of a vertical frame, the lower third is the bucket of glaze. Documentary photograph, natural colour, fine film grain.",
+      "motion_prompt": "The bowl lifts out of the glaze, the glaze runs off the rim in slow drips back into the bucket. The camera holds its position. Silent.",
+      "findings": []
+    },
+    {
+      "id": "s04",
+      "still_prompt": "Image 1 shows the bowl before firing. Keep its shape and size. The same bowl, now fired, its glaze glossy pale celadon green with small dark speckles, holding steaming green tea on a wooden table by a window. Low morning sun from the window on the left, a soft glow through the steam. 50 mm lens slightly above the table, shallow depth of field. The bowl is in the upper half of a vertical frame, the lower third is the wooden table in shadow. Editorial still-life photograph, natural colour, fine film grain. Keep exactly as in the reference image: the shape and size of the bowl.",
+      "motion_prompt": "Steam curls up from the tea and drifts through the sunlight. The camera pushes in very slowly. Silent. Keep exactly as in the reference image: the shape and size of the bowl.",
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+1
+00:00:00,500 --> 00:00:02,800
+Barro, agua y manos.
+
+2
+00:00:03,400 --> 00:00:05,800
+Cada pieza sube despacio.
+
+3
+00:00:06,400 --> 00:00:08,800
+El esmalte hace su parte.
+
+4
+00:00:09,400 --> 00:00:11,800
+Barroluna, taller de cerámica.
+
+5
+00:00:12,300 --> 00:00:14,700
+Piezas únicas, hechas a mano.

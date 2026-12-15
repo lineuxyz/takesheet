@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "id": "n1",
+      "start_s": 0.5,
+      "end_s": 2.8,
+      "text": "Barro, agua y manos."
+    },
+    {
+      "id": "n2",
+      "start_s": 3.4,
+      "end_s": 5.8,
+      "text": "Cada pieza sube despacio."
+    },
+    {
+      "id": "n3",
+      "start_s": 6.4,
+      "end_s": 8.8,
+      "text": "El esmalte hace su parte."
+    },
+    {
+      "id": "n4",
+      "start_s": 9.4,
+      "end_s": 11.8,
+      "text": "Barroluna, taller de cerámica."
+    },
+    {
+      "id": "n5",
+      "start_s": 12.3,
+      "end_s": 14.7,
+      "text": "Piezas únicas, hechas a mano."
+    }
+  ]
+}

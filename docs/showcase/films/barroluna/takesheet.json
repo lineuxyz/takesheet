@@ -1,0 +1,349 @@
+{
+  "takesheet": 1,
+  "project": "barroluna-film",
+  "brief": {
+    "goal": "A 15 second photoreal film for a ceramics studio, for Instagram Reels and YouTube Shorts.",
+    "modes": [
+      "generate",
+      "voice",
+      "export"
+    ],
+    "language": "es",
+    "commercial": true,
+    "targets": [
+      "instagram-reels",
+      "youtube-shorts"
+    ],
+    "duration_s": 15,
+    "claims": [
+      "piezas únicas",
+      "hechas a mano"
+    ],
+    "defaults_used": [
+      "Vertical 9:16 at 1080 x 1920 and 30 fps, because both targets are vertical placements.",
+      "Generated audio is not used, because the piece has its own narration.",
+      "Barroluna is an invented brand. Nothing in this film shows a real place, product or company."
+    ]
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "Hands centre wet clay on the wheel.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s01.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "Two hands centre a wet mound of grey clay on a spinning potter's wheel, slip running over the fingers, seen from the forearms down",
+        "light": "Soft daylight from a large window on the left",
+        "camera": "50 mm lens slightly above the wheel",
+        "composition": "The hands and the clay are in the upper half of a vertical frame, the lower third is the wet wheel head and the splash pan",
+        "style": "Documentary photograph, natural colour, fine film grain",
+        "motion": "The wheel spins, the clay rises and settles between the hands, the slip glistens",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279c2-40c7-7d40-b5b5-797b0c471c72",
+          "output": "takes/s01-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s02",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "A bowl rises between the fingers.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s02.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "Fingers draw up the thin wall of a grey clay bowl on the spinning wheel, the rim rising",
+        "light": "Soft daylight from a large window on the left",
+        "camera": "85 mm lens at wheel height, the rim sharp",
+        "composition": "The bowl and the fingers are in the upper half of a vertical frame, the lower third is the spinning wheel head",
+        "style": "Documentary photograph, natural colour, fine film grain",
+        "motion": "The wall of the bowl rises slowly between the fingers as the wheel turns",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279c2-5fea-75e2-8bdc-4fe790414712",
+          "output": "takes/s02-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s03",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The bowl dipped in glaze.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s03.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "scene": "A hand lifts a raw clay bowl out of a bucket of thick milky pale-green glaze in a ceramics studio",
+        "light": "Soft daylight from a window behind on the right, the wet glaze shining",
+        "camera": "50 mm lens at bucket height",
+        "composition": "The bowl and the hand are in the upper half of a vertical frame, the lower third is the bucket of glaze",
+        "style": "Documentary photograph, natural colour, fine film grain",
+        "motion": "The bowl lifts out of the glaze, the glaze runs off the rim in slow drips back into the bucket",
+        "camera_move": "The camera holds its position",
+        "audio": "Silent"
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279c3-227b-7072-8c02-9550dd54e742",
+          "output": "takes/s03-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s04",
+      "kind": "generated",
+      "duration_s": 3,
+      "purpose": "The finished bowl with tea, from the bowl of s03.",
+      "shows_product": false,
+      "realistic": true,
+      "still": {
+        "path": "stills/s04.jpg",
+        "origin": "generated",
+        "approved": true
+      },
+      "prompt": {
+        "role": "Image 1 shows the bowl before firing. Keep its shape and size",
+        "scene": "The same bowl, now fired, its glaze glossy pale celadon green with small dark speckles, holding steaming green tea on a wooden table by a window",
+        "light": "Low morning sun from the window on the left, a soft glow through the steam",
+        "camera": "50 mm lens slightly above the table, shallow depth of field",
+        "composition": "The bowl is in the upper half of a vertical frame, the lower third is the wooden table in shadow",
+        "style": "Editorial still-life photograph, natural colour, fine film grain",
+        "motion": "Steam curls up from the tea and drifts through the sunlight",
+        "camera_move": "The camera pushes in very slowly",
+        "audio": "Silent",
+        "locks": [
+          "the shape and size of the bowl"
+        ]
+      },
+      "on_screen_text": [],
+      "takes": [
+        {
+          "n": 1,
+          "status": "done",
+          "verdict": "approved",
+          "provider": "fal",
+          "model": "kling/v4/image-to-video",
+          "model_checked_at": "2026-12-15",
+          "license_commercial": true,
+          "job_id": "01a279c3-8904-7db3-a684-64018c7313e8",
+          "output": "takes/s04-take1.mp4",
+          "approval": "a-video"
+        }
+      ],
+      "selected_take": 1
+    },
+    {
+      "id": "s05",
+      "kind": "motion",
+      "duration_s": 3,
+      "purpose": "End card drawn in code: the name, a hairline and the address. No generated image.",
+      "shows_product": false,
+      "on_screen_text": [
+        {
+          "text": "BARROLUNA",
+          "kind": "logo",
+          "layer": "edit"
+        },
+        {
+          "text": "Barroluna",
+          "kind": "text",
+          "layer": "edit"
+        },
+        {
+          "text": "barroluna.example",
+          "kind": "cta",
+          "layer": "edit"
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "mode": "tts",
+    "engine": "Kokoro 82M, run with mlx-audio 0.6.9 and misaki 0.9.4",
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "license": "Apache-2.0, read from the model card metadata",
+    "license_commercial": true,
+    "voice": "ef_dora (es)",
+    "hosted": false,
+    "generated": false,
+    "free": true,
+    "free_reason": "The model runs on the maintainer's machine. No service was called and nothing was billed.",
+    "cost": 0,
+    "script": "narration.es.json"
+  },
+  "exports": [
+    {
+      "id": "film-instagram",
+      "preset": "instagram-reels",
+      "file": "../../media/barroluna-9x16.es.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/barroluna.es.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    },
+    {
+      "id": "film-shorts",
+      "preset": "youtube-shorts",
+      "file": "../../media/barroluna-9x16.es.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_s": 15,
+      "container": "mp4",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_kbps": 192,
+      "captions": {
+        "burned_in": true,
+        "sidecar": "captions/barroluna.es.srt"
+      },
+      "first_frame_empty": false,
+      "ai_generated": true,
+      "ai_realistic": true,
+      "ai_label_planned": true,
+      "elements": [
+        {
+          "id": "end-card-text",
+          "kind": "text",
+          "x": 96,
+          "y": 800,
+          "w": 888,
+          "h": 260
+        },
+        {
+          "id": "captions",
+          "kind": "caption",
+          "x": 96,
+          "y": 1110,
+          "w": 888,
+          "h": 124
+        }
+      ]
+    }
+  ],
+  "spend": {
+    "currency": "USD",
+    "approvals": [
+      {
+        "id": "a-image",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-15",
+        "provider": "fal",
+        "model": "blackforestlabs/flux-3.1/text-to-image",
+        "max_jobs": 3,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-15",
+        "note": "The estimate from cost.mjs estimate (prices read from the fal pricing API on 2026-12-15) was shown first, and the person paying answered yes to that exact list before the first job."
+      },
+      {
+        "id": "a-edit",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-15",
+        "provider": "fal",
+        "model": "fal-ai/nano-banana-pro/edit",
+        "max_jobs": 1,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-15",
+        "note": "The estimate from cost.mjs estimate (prices read from the fal pricing API on 2026-12-15) was shown first, and the person paying answered yes to that exact list before the first job."
+      },
+      {
+        "id": "a-video",
+        "approved_by": "the person who commissioned the showcase",
+        "approved_at": "2026-12-15",
+        "provider": "fal",
+        "model": "kling/v4/image-to-video",
+        "max_jobs": 4,
+        "max_retries": 1,
+        "currency": "USD",
+        "rates_checked_at": "2026-12-15",
+        "note": "The estimate from cost.mjs estimate (prices read from the fal pricing API on 2026-12-15) was shown first, and the person paying answered yes to that exact list before the first job."
+      }
+    ]
+  }
+}

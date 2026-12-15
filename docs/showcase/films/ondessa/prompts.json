@@ -1,0 +1,31 @@
+{
+  "generated_by": "takesheet/shot-prompt.mjs",
+  "errors": 0,
+  "warnings": 0,
+  "shots": [
+    {
+      "id": "s01",
+      "still_prompt": "A pair of over-ear wireless headphones in matte sand-beige, oval ear cups with a smooth seamless outer shell, thick cushions covered in a slightly darker beige knit fabric, a short brushed aluminium slider on each side, the headband lined with the same knit fabric. Image 1 is the product. Reproduce it exactly as photographed. The headphones stand on a block of pale travertine in front of a warm off-white wall. Late afternoon sun from a window on the left, the soft shadow of the window frame on the wall. 85 mm lens at table height, three-quarter view. The headphones are in the upper half of a vertical frame, the lower third is the pale stone in soft shadow. Editorial product photograph, natural colour, fine film grain. Keep exactly as in the reference image: the matte sand-beige oval ear cups; the beige knit cushions and headband lining; the brushed aluminium sliders; the smooth plain outer shell.",
+      "motion_prompt": "The window shadow drifts slowly across the wall, dust floats in the light, the headphones stay still. The camera pushes in very slowly. Silent. Keep exactly as in the reference image: the matte sand-beige oval ear cups; the beige knit cushions and headband lining; the brushed aluminium sliders; the smooth plain outer shell.",
+      "findings": []
+    },
+    {
+      "id": "s02",
+      "still_prompt": "A pair of over-ear wireless headphones in matte sand-beige, oval ear cups with a smooth seamless outer shell, thick cushions covered in a slightly darker beige knit fabric, a short brushed aluminium slider on each side, the headband lined with the same knit fabric. Image 1 is the product. Reproduce it exactly as photographed. Close view of one ear cup and its knit cushion, the fabric texture filling most of the frame. Raking light from the left that shows every thread of the knit. 100 mm macro lens, shallow depth of field. The ear cup is in the upper half of a vertical frame, the lower third is the shell curving away into shadow. Macro product photograph, natural colour, crisp detail. Keep exactly as in the reference image: the matte sand-beige oval ear cups; the beige knit cushions and headband lining; the brushed aluminium sliders; the smooth plain outer shell.",
+      "motion_prompt": "The light moves slowly across the knit and along the curve of the cup. The camera slides slowly to the right. Silent. Keep exactly as in the reference image: the matte sand-beige oval ear cups; the beige knit cushions and headband lining; the brushed aluminium sliders; the smooth plain outer shell.",
+      "findings": []
+    },
+    {
+      "id": "s03",
+      "still_prompt": "A pair of over-ear wireless headphones in matte sand-beige, oval ear cups with a smooth seamless outer shell, thick cushions covered in a slightly darker beige knit fabric, a short brushed aluminium slider on each side, the headband lined with the same knit fabric. Image 1 is the product. Reproduce it exactly as photographed. A young woman with short dark hair wears the headphones, seated by the window of a night train, eyes closed, city lights passing outside. Passing city lights from the window sweep across her face, cool blue and warm amber. 50 mm lens at seat height, her profile sharp, the window soft. Her head and the headphones are in the upper half of a vertical frame, the lower third is the dark seat and her coat. Cinematic documentary photograph, natural colour, fine film grain. Keep exactly as in the reference image: the matte sand-beige oval ear cups; the beige knit cushions and headband lining; the brushed aluminium sliders; the smooth plain outer shell.",
+      "motion_prompt": "Lights stream past the window and sweep over her face, she breathes slowly, the train sways a little. The camera holds its position. Silent. Keep exactly as in the reference image: the matte sand-beige oval ear cups; the beige knit cushions and headband lining; the brushed aluminium sliders; the smooth plain outer shell.",
+      "findings": []
+    },
+    {
+      "id": "s04",
+      "still_prompt": "A pair of over-ear wireless headphones in matte sand-beige, oval ear cups with a smooth seamless outer shell, thick cushions covered in a slightly darker beige knit fabric, a short brushed aluminium slider on each side, the headband lined with the same knit fabric. Image 1 is the product. Reproduce it exactly as photographed. The headphones rest on a folded wool blanket on a sofa, a cup of tea steaming beside them. One warm lamp from the right, the room in soft shadow. 50 mm lens slightly above, shallow depth of field. The headphones are in the upper half of a vertical frame, the lower third is the blanket in shadow. Editorial still-life photograph, natural colour, fine film grain. Keep exactly as in the reference image: the matte sand-beige oval ear cups; the beige knit cushions and headband lining; the brushed aluminium sliders; the smooth plain outer shell.",
+      "motion_prompt": "Steam rises slowly from the tea, the lamp light glows softly on the shell. The camera moves a few degrees to the left. Silent. Keep exactly as in the reference image: the matte sand-beige oval ear cups; the beige knit cushions and headband lining; the brushed aluminium sliders; the smooth plain outer shell.",
+      "findings": []
+    }
+  ]
+}
