@@ -5,6 +5,16 @@ All notable changes to this project are listed here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+- `qc-media.mjs` reported no black and no frozen stretches with ffmpeg 9.0, whatever the video had.
+  That version opens the log lines of `blackdetect` and `freezedetect` with
+  `[Parsed_blackdetect_0 @ ...]` and the script only read `[blackdetect @ ...]`. Both forms are
+  read now. A file checked with ffmpeg 9.0 before this fix should be checked again.
+- `qc-media.mjs` lists black or frozen stretches as not measured, and not as zero, when ffmpeg
+  prints them and the script can read none of them. Colour codes are switched off in ffmpeg's log
+  (`AV_LOG_FORCE_COLOR` had the same effect as the bug above), a start time printed as
+  `6.51042e-05` is read, and a title with the character U+2028 can no longer pass for a measurement.
+
 ### Added
 - Four more photoreal films for invented brands (`docs/showcase/films/horavela`, `ondessa`,
   `fornalva`, `barroluna`): a dive watch, headphones, a bakery and a ceramics studio, the last
