@@ -7,6 +7,22 @@ guarda cada toma en un solo registro.
 
 [English](README.md) | [Português](README.pt-BR.md) | Español
 
+<p align="center"><a href="docs/showcase/media/takesheet-curtas-4x5.pt-BR.mp4"><img src="docs/showcase/media/takesheet-curtas.gif" alt="Presentación de la skill: ocho bloques con sus pasos y después fragmentos de cuatro cortos: una farera corriendo en la tormenta, una luchadora frente a un gigante de piedra que florece, un hombre mostrando una llave antigua, un rey sonriendo en un salón de baile" width="344"></a></p>
+
+**Novedad: cuatro cortos de ficción, dos en anime y dos realistas.** Haz clic en la imagen para ver la
+[presentación de 83 segundos](docs/showcase/media/takesheet-curtas-4x5.pt-BR.mp4) (4:5, en
+portugués, sin sonido). Muestra la skill en ocho pasos, de la hoja de tomas a la carpeta que
+recibes, y después fragmentos de cada película:
+
+- *Para quem o farol acende* (anime): una farera descubre quién cruza la tormenta siguiendo la luz de su padre
+- *O último golpe* (anime): una luchadora se enfrenta a un gigante de piedra con lo que aprendió de su abuela
+- *A chave do sol* (realista): un hijo recuerda al padre que abría la torre del castillo antes del amanecer
+- *A primeira valsa* (realista): una princesa recuerda cómo bailaba con el rey
+
+Las historias y los personajes son inventados, y las imágenes, voces y músicas son generadas. Las
+películas completas todavía no están en el repositorio. Cómo se hicieron, qué se rehízo y qué no se
+comprobó está en la [vitrina](docs/showcase/README.md#four-short-stories-and-a-new-presentation-2026-12-21).
+
 <p align="center"><a href="docs/showcase/README.md#3-six-more-films-six-trades-rendered"><img src="docs/showcase/media/films.gif" alt="Fragmentos cortos de películas generadas: un reloj de buceo hundiéndose en agua azul, un cocinero salteando una sartén en llamas, una mujer con auriculares en un tren de noche, un frasco de perfume en una corona de agua, panes saliendo del horno de leña, una mujer caminando por la playa, manos centrando barro en el torno" width="324"></a></p>
 
 Doce películas fotorrealistas de 15 segundos hechas con el modo generate, para una joyería, una
