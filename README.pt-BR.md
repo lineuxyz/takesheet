@@ -7,6 +7,22 @@ um único registro.
 
 [English](README.md) | Português | [Español](README.es.md)
 
+<p align="center"><a href="docs/showcase/media/takesheet-curtas-4x5.pt-BR.mp4"><img src="docs/showcase/media/takesheet-curtas.gif" alt="Apresentação da skill: oito blocos com as etapas, depois trechos de quatro curtas: uma faroleira correndo na tempestade, uma lutadora diante de um gigante de pedra que floresce, um homem mostrando uma chave antiga, um rei sorrindo num salão de baile" width="344"></a></p>
+
+**Novidade: quatro curtas de ficção, dois em anime e dois realistas.** Clique na imagem para ver a
+[apresentação de 83 segundos](docs/showcase/media/takesheet-curtas-4x5.pt-BR.mp4) (4:5, em
+português, sem som). Ela mostra a skill em oito etapas, da folha de takes à pasta que você recebe,
+e depois trechos de cada filme:
+
+- *Para quem o farol acende* (anime): uma faroleira descobre quem atravessa a tempestade seguindo a luz do pai
+- *O último golpe* (anime): uma lutadora encara um gigante de pedra e usa o que aprendeu com a avó
+- *A chave do sol* (realista): um filho se lembra do pai que abria a torre do castelo antes do amanhecer
+- *A primeira valsa* (realista): uma princesa se lembra de como dançava com o rei
+
+As histórias e os personagens são inventados, e as imagens, vozes e trilhas são geradas. Os filmes
+completos ainda não estão no repositório. Como foram feitos, o que foi refeito e o que não foi
+conferido está na [vitrine](docs/showcase/README.md#four-short-stories-and-a-new-presentation-2026-12-21).
+
 <p align="center"><a href="docs/showcase/README.md#3-six-more-films-six-trades-rendered"><img src="docs/showcase/media/films.gif" alt="Trechos curtos de filmes gerados: um relógio de mergulho afundando na água azul, um cozinheiro salteando uma frigideira em chamas, uma mulher de fone num trem à noite, um frasco de perfume numa coroa de água, pães saindo do forno a lenha, uma mulher andando na praia, mãos centrando barro no torno" width="324"></a></p>
 
 Doze filmes fotorrealistas de 15 segundos feitos com o modo generate, para uma joalheria, uma

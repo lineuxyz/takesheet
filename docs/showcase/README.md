@@ -9,6 +9,7 @@ well, so that no real company, person or client appears in any example.
 | [A 12 second reel in three canvases](#1-the-reel-rendered) | motion | Rendered, with narration. The files are in `media/` |
 | [A 15 second photoreal product film](#2-the-photoreal-film-rendered) | generate | Rendered: four generated takes of an invented ring. The file is in `media/` |
 | [Ten more films in other trades](#3-six-more-films-six-trades-rendered) | generate | Rendered: beach, skin care, coffee, running, perfume, fire, a dive watch, headphones, a bakery and a ceramics studio. Six in Portuguese, three in English, one in Spanish. The files are in `media/` |
+| [Four short stories, shown in a presentation](#four-short-stories-and-a-new-presentation-2026-12-21) | generate | Rendered: two in anime and two photoreal, in Portuguese. The 83 second presentation is in `media/`; the four full films are not in the repository |
 | [Narration and captions](#4-voice-narration-from-a-local-model) | voice | Spoken by a synthetic voice on the maintainer's machine, in three languages. **No one has listened to it** |
 
 ## 1. The reel (rendered)
@@ -491,6 +492,45 @@ that the button read Free. The paid balance read the same before and after.
   0 errors; black and frozen frames not measured. `check-export.mjs`: 0 errors, 0 warnings.
 - Each take was looked at in two or three frames. Nobody watched every frame, and nobody listened
   to the narration. The video takes are not in the repository.
+
+### Four short stories, and a new presentation (2026-12-21)
+
+[![Eight blocks with the steps of the skill, then excerpts of the four short films](media/takesheet-curtas.gif)](media/takesheet-curtas-4x5.pt-BR.mp4)
+
+> **The stories and the characters are invented.** Every picture, voice and piece of music in the
+> four films is generated. They have no brand and sell nothing.
+
+| Film | Look | Length | Story |
+|---|---|---|---|
+| *Para quem o farol acende* | anime | 18 s | A lighthouse keeper finds out who is crossing the storm by her father's light |
+| *O último golpe* | anime | 18 s | A fighter faces a stone giant with what her grandmother taught her |
+| *A chave do sol* | photoreal | 22 s | A son remembers the father who opened the castle tower before dawn |
+| *A primeira valsa* | photoreal | 22 s | A princess remembers how she danced with the king, and the secret the two of them kept |
+
+Each film has six shots and is told in the first person, in Brazilian Portuguese.
+
+- **What ran.** 77 paid jobs under a ceiling approved before the first one: 27 stills with
+  FLUX 3.1, 24 takes at 1080p with Kling 4.0, 22 lines of narration with Eleven v3 and 4 pieces of
+  music with Eleven Music. The spend stayed under the ceiling. The amounts are not published here.
+- **What was made again.** Three stills of *A primeira valsa* and two lines of narration. In two of
+  the stills the girl was standing in front of the camera, and the film is seen through her eyes.
+  Each was made again before its own video take was paid for. None of the 24 takes was made again.
+- **The same person from shot to shot.** The first stills of each film were the reference images of
+  the later ones, so the faces, clothes and places hold.
+- **Who approved.** The agent approved the stills and the takes, by looking at frames spread over
+  each one. The takes were not watched from start to end one by one.
+- **The presentation.**
+  [`media/takesheet-curtas-4x5.pt-BR.mp4`](media/takesheet-curtas-4x5.pt-BR.mp4) is 83 seconds,
+  1080 x 1350, 30 fps, silent, in Portuguese. It opens with eight blocks, shows them one at a time
+  and then plays excerpts of the four films, from versions without burned-in captions. The copy here
+  is compressed to 10.4 MB. Its Remotion source is kept with the LinkedIn post, outside this
+  repository.
+- `qc-media.mjs` on the four films without captions: 0 errors, 0 warnings, between -14.9 and
+  -14.3 LUFS. Black and frozen frames were measured by running the ffmpeg filters directly: none.
+  The presentation was checked on still frames and by measurement, not watched in full by an agent.
+- The four full films, their take sheets and their prompts are not in the repository.
+- `media/takesheet-curtas.gif` (344 x 430, 8 frames a second, silent, 5.5 MB) is a 15 second cut of
+  the presentation.
 
 ## 4. Voice: narration from a local model
 

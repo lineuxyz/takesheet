@@ -6,6 +6,22 @@ and waits for a yes before any paid call, and it keeps every take on one record.
 
 English | [Português](README.pt-BR.md) | [Español](README.es.md)
 
+<p align="center"><a href="docs/showcase/media/takesheet-curtas-4x5.pt-BR.mp4"><img src="docs/showcase/media/takesheet-curtas.gif" alt="Presentation of the skill: eight blocks with its steps, then excerpts of four short films: a lighthouse keeper running through a storm, a fighter facing a stone giant that bursts into blossom, a man holding up an old key, a king smiling in a ballroom" width="344"></a></p>
+
+**New: four short stories, two in anime and two photoreal.** Click the picture for the
+[83 second presentation](docs/showcase/media/takesheet-curtas-4x5.pt-BR.mp4) (4:5, in Portuguese,
+silent). It goes through the skill in eight steps, from the take sheet to the folder you get, and
+then shows excerpts of each film:
+
+- *Para quem o farol acende* (anime): a lighthouse keeper finds out who is crossing the storm by her father's light
+- *O último golpe* (anime): a fighter faces a stone giant with what her grandmother taught her
+- *A chave do sol* (photoreal): a son remembers the father who opened the castle tower before dawn
+- *A primeira valsa* (photoreal): a princess remembers how she danced with the king
+
+The stories and characters are invented, and the pictures, voices and music are generated. The
+full films are not in the repository yet. How they were made, what was made again and what was not
+checked are in the [showcase](docs/showcase/README.md#four-short-stories-and-a-new-presentation-2026-12-21).
+
 <p align="center"><a href="docs/showcase/README.md#3-six-more-films-six-trades-rendered"><img src="docs/showcase/media/films.gif" alt="Short clips from generated films: a dive watch sinking through blue water, a cook tossing a flaming pan, a woman with headphones on a night train, a perfume bottle in a crown of water, loaves coming out of a wood oven, a woman walking on a beach, hands centring clay on a potter's wheel" width="324"></a></p>
 
 Twelve photoreal films of 15 seconds made with the generate mode, for a jeweller, a beach

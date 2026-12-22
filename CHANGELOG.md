@@ -17,6 +17,10 @@ All notable changes to this project are listed here. The format follows
   (`reel/src/LongFilm.tsx`, `reel/data/mirelva-long.json`).
 - A 61 second presentation in 4:5 built on the four new films
   (`docs/showcase/media/takesheet-apresentacao-4x5.pt-BR.mp4`).
+- An 83 second silent presentation in 4:5, in Portuguese, with the skill in eight steps and
+  excerpts of four new short stories, two in anime and two photoreal
+  (`docs/showcase/media/takesheet-curtas-4x5.pt-BR.mp4`). It opens the three READMEs, with a GIF
+  cut from it. The four full films are not in the repository.
 
 ## [1.0.0] - 2026-12-04
 
