@@ -9,7 +9,7 @@ import { extname, resolve } from 'node:path';
 import { EXIT, UsageError, countErrors, emitJson, finding, formatFindings, isMainModule, parseArgs, runCli } from './lib/cli.mjs';
 import { checkExport } from './lib/export-check.mjs';
 import { findPreset, presetIds } from './lib/presets.mjs';
-import { THRESHOLDS, filterMissing, judgeAnalysis, judgeMeasurements, parseBlack, parseFreeze, parseLoudness, parseLoudnorm, planFromFacts, readProbe } from './lib/qc.mjs';
+import { THRESHOLDS, filterMissing, judgeAnalysis, judgeMeasurements, mentions, parseBlack, parseFreeze, parseLoudness, parseLoudnorm, planFromFacts, readProbe } from './lib/qc.mjs';
 
 const NAME = 'qc-media.mjs';
 const TOOL_TIMEOUT_MS = 180_000;
@@ -45,9 +45,12 @@ Exit codes: 0 measured, no errors (warnings may be listed), 1 at least one error
 found and none of its checks ran, 2 wrong usage, 3 no ffprobe and no ffmpeg found: nothing was
 measured.`;
 
+// A colour code before the log tag would hide it from the parsers.
+const TOOL_ENV = { ...process.env, AV_LOG_FORCE_NOCOLOR: '1' };
+
 /** Run a tool with an argument list (no shell). Returns null when the program cannot be started. */
 function run(program, args) {
-  const result = spawnSync(program, args, { encoding: 'utf8', timeout: TOOL_TIMEOUT_MS, maxBuffer: MAX_TOOL_OUTPUT, stdio: ['ignore', 'pipe', 'pipe'] });
+  const result = spawnSync(program, args, { env: TOOL_ENV, encoding: 'utf8', timeout: TOOL_TIMEOUT_MS, maxBuffer: MAX_TOOL_OUTPUT, stdio: ['ignore', 'pipe', 'pipe'] });
   if (result.error) return null;
   return { code: result.status, stdout: result.stdout ?? '', stderr: result.stderr ?? '' };
 }
@@ -78,14 +81,23 @@ function analyse(ffmpeg, file, filterFlag, filter, streamOff) {
   return { ran: true, stderr: result.stderr };
 }
 
+/** Black or frozen stretches: { stretches }, or { reason } when they could not be measured. */
+function findStretches(ffmpeg, file, filter, key, parse) {
+  const result = analyse(ffmpeg, file, '-vf', filter, '-an');
+  if (!result.ran) return { reason: result.reason };
+  const stretches = parse(result.stderr);
+  if (!stretches.length && mentions(result.stderr, key)) return { reason: `ffmpeg printed ${key} in a form this script does not read` };
+  return { stretches };
+}
+
 function measure(ffmpeg, file, facts) {
   const measured = {};
   const skipped = [];
   if (!ffmpeg) { skipped.push({ check: 'black, freeze, loudness', reason: 'ffmpeg was not found' }); return { measured, skipped }; }
-  const black = analyse(ffmpeg, file, '-vf', `blackdetect=d=${THRESHOLDS.blackMinSeconds}:pix_th=0.10`, '-an');
-  if (black.ran) measured.black = parseBlack(black.stderr); else skipped.push({ check: 'black', reason: black.reason });
-  const freeze = analyse(ffmpeg, file, '-vf', `freezedetect=n=0.003:d=${THRESHOLDS.freezeMinSeconds}`, '-an');
-  if (freeze.ran) measured.freeze = parseFreeze(freeze.stderr, facts?.duration_s ?? null); else skipped.push({ check: 'freeze', reason: freeze.reason });
+  const black = findStretches(ffmpeg, file, `blackdetect=d=${THRESHOLDS.blackMinSeconds}:pix_th=0.10`, 'black_start', parseBlack);
+  if (black.stretches) measured.black = black.stretches; else skipped.push({ check: 'black', reason: black.reason });
+  const freeze = findStretches(ffmpeg, file, `freezedetect=n=0.003:d=${THRESHOLDS.freezeMinSeconds}`, 'freeze_start', (log) => parseFreeze(log, facts?.duration_s ?? null));
+  if (freeze.stretches) measured.freeze = freeze.stretches; else skipped.push({ check: 'freeze', reason: freeze.reason });
   if (facts && !facts.audio) skipped.push({ check: 'loudness', reason: 'the file has no audio stream' });
   else {
     // ebur128 first; smaller builds only carry loudnorm, which reports the same two figures.

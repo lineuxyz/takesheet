@@ -3,9 +3,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { chmodSync, writeFileSync } from 'node:fs';
+import { chmodSync, symlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { filterMissing, judgeAnalysis, judgeMeasurements, parseBlack, parseFreeze, parseLoudness, parseLoudnorm, planFromFacts, readProbe } from '../skills/takesheet/scripts/lib/qc.mjs';
+import { filterMissing, judgeAnalysis, judgeMeasurements, mentions, parseBlack, parseFreeze, parseLoudness, parseLoudnorm, planFromFacts, readProbe } from '../skills/takesheet/scripts/lib/qc.mjs';
 import { run, tempDir } from './support/helpers.mjs';
 
 const PROBE = {
@@ -17,6 +17,9 @@ const PROBE = {
 };
 const BLACK_LOG = '[blackdetect @ 0x600000] black_start:0 black_end:1.2 black_duration:1.2\n[blackdetect @ 0x600000] black_start:6.5 black_end:7.1 black_duration:0.6\n';
 const FREEZE_LOG = '[freezedetect @ 0x1] lavfi.freezedetect.freeze_start: 2.5\n[freezedetect @ 0x1] lavfi.freezedetect.freeze_duration: 3.5\n[freezedetect @ 0x1] lavfi.freezedetect.freeze_end: 6\n[freezedetect @ 0x1] lavfi.freezedetect.freeze_start: 8.9\n';
+// Recorded from ffmpeg 9.0, which tags these two filters with their place in the graph.
+const BLACK_LOG_9 = '[Parsed_blackdetect_0 @ 0x147704dc0] black_start:0 black_end:1 black_duration:1\n[Parsed_blackdetect_0 @ 0x147704dc0] black_start:3 black_end:4.033333 black_duration:1.033333\n';
+const FREEZE_LOG_9 = '[Parsed_freezedetect_0 @ 0x14f804750] lavfi.freezedetect.freeze_start: 1.966667\n[Parsed_freezedetect_0 @ 0x14f804750] lavfi.freezedetect.freeze_duration: 4\n[Parsed_freezedetect_0 @ 0x14f804750] lavfi.freezedetect.freeze_end: 5.966667\n[Parsed_freezedetect_0 @ 0x14f804750] lavfi.freezedetect.freeze_start: 8.9\n';
 const EBUR_LOG = '[Parsed_ebur128_0 @ 0x1] t: 11.9  M: -15.0 S: -15.2  I: -15.1 LUFS\n[Parsed_ebur128_0 @ 0x1] Summary:\n\n  Integrated loudness:\n    I:         -19.3 LUFS\n    Threshold: -29.6 LUFS\n\n  Loudness range:\n    LRA:         4.1 LU\n\n  True peak:\n    Peak:        0.4 dBFS\n';
 const LOUDNORM_LOG = '[Parsed_loudnorm_0 @ 0x1]\n{\n\t"input_i" : "-13.60",\n\t"input_tp" : "-1.90",\n\t"input_lra" : "2.00",\n\t"output_i" : "-23.9"\n}\n';
 
@@ -44,6 +47,18 @@ test('parsers read the documented log lines', () => {
   assert.equal(parseLoudnorm('[Parsed_loudnorm_0 @ 0x1]\n{"input_i" : "-inf", "input_tp" : "-inf"}').silent, true);
   assert.equal(filterMissing("[AVFilterGraph @ 0x1] No such filter: 'blackdetect'", 'blackdetect'), true);
   assert.equal(filterMissing('frame=  360 fps=0.0', 'blackdetect'), false);
+});
+
+test('parsers read the tag with and without the graph prefix, whatever the filter', () => {
+  assert.deepEqual(parseBlack(BLACK_LOG_9), [{ start_s: 0, end_s: 1, duration_s: 1 }, { start_s: 3, end_s: 4.033333, duration_s: 1.033333 }]);
+  assert.deepEqual(parseFreeze(FREEZE_LOG_9, 12), [{ start_s: 1.966667, end_s: 5.966667, duration_s: 4 }, { start_s: 8.9, end_s: 12, duration_s: 3.1 }]);
+  assert.deepEqual(parseLoudness(EBUR_LOG.replaceAll('Parsed_ebur128_0', 'ebur128')), parseLoudness(EBUR_LOG));
+  assert.deepEqual(parseLoudnorm(LOUDNORM_LOG.replace('Parsed_loudnorm_0', 'loudnorm')), parseLoudnorm(LOUDNORM_LOG));
+});
+
+test('parsers read a time in exponent form, which ffmpeg 4.4 prints for a start just above zero', () => {
+  assert.deepEqual(parseBlack('[blackdetect @ 0x1] black_start:6.51042e-05 black_end:1.00007 black_duration:1\n'), [{ start_s: 0.0000651042, end_s: 1.00007, duration_s: 1 }]);
+  assert.deepEqual(parseFreeze('[freezedetect @ 0x1] lavfi.freezedetect.freeze_start: 6.51042e-05\n[freezedetect @ 0x1] lavfi.freezedetect.freeze_duration: 4\n[freezedetect @ 0x1] lavfi.freezedetect.freeze_end: 4.00007\n', 8), [{ start_s: 0.0000651042, end_s: 4.00007, duration_s: 4 }]);
 });
 
 test('findings: opening black, mid black, freeze, frozen tail, loudness and peak', () => {
@@ -96,21 +111,23 @@ test('usage errors: missing file, a folder, an unknown preset, a tool path that 
 // Only shell builtins are used, so the stand-ins also run with an empty PATH.
 const shPrint = (text, redirect = '') => `printf '%s\\n' ${text.trimEnd().split('\n').map((line) => `'${line}'`).join(' ')}${redirect}`;
 
-function fakeTools(dir, { blackFilter = true, banner = '', broken = false } = {}) {
+function fakeTools(dir, { blackFilter = true, blackLog = BLACK_LOG, freezeLog = '', banner = '', broken = false } = {}) {
   if (process.platform === 'win32') return null;
   const ffprobe = join(dir, 'fake-ffprobe');
   const ffmpeg = join(dir, 'fake-ffmpeg');
   const localOnly = 'case "$*" in *"-protocol_whitelist file "*) ;; *) echo "the input is not limited to local files" >&2; exit 1 ;; esac';
+  const noColour = '[ -n "$AV_LOG_FORCE_NOCOLOR" ] || { echo "a colour code can hide the log tag" >&2; exit 1; }';
   writeFileSync(ffprobe, ['#!/bin/sh', 'if [ "$1" = "-version" ]; then echo "ffprobe version test"; exit 0; fi', localOnly, shPrint(JSON.stringify(PROBE)), ''].join('\n'));
   writeFileSync(ffmpeg, [
     '#!/bin/sh',
     'if [ "$1" = "-version" ]; then echo "ffmpeg version test"; exit 0; fi',
     localOnly,
+    noColour,
     ...(banner ? [shPrint(banner, ' >&2')] : []),
     ...(broken ? ['echo "Conversion failed!" >&2; exit 1'] : []),
     'case "$*" in',
-    blackFilter ? `  *blackdetect*) ${shPrint(BLACK_LOG, ' >&2')} ;;` : '  *blackdetect*) echo "No such filter: blackdetect" >&2; exit 1 ;;',
-    '  *freezedetect*) : ;;',
+    blackFilter ? `  *blackdetect*) ${shPrint(blackLog, ' >&2')} ;;` : '  *blackdetect*) echo "No such filter: blackdetect" >&2; exit 1 ;;',
+    `  *freezedetect*) ${freezeLog ? shPrint(freezeLog, ' >&2') : ':'} ;;`,
     '  *ebur128*) echo "No such filter: ebur128" >&2; exit 1 ;;',
     `  *loudnorm*) ${shPrint(LOUDNORM_LOG, ' >&2')} ;;`,
     'esac',
@@ -141,6 +158,30 @@ test('end to end with stand-in tools: facts, findings, preset rules and the loud
   assert.equal(run('qc-media', [file, '--ffprobe', tools.ffprobe, '--ffmpeg', tools.ffmpeg, '--expect-duration', '15']).code, 1);
 });
 
+test('end to end with the log tags of ffmpeg 9: black and frozen stretches reach the report', (t) => {
+  const dir = tempDir();
+  const tools = fakeTools(dir, { blackLog: BLACK_LOG_9, freezeLog: FREEZE_LOG_9 });
+  if (!tools) return t.skip('stand-in tools are shell scripts');
+  const file = join(dir, 'reel.mp4');
+  writeFileSync(file, 'x');
+  const report = JSON.parse(run('qc-media', [file, '--ffprobe', tools.ffprobe, '--ffmpeg', tools.ffmpeg, '--json']).stdout);
+  assert.deepEqual(rulesOf(report.findings), ['warn:empty-first-frame', 'warn:black', 'warn:freeze', 'warn:frozen-tail']);
+  assert.equal(report.not_measured.length, 0);
+});
+
+test('the tools are found through PATH, and are started with it', (t) => {
+  const dir = tempDir();
+  const tools = fakeTools(dir);
+  if (!tools) return t.skip('stand-in tools are shell scripts');
+  symlinkSync(tools.ffprobe, join(dir, 'ffprobe'));
+  symlinkSync(tools.ffmpeg, join(dir, 'ffmpeg'));
+  const file = join(dir, 'reel.mp4');
+  writeFileSync(file, 'x');
+  const report = JSON.parse(run('qc-media', [file, '--json'], { env: { PATH: dir, TAKESHEET_FFMPEG: '', TAKESHEET_FFPROBE: '' } }).stdout);
+  assert.equal(report.facts.video.width, 1080);
+  assert.equal(report.measurements.black.length, 2);
+});
+
 test('a build without a filter is reported as not measured, not as a clean result', (t) => {
   const dir = tempDir();
   const tools = fakeTools(dir, { blackFilter: false });
@@ -155,6 +196,21 @@ test('a build without a filter is reported as not measured, not as a clean resul
   assert.match(only.stdout, /Not measured: black, freeze, loudness \(ffmpeg was not found\)/);
 });
 
+test('stretches printed in a form the script does not read are reported as not measured, not as zero', (t) => {
+  const dir = tempDir();
+  const tools = fakeTools(dir, { blackLog: '[a new tag] black_start:0 black_end:1 black_duration:1', freezeLog: '[a new tag] lavfi.freezedetect.freeze_start: 1.5' });
+  if (!tools) return t.skip('stand-in tools are shell scripts');
+  const file = join(dir, 'reel.mp4');
+  writeFileSync(file, 'x');
+  const report = JSON.parse(run('qc-media', [file, '--ffprobe', tools.ffprobe, '--ffmpeg', tools.ffmpeg, '--json']).stdout);
+  assert.equal(report.measurements.black, undefined);
+  assert.equal(report.measurements.freeze, undefined);
+  assert.deepEqual(report.not_measured.map((s) => s.check), ['black', 'freeze']);
+  const quoted = fakeTools(tempDir(), { blackLog: 'Input #0, mov, from "black_start: 1.mp4":\n    title           : black_start:0', freezeLog: '    title           : freeze_start: 1' });
+  const clean = JSON.parse(run('qc-media', [file, '--ffprobe', quoted.ffprobe, '--ffmpeg', quoted.ffmpeg, '--json']).stdout);
+  assert.deepEqual([clean.measurements.black, clean.measurements.freeze, clean.not_measured], [[], [], []], 'a file name or metadata that names the key changes nothing');
+});
+
 // ---------- review round ----------
 test('metadata in the file cannot pass for a missing filter or for a measurement', (t) => {
   const title = "    title           : Unknown filter 'blackdetect' black_start:0 black_end:99 black_duration:99";
@@ -162,6 +218,16 @@ test('metadata in the file cannot pass for a missing filter or for a measurement
   assert.equal(filterMissing("No such filter: 'ebur128'", 'blackdetect'), false);
   assert.deepEqual(parseBlack(`${title}\n${BLACK_LOG}`), parseBlack(BLACK_LOG));
   assert.deepEqual(parseFreeze(`    comment         : freeze_start: 1\n${FREEZE_LOG}`, 12), parseFreeze(FREEZE_LOG, 12));
+  assert.deepEqual(parseBlack('    title           : [Parsed_blackdetect_0 @ 0x1] black_start:0 black_end:99 black_duration:99'), []);
+  assert.deepEqual(parseFreeze('    comment         : [Parsed_freezedetect_0 @ 0x1] lavfi.freezedetect.freeze_start: 1', 12), []);
+  for (const separator of ['\u2028', '\u2029']) { // line ends for a JavaScript regex, printed as they are by ffmpeg
+    assert.deepEqual(parseBlack(`    title           : x${separator}[Parsed_blackdetect_0 @ 0x1] black_start:0 black_end:99 black_duration:99`), []);
+    assert.deepEqual(parseFreeze(`    title           : x${separator}[freezedetect @ 0x1] lavfi.freezedetect.freeze_start: 1`, 12), []);
+    assert.equal(filterMissing(`    title           : x${separator}No such filter: 'blackdetect'`, 'blackdetect'), false);
+    assert.equal(mentions(`    title           : x${separator}black_start:0`, 'black_start'), false);
+    assert.equal(parseLoudness(`    title           : x${separator}${EBUR_LOG.slice(EBUR_LOG.indexOf('[Parsed_ebur128_0 @ 0x1] Summary:'))}`), null);
+    assert.equal(parseLoudnorm(`    title           : x${separator}${LOUDNORM_LOG}`), null);
+  }
   assert.equal(parseLoudness('    title           : Summary: I: -14.0 LUFS Peak: -2.0 dBFS'), null);
   assert.equal(parseLoudnorm('    title           : {"input_i" : "-14.0", "input_tp" : "-2.0"}'), null);
   const dir = tempDir();
@@ -186,7 +252,8 @@ test('when ffmpeg is there and none of its checks ran, the exit code is 1', (t) 
   assert.match(out.stdout, /Not measured: black \(ffmpeg stopped with an error/);
 });
 
-// Real binaries, when the machine has them and they can synthesise a clip (CI installs ffmpeg).
+// Real binaries, when the machine has them and they can synthesise a clip. CI has no ffmpeg
+// and skips this: run it by hand with TAKESHEET_FFMPEG and TAKESHEET_FFPROBE after a new release.
 function realTools() {
   const ffmpeg = process.env.TAKESHEET_FFMPEG || 'ffmpeg';
   const ffprobe = process.env.TAKESHEET_FFPROBE || 'ffprobe';
@@ -194,20 +261,22 @@ function realTools() {
   return ok(ffmpeg) && ok(ffprobe) ? { ffmpeg, ffprobe } : null;
 }
 
-test('real ffmpeg: two seconds of black with a tone are measured', (t) => {
+test('real ffmpeg: four seconds of black with a tone are measured as black and as frozen', (t) => {
   const tools = realTools();
   if (!tools) return t.skip('no ffmpeg and ffprobe on this machine');
   const dir = tempDir();
   const file = join(dir, 'black.mp4');
-  const made = spawnSync(tools.ffmpeg, ['-hide_banner', '-loglevel', 'error', '-f', 'lavfi', '-i', 'color=c=black:s=1080x1920:r=30:d=2', '-f', 'lavfi', '-i', 'sine=frequency=440:duration=2', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-shortest', file], { encoding: 'utf8' });
+  const made = spawnSync(tools.ffmpeg, ['-hide_banner', '-loglevel', 'error', '-f', 'lavfi', '-i', 'color=c=black:s=1080x1920:r=30:d=4', '-f', 'lavfi', '-i', 'sine=frequency=440:duration=4', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-shortest', file], { encoding: 'utf8' });
   if (made.status !== 0) return t.skip('this ffmpeg build cannot synthesise the test clip');
-  const out = run('qc-media', [file, '--ffprobe', tools.ffprobe, '--ffmpeg', tools.ffmpeg, '--preset', 'instagram-reels', '--json']);
+  const out = run('qc-media', [file, '--ffprobe', tools.ffprobe, '--ffmpeg', tools.ffmpeg, '--preset', 'instagram-reels', '--json'], { env: { AV_LOG_FORCE_COLOR: '1' } });
   const report = JSON.parse(out.stdout);
+  assert.deepEqual(report.not_measured.filter((s) => !/ has no \w+ filter$/.test(s.reason)), [], 'only a filter the build lacks may go unmeasured');
   assert.equal(report.facts.video.width, 1080);
   assert.equal(report.facts.video.height, 1920);
   assert.equal(report.facts.video.fps, 30);
-  assert.ok(Math.abs(report.facts.duration_s - 2) < 0.2);
+  assert.ok(Math.abs(report.facts.duration_s - 4) < 0.2);
   if (report.measurements.black) assert.ok(rulesOf(report.findings).includes('error:black'));
+  if (report.measurements.freeze) assert.ok(rulesOf(report.findings).includes('warn:frozen-tail'));
   if (report.measurements.loudness) assert.equal(typeof report.measurements.loudness.integrated_lufs, 'number');
 });
 

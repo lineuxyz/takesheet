@@ -57,14 +57,35 @@ export function readProbe(probe, extension = '') {
   };
 }
 
-// Every parser reads only lines that open with the filter's own log tag, such as
-// "[blackdetect @ 0x...]". A title or a comment in the file's metadata is printed indented, after
-// its key, so it can never pass for a measurement or for a missing-filter message.
+// Every parser reads only lines that open with the filter's own log tag. A title or a comment in the
+// file's metadata is printed indented, after its key, so it cannot pass for a measurement or for a
+// missing-filter message. LINE_START is a real line feed: `^` would also match after U+2028 and
+// U+2029, which ffmpeg prints as they are.
+//
+// The tag is the filter's name, "[blackdetect @ 0x...]", or its name in the filter graph,
+// "[Parsed_blackdetect_0 @ 0x...]". Which one is printed depends on the filter and on the ffmpeg
+// version (blackdetect and freezedetect: the first in 4.4, the second in 9.0), so both are read.
+const LINE_START = String.raw`(?<![^\n])`;
+const SECONDS = String.raw`([\d.]+(?:e[-+]?\d+)?)`; // 4.4 prints a start just above zero as 6.51042e-05
+const tagOf = (filter) => String.raw`${LINE_START}\[(?:Parsed_)?${filter}[^\]\n]{0,40}\]`;
+const BLACK_LINE = new RegExp(String.raw`${tagOf('blackdetect')}\s*black_start:\s*${SECONDS}\s+black_end:\s*${SECONDS}\s+black_duration:\s*${SECONDS}`, 'g');
+const FREEZE_LINE = new RegExp(String.raw`${tagOf('freezedetect')}\s*lavfi\.freezedetect\.freeze_(start|duration|end):\s*${SECONDS}`, 'g');
+const EBUR_SUMMARY = new RegExp(String.raw`${tagOf('ebur128')}\s*Summary:`, 'g');
+const LOUDNORM_TAG = new RegExp(tagOf('loudnorm'), 'g');
+
+/**
+ * True when ffmpeg printed `key` on a line of its own, whatever opens that line. With no stretch
+ * read, it means a log format this script does not know, and not a clean video. Metadata (indented)
+ * and the "Input #0, ... from '<file>'" line do not count.
+ */
+export function mentions(stderr, key) {
+  return new RegExp(String.raw`${LINE_START}(?!Input #)\S[^\n]*\b${key}:`).test(stderr);
+}
 
 /** Black stretches from the blackdetect filter's log lines. */
 export function parseBlack(stderr) {
   const out = [];
-  for (const m of stderr.matchAll(/^\[blackdetect[^\]\n]{0,40}\]\s*black_start:\s*([\d.]+)\s+black_end:\s*([\d.]+)\s+black_duration:\s*([\d.]+)/gm)) {
+  for (const m of stderr.matchAll(BLACK_LINE)) {
     out.push({ start_s: Number(m[1]), end_s: Number(m[2]), duration_s: Number(m[3]) });
   }
   return out;
@@ -74,7 +95,7 @@ export function parseBlack(stderr) {
 export function parseFreeze(stderr, totalSeconds = null) {
   const out = [];
   let open = null;
-  for (const m of stderr.matchAll(/^\[freezedetect[^\]\n]{0,40}\]\s*lavfi\.freezedetect\.freeze_(start|duration|end):\s*([\d.]+)/gm)) {
+  for (const m of stderr.matchAll(FREEZE_LINE)) {
     const value = Number(m[2]);
     if (m[1] === 'start') { if (open) out.push(open); open = { start_s: value, end_s: null, duration_s: null }; }
     else if (open && m[1] === 'duration') open.duration_s = value;
@@ -89,7 +110,7 @@ export function parseFreeze(stderr, totalSeconds = null) {
 
 /** Integrated loudness and true peak from the summary the ebur128 filter prints. */
 export function parseLoudness(stderr) {
-  const tagged = [...stderr.matchAll(/^\[Parsed_ebur128[^\]\n]{0,40}\]\s*Summary:/gm)].at(-1);
+  const tagged = [...stderr.matchAll(EBUR_SUMMARY)].at(-1);
   if (!tagged) return null;
   const summary = stderr.slice(tagged.index);
   const integrated = summary.match(/\bI:\s*(-?[\d.]+|-?inf)\s*LUFS/i);
@@ -101,7 +122,7 @@ export function parseLoudness(stderr) {
 
 /** The same two figures from the JSON block the loudnorm filter prints (used when ebur128 is missing). */
 export function parseLoudnorm(stderr) {
-  const tagged = [...stderr.matchAll(/^\[Parsed_loudnorm[^\]\n]{0,40}\]/gm)].at(-1);
+  const tagged = [...stderr.matchAll(LOUDNORM_TAG)].at(-1);
   if (!tagged) return null;
   const tail = stderr.slice(tagged.index);
   const start = tail.indexOf('{');
@@ -120,7 +141,7 @@ export function parseLoudnorm(stderr) {
  */
 export function filterMissing(stderr, name) {
   const filter = name.replace(/[^\w]/g, '');
-  return new RegExp(`^(\\[[^\\]\\n]{0,60}\\]\\s*)?(No such filter|Unknown filter|Filter not found):?\\s*'?${filter}'?\\s*$`, 'im').test(stderr);
+  return new RegExp(String.raw`${LINE_START}(\[[^\]\n]{0,60}\]\s*)?(No such filter|Unknown filter|Filter not found):?\s*'?${filter}'?\s*(?![^\n])`, 'i').test(stderr);
 }
 
 const judged = (out) => (severity, rule, message, fix) => out.push(finding(severity, rule, message, fix, { basis: BASIS }));
